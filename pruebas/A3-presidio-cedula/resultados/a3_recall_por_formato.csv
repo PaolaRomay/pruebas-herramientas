@@ -1,0 +1,55 @@
+variante,conjunto,formato,contexto,sum,count,recall
+V0 Presidio por defecto,columna,guion,no,0,33,0.0
+V0 Presidio por defecto,columna,plano,no,0,33,0.0
+V0 Presidio por defecto,columna,puntos_guion,no,0,34,0.0
+V0 Presidio por defecto,texto,guion,no,0,17,0.0
+V0 Presidio por defecto,texto,guion,si,0,16,0.0
+V0 Presidio por defecto,texto,plano,no,0,16,0.0
+V0 Presidio por defecto,texto,plano,si,0,17,0.0
+V0 Presidio por defecto,texto,puntos_guion,no,0,17,0.0
+V0 Presidio por defecto,texto,puntos_guion,si,0,17,0.0
+"V1 regex sin dígito, sin contexto",columna,guion,no,33,33,1.0
+"V1 regex sin dígito, sin contexto",columna,plano,no,0,33,0.0
+"V1 regex sin dígito, sin contexto",columna,puntos_guion,no,34,34,1.0
+"V1 regex sin dígito, sin contexto",texto,guion,no,17,17,1.0
+"V1 regex sin dígito, sin contexto",texto,guion,si,16,16,1.0
+"V1 regex sin dígito, sin contexto",texto,plano,no,0,16,0.0
+"V1 regex sin dígito, sin contexto",texto,plano,si,0,17,0.0
+"V1 regex sin dígito, sin contexto",texto,puntos_guion,no,17,17,1.0
+"V1 regex sin dígito, sin contexto",texto,puntos_guion,si,17,17,1.0
+"V2 regex sin dígito, contexto con «ci»",columna,guion,no,33,33,1.0
+"V2 regex sin dígito, contexto con «ci»",columna,plano,no,0,33,0.0
+"V2 regex sin dígito, contexto con «ci»",columna,puntos_guion,no,34,34,1.0
+"V2 regex sin dígito, contexto con «ci»",texto,guion,no,17,17,1.0
+"V2 regex sin dígito, contexto con «ci»",texto,guion,si,16,16,1.0
+"V2 regex sin dígito, contexto con «ci»",texto,plano,no,0,16,0.0
+"V2 regex sin dígito, contexto con «ci»",texto,plano,si,17,17,1.0
+"V2 regex sin dígito, contexto con «ci»",texto,puntos_guion,no,17,17,1.0
+"V2 regex sin dígito, contexto con «ci»",texto,puntos_guion,si,17,17,1.0
+"V3 regex sin dígito, contexto sin «ci»",columna,guion,no,33,33,1.0
+"V3 regex sin dígito, contexto sin «ci»",columna,plano,no,0,33,0.0
+"V3 regex sin dígito, contexto sin «ci»",columna,puntos_guion,no,34,34,1.0
+"V3 regex sin dígito, contexto sin «ci»",texto,guion,no,17,17,1.0
+"V3 regex sin dígito, contexto sin «ci»",texto,guion,si,16,16,1.0
+"V3 regex sin dígito, contexto sin «ci»",texto,plano,no,0,16,0.0
+"V3 regex sin dígito, contexto sin «ci»",texto,plano,si,9,17,0.529
+"V3 regex sin dígito, contexto sin «ci»",texto,puntos_guion,no,17,17,1.0
+"V3 regex sin dígito, contexto sin «ci»",texto,puntos_guion,si,17,17,1.0
+"V4 regex con dígito, sin contexto",columna,guion,no,33,33,1.0
+"V4 regex con dígito, sin contexto",columna,plano,no,33,33,1.0
+"V4 regex con dígito, sin contexto",columna,puntos_guion,no,34,34,1.0
+"V4 regex con dígito, sin contexto",texto,guion,no,17,17,1.0
+"V4 regex con dígito, sin contexto",texto,guion,si,16,16,1.0
+"V4 regex con dígito, sin contexto",texto,plano,no,16,16,1.0
+"V4 regex con dígito, sin contexto",texto,plano,si,17,17,1.0
+"V4 regex con dígito, sin contexto",texto,puntos_guion,no,17,17,1.0
+"V4 regex con dígito, sin contexto",texto,puntos_guion,si,17,17,1.0
+"V5 regex con dígito, contexto con «ci»",columna,guion,no,33,33,1.0
+"V5 regex con dígito, contexto con «ci»",columna,plano,no,33,33,1.0
+"V5 regex con dígito, contexto con «ci»",columna,puntos_guion,no,34,34,1.0
+"V5 regex con dígito, contexto con «ci»",texto,guion,no,17,17,1.0
+"V5 regex con dígito, contexto con «ci»",texto,guion,si,16,16,1.0
+"V5 regex con dígito, contexto con «ci»",texto,plano,no,16,16,1.0
+"V5 regex con dígito, contexto con «ci»",texto,plano,si,17,17,1.0
+"V5 regex con dígito, contexto con «ci»",texto,puntos_guion,no,17,17,1.0
+"V5 regex con dígito, contexto con «ci»",texto,puntos_guion,si,17,17,1.0

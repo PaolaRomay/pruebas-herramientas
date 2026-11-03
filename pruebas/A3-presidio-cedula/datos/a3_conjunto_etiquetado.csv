@@ -1,0 +1,1801 @@
+categoria,formato,etiqueta,informativo,valor,conjunto,texto,ini,fin,contexto
+ci_valida,puntos_guion,1,False,1.999.250-5,columna,1.999.250-5,0,11,no
+ci_valida,puntos_guion,1,False,1.999.250-5,texto,Cédula de identidad: 1.999.250-5,21,32,si
+ci_valida,guion,1,False,3680030-7,columna,3680030-7,0,9,no
+ci_valida,guion,1,False,3680030-7,texto,Valor 3680030-7 cargado.,6,15,no
+ci_valida,plano,1,False,52154077,columna,52154077,0,8,no
+ci_valida,plano,1,False,52154077,texto,Cédula de identidad: 52154077,21,29,si
+ci_valida,puntos_guion,1,False,5.293.480-1,columna,5.293.480-1,0,11,no
+ci_valida,puntos_guion,1,False,5.293.480-1,texto,Se registró el número 5.293.480-1 en el sistema.,22,33,no
+ci_valida,guion,1,False,1860980-0,columna,1860980-0,0,9,no
+ci_valida,guion,1,False,1860980-0,texto,"El titular, con cédula 1860980-0, pidió el cambio.",23,32,si
+ci_valida,plano,1,False,28730461,columna,28730461,0,8,no
+ci_valida,plano,1,False,28730461,texto,Valor 28730461 cargado.,6,14,no
+ci_valida,puntos_guion,1,False,5.668.755-5,columna,5.668.755-5,0,11,no
+ci_valida,puntos_guion,1,False,5.668.755-5,texto,Documento 5.668.755-5,10,21,si
+ci_valida,guion,1,False,4528373-4,columna,4528373-4,0,9,no
+ci_valida,guion,1,False,4528373-4,texto,Dato: 4528373-4,6,15,no
+ci_valida,plano,1,False,58030552,columna,58030552,0,8,no
+ci_valida,plano,1,False,58030552,texto,C.I. 58030552,5,13,si
+ci_valida,puntos_guion,1,False,5.595.375-9,columna,5.595.375-9,0,11,no
+ci_valida,puntos_guion,1,False,5.595.375-9,texto,Valor 5.595.375-9 cargado.,6,17,no
+ci_valida,guion,1,False,5118004-1,columna,5118004-1,0,9,no
+ci_valida,guion,1,False,5118004-1,texto,C.I. 5118004-1,5,14,si
+ci_valida,plano,1,False,59200934,columna,59200934,0,8,no
+ci_valida,plano,1,False,59200934,texto,Valor 59200934 cargado.,6,14,no
+ci_valida,puntos_guion,1,False,4.700.173-0,columna,4.700.173-0,0,11,no
+ci_valida,puntos_guion,1,False,4.700.173-0,texto,Identificación del cliente: 4.700.173-0,28,39,si
+ci_valida,guion,1,False,3012712-9,columna,3012712-9,0,9,no
+ci_valida,guion,1,False,3012712-9,texto,Se registró el número 3012712-9 en el sistema.,22,31,no
+ci_valida,plano,1,False,10212633,columna,10212633,0,8,no
+ci_valida,plano,1,False,10212633,texto,CI 10212633,3,11,si
+ci_valida,puntos_guion,1,False,1.677.159-2,columna,1.677.159-2,0,11,no
+ci_valida,puntos_guion,1,False,1.677.159-2,texto,Valor 1.677.159-2 cargado.,6,17,no
+ci_valida,guion,1,False,1928925-5,columna,1928925-5,0,9,no
+ci_valida,guion,1,False,1928925-5,texto,"El titular, con cédula 1928925-5, pidió el cambio.",23,32,si
+ci_valida,plano,1,False,34095453,columna,34095453,0,8,no
+ci_valida,plano,1,False,34095453,texto,Dato: 34095453,6,14,no
+ci_valida,puntos_guion,1,False,1.822.516-9,columna,1.822.516-9,0,11,no
+ci_valida,puntos_guion,1,False,1.822.516-9,texto,Cédula de identidad: 1.822.516-9,21,32,si
+ci_valida,guion,1,False,4771978-9,columna,4771978-9,0,9,no
+ci_valida,guion,1,False,4771978-9,texto,Dato: 4771978-9,6,15,no
+ci_valida,plano,1,False,10963755,columna,10963755,0,8,no
+ci_valida,plano,1,False,10963755,texto,"El titular, con cédula 10963755, pidió el cambio.",23,31,si
+ci_valida,puntos_guion,1,False,5.112.823-3,columna,5.112.823-3,0,11,no
+ci_valida,puntos_guion,1,False,5.112.823-3,texto,Valor 5.112.823-3 cargado.,6,17,no
+ci_valida,guion,1,False,3635978-4,columna,3635978-4,0,9,no
+ci_valida,guion,1,False,3635978-4,texto,CI 3635978-4,3,12,si
+ci_valida,plano,1,False,27634925,columna,27634925,0,8,no
+ci_valida,plano,1,False,27634925,texto,Se registró el número 27634925 en el sistema.,22,30,no
+ci_valida,puntos_guion,1,False,4.332.101-7,columna,4.332.101-7,0,11,no
+ci_valida,puntos_guion,1,False,4.332.101-7,texto,CI 4.332.101-7,3,14,si
+ci_valida,guion,1,False,3109844-6,columna,3109844-6,0,9,no
+ci_valida,guion,1,False,3109844-6,texto,Dato: 3109844-6,6,15,no
+ci_valida,plano,1,False,39163657,columna,39163657,0,8,no
+ci_valida,plano,1,False,39163657,texto,CI 39163657,3,11,si
+ci_valida,puntos_guion,1,False,3.991.680-4,columna,3.991.680-4,0,11,no
+ci_valida,puntos_guion,1,False,3.991.680-4,texto,Valor 3.991.680-4 cargado.,6,17,no
+ci_valida,guion,1,False,4157006-0,columna,4157006-0,0,9,no
+ci_valida,guion,1,False,4157006-0,texto,Identificación del cliente: 4157006-0,28,37,si
+ci_valida,plano,1,False,53082845,columna,53082845,0,8,no
+ci_valida,plano,1,False,53082845,texto,Se registró el número 53082845 en el sistema.,22,30,no
+ci_valida,puntos_guion,1,False,1.640.217-9,columna,1.640.217-9,0,11,no
+ci_valida,puntos_guion,1,False,1.640.217-9,texto,C.I. 1.640.217-9,5,16,si
+ci_valida,guion,1,False,3855436-0,columna,3855436-0,0,9,no
+ci_valida,guion,1,False,3855436-0,texto,Dato: 3855436-0,6,15,no
+ci_valida,plano,1,False,17521641,columna,17521641,0,8,no
+ci_valida,plano,1,False,17521641,texto,CI 17521641,3,11,si
+ci_valida,puntos_guion,1,False,5.676.234-1,columna,5.676.234-1,0,11,no
+ci_valida,puntos_guion,1,False,5.676.234-1,texto,Valor 5.676.234-1 cargado.,6,17,no
+ci_valida,guion,1,False,5513614-1,columna,5513614-1,0,9,no
+ci_valida,guion,1,False,5513614-1,texto,C.I. 5513614-1,5,14,si
+ci_valida,plano,1,False,34504957,columna,34504957,0,8,no
+ci_valida,plano,1,False,34504957,texto,Valor 34504957 cargado.,6,14,no
+ci_valida,puntos_guion,1,False,3.412.579-9,columna,3.412.579-9,0,11,no
+ci_valida,puntos_guion,1,False,3.412.579-9,texto,Documento 3.412.579-9,10,21,si
+ci_valida,guion,1,False,4837350-4,columna,4837350-4,0,9,no
+ci_valida,guion,1,False,4837350-4,texto,Valor 4837350-4 cargado.,6,15,no
+ci_valida,plano,1,False,21818575,columna,21818575,0,8,no
+ci_valida,plano,1,False,21818575,texto,C.I. 21818575,5,13,si
+ci_valida,puntos_guion,1,False,5.843.778-0,columna,5.843.778-0,0,11,no
+ci_valida,puntos_guion,1,False,5.843.778-0,texto,Valor 5.843.778-0 cargado.,6,17,no
+ci_valida,guion,1,False,3592069-9,columna,3592069-9,0,9,no
+ci_valida,guion,1,False,3592069-9,texto,CI 3592069-9,3,12,si
+ci_valida,plano,1,False,12075283,columna,12075283,0,8,no
+ci_valida,plano,1,False,12075283,texto,Dato: 12075283,6,14,no
+ci_valida,puntos_guion,1,False,4.094.092-7,columna,4.094.092-7,0,11,no
+ci_valida,puntos_guion,1,False,4.094.092-7,texto,CI 4.094.092-7,3,14,si
+ci_valida,guion,1,False,4049613-6,columna,4049613-6,0,9,no
+ci_valida,guion,1,False,4049613-6,texto,Dato: 4049613-6,6,15,no
+ci_valida,plano,1,False,48677562,columna,48677562,0,8,no
+ci_valida,plano,1,False,48677562,texto,Cédula de identidad: 48677562,21,29,si
+ci_valida,puntos_guion,1,False,4.541.817-9,columna,4.541.817-9,0,11,no
+ci_valida,puntos_guion,1,False,4.541.817-9,texto,Se registró el número 4.541.817-9 en el sistema.,22,33,no
+ci_valida,guion,1,False,1760714-6,columna,1760714-6,0,9,no
+ci_valida,guion,1,False,1760714-6,texto,Cédula de identidad: 1760714-6,21,30,si
+ci_valida,plano,1,False,43451535,columna,43451535,0,8,no
+ci_valida,plano,1,False,43451535,texto,Valor 43451535 cargado.,6,14,no
+ci_valida,puntos_guion,1,False,5.913.357-9,columna,5.913.357-9,0,11,no
+ci_valida,puntos_guion,1,False,5.913.357-9,texto,Documento 5.913.357-9,10,21,si
+ci_valida,guion,1,False,5651055-4,columna,5651055-4,0,9,no
+ci_valida,guion,1,False,5651055-4,texto,Valor 5651055-4 cargado.,6,15,no
+ci_valida,plano,1,False,51813444,columna,51813444,0,8,no
+ci_valida,plano,1,False,51813444,texto,Identificación del cliente: 51813444,28,36,si
+ci_valida,puntos_guion,1,False,1.976.836-8,columna,1.976.836-8,0,11,no
+ci_valida,puntos_guion,1,False,1.976.836-8,texto,Se registró el número 1.976.836-8 en el sistema.,22,33,no
+ci_valida,guion,1,False,4568877-6,columna,4568877-6,0,9,no
+ci_valida,guion,1,False,4568877-6,texto,CI 4568877-6,3,12,si
+ci_valida,plano,1,False,52476453,columna,52476453,0,8,no
+ci_valida,plano,1,False,52476453,texto,Valor 52476453 cargado.,6,14,no
+ci_valida,puntos_guion,1,False,5.119.064-6,columna,5.119.064-6,0,11,no
+ci_valida,puntos_guion,1,False,5.119.064-6,texto,Documento 5.119.064-6,10,21,si
+ci_valida,guion,1,False,4339910-1,columna,4339910-1,0,9,no
+ci_valida,guion,1,False,4339910-1,texto,Dato: 4339910-1,6,15,no
+ci_valida,plano,1,False,54011051,columna,54011051,0,8,no
+ci_valida,plano,1,False,54011051,texto,Cédula de identidad: 54011051,21,29,si
+ci_valida,puntos_guion,1,False,3.169.658-1,columna,3.169.658-1,0,11,no
+ci_valida,puntos_guion,1,False,3.169.658-1,texto,Se registró el número 3.169.658-1 en el sistema.,22,33,no
+ci_valida,guion,1,False,4522931-0,columna,4522931-0,0,9,no
+ci_valida,guion,1,False,4522931-0,texto,CI 4522931-0,3,12,si
+ci_valida,plano,1,False,57311759,columna,57311759,0,8,no
+ci_valida,plano,1,False,57311759,texto,Dato: 57311759,6,14,no
+ci_valida,puntos_guion,1,False,5.019.736-4,columna,5.019.736-4,0,11,no
+ci_valida,puntos_guion,1,False,5.019.736-4,texto,Cédula de identidad: 5.019.736-4,21,32,si
+ci_valida,guion,1,False,5302931-2,columna,5302931-2,0,9,no
+ci_valida,guion,1,False,5302931-2,texto,Se registró el número 5302931-2 en el sistema.,22,31,no
+ci_valida,plano,1,False,53451919,columna,53451919,0,8,no
+ci_valida,plano,1,False,53451919,texto,"El titular, con cédula 53451919, pidió el cambio.",23,31,si
+ci_valida,puntos_guion,1,False,1.212.870-9,columna,1.212.870-9,0,11,no
+ci_valida,puntos_guion,1,False,1.212.870-9,texto,Dato: 1.212.870-9,6,17,no
+ci_valida,guion,1,False,5827780-7,columna,5827780-7,0,9,no
+ci_valida,guion,1,False,5827780-7,texto,Identificación del cliente: 5827780-7,28,37,si
+ci_valida,plano,1,False,28834516,columna,28834516,0,8,no
+ci_valida,plano,1,False,28834516,texto,Dato: 28834516,6,14,no
+ci_valida,puntos_guion,1,False,2.082.120-6,columna,2.082.120-6,0,11,no
+ci_valida,puntos_guion,1,False,2.082.120-6,texto,Identificación del cliente: 2.082.120-6,28,39,si
+ci_valida,guion,1,False,1410099-1,columna,1410099-1,0,9,no
+ci_valida,guion,1,False,1410099-1,texto,Valor 1410099-1 cargado.,6,15,no
+ci_valida,plano,1,False,53890589,columna,53890589,0,8,no
+ci_valida,plano,1,False,53890589,texto,Cédula de identidad: 53890589,21,29,si
+ci_valida,puntos_guion,1,False,1.860.473-1,columna,1.860.473-1,0,11,no
+ci_valida,puntos_guion,1,False,1.860.473-1,texto,Valor 1.860.473-1 cargado.,6,17,no
+ci_valida,guion,1,False,4602148-4,columna,4602148-4,0,9,no
+ci_valida,guion,1,False,4602148-4,texto,C.I. 4602148-4,5,14,si
+ci_valida,plano,1,False,49429841,columna,49429841,0,8,no
+ci_valida,plano,1,False,49429841,texto,Se registró el número 49429841 en el sistema.,22,30,no
+ci_valida,puntos_guion,1,False,2.194.643-7,columna,2.194.643-7,0,11,no
+ci_valida,puntos_guion,1,False,2.194.643-7,texto,Cédula de identidad: 2.194.643-7,21,32,si
+ci_valida,guion,1,False,5044257-5,columna,5044257-5,0,9,no
+ci_valida,guion,1,False,5044257-5,texto,Se registró el número 5044257-5 en el sistema.,22,31,no
+ci_valida,plano,1,False,29203813,columna,29203813,0,8,no
+ci_valida,plano,1,False,29203813,texto,CI 29203813,3,11,si
+ci_valida,puntos_guion,1,False,2.023.521-9,columna,2.023.521-9,0,11,no
+ci_valida,puntos_guion,1,False,2.023.521-9,texto,Dato: 2.023.521-9,6,17,no
+ci_valida,guion,1,False,4831885-7,columna,4831885-7,0,9,no
+ci_valida,guion,1,False,4831885-7,texto,"El titular, con cédula 4831885-7, pidió el cambio.",23,32,si
+ci_valida,plano,1,False,49376632,columna,49376632,0,8,no
+ci_valida,plano,1,False,49376632,texto,Dato: 49376632,6,14,no
+ci_valida,puntos_guion,1,False,5.577.095-3,columna,5.577.095-3,0,11,no
+ci_valida,puntos_guion,1,False,5.577.095-3,texto,"El titular, con cédula 5.577.095-3, pidió el cambio.",23,34,si
+ci_valida,guion,1,False,3105594-7,columna,3105594-7,0,9,no
+ci_valida,guion,1,False,3105594-7,texto,Se registró el número 3105594-7 en el sistema.,22,31,no
+ci_valida,plano,1,False,56959099,columna,56959099,0,8,no
+ci_valida,plano,1,False,56959099,texto,Identificación del cliente: 56959099,28,36,si
+ci_valida,puntos_guion,1,False,4.372.894-4,columna,4.372.894-4,0,11,no
+ci_valida,puntos_guion,1,False,4.372.894-4,texto,Se registró el número 4.372.894-4 en el sistema.,22,33,no
+ci_valida,guion,1,False,3580564-1,columna,3580564-1,0,9,no
+ci_valida,guion,1,False,3580564-1,texto,Identificación del cliente: 3580564-1,28,37,si
+ci_valida,plano,1,False,55982033,columna,55982033,0,8,no
+ci_valida,plano,1,False,55982033,texto,Dato: 55982033,6,14,no
+ci_valida,puntos_guion,1,False,5.210.239-7,columna,5.210.239-7,0,11,no
+ci_valida,puntos_guion,1,False,5.210.239-7,texto,Cédula de identidad: 5.210.239-7,21,32,si
+ci_valida,guion,1,False,5017244-3,columna,5017244-3,0,9,no
+ci_valida,guion,1,False,5017244-3,texto,Dato: 5017244-3,6,15,no
+ci_valida,plano,1,False,43717840,columna,43717840,0,8,no
+ci_valida,plano,1,False,43717840,texto,C.I. 43717840,5,13,si
+ci_valida,puntos_guion,1,False,4.632.827-8,columna,4.632.827-8,0,11,no
+ci_valida,puntos_guion,1,False,4.632.827-8,texto,Valor 4.632.827-8 cargado.,6,17,no
+ci_valida,guion,1,False,2698956-1,columna,2698956-1,0,9,no
+ci_valida,guion,1,False,2698956-1,texto,Documento 2698956-1,10,19,si
+ci_valida,plano,1,False,34693899,columna,34693899,0,8,no
+ci_valida,plano,1,False,34693899,texto,Se registró el número 34693899 en el sistema.,22,30,no
+ci_valida,puntos_guion,1,False,3.256.837-9,columna,3.256.837-9,0,11,no
+ci_valida,puntos_guion,1,False,3.256.837-9,texto,C.I. 3.256.837-9,5,16,si
+ci_valida,guion,1,False,1077820-9,columna,1077820-9,0,9,no
+ci_valida,guion,1,False,1077820-9,texto,Se registró el número 1077820-9 en el sistema.,22,31,no
+ci_valida,plano,1,False,12777401,columna,12777401,0,8,no
+ci_valida,plano,1,False,12777401,texto,Cédula de identidad: 12777401,21,29,si
+ci_valida,puntos_guion,1,False,2.256.980-8,columna,2.256.980-8,0,11,no
+ci_valida,puntos_guion,1,False,2.256.980-8,texto,Dato: 2.256.980-8,6,17,no
+ci_valida,guion,1,False,4843890-2,columna,4843890-2,0,9,no
+ci_valida,guion,1,False,4843890-2,texto,CI 4843890-2,3,12,si
+ci_valida,plano,1,False,53863093,columna,53863093,0,8,no
+ci_valida,plano,1,False,53863093,texto,Dato: 53863093,6,14,no
+ci_valida,puntos_guion,1,False,5.106.370-0,columna,5.106.370-0,0,11,no
+ci_valida,puntos_guion,1,False,5.106.370-0,texto,CI 5.106.370-0,3,14,si
+ci_valida,guion,1,False,4019360-5,columna,4019360-5,0,9,no
+ci_valida,guion,1,False,4019360-5,texto,Dato: 4019360-5,6,15,no
+ci_valida,plano,1,False,26763595,columna,26763595,0,8,no
+ci_valida,plano,1,False,26763595,texto,CI 26763595,3,11,si
+ci_valida,puntos_guion,1,False,3.181.965-2,columna,3.181.965-2,0,11,no
+ci_valida,puntos_guion,1,False,3.181.965-2,texto,Dato: 3.181.965-2,6,17,no
+ci_mal_digitada,puntos_guion,1,True,5.073.249-1,columna,5.073.249-1,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.073.249-1,texto,Documento 5.073.249-1,10,21,si
+ci_mal_digitada,guion,1,True,5288816-5,columna,5288816-5,0,9,no
+ci_mal_digitada,guion,1,True,5288816-5,texto,Valor 5288816-5 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,46425807,columna,46425807,0,8,no
+ci_mal_digitada,plano,1,True,46425807,texto,Documento 46425807,10,18,si
+ci_mal_digitada,puntos_guion,1,True,1.282.024-5,columna,1.282.024-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.282.024-5,texto,Se registró el número 1.282.024-5 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,3656312-7,columna,3656312-7,0,9,no
+ci_mal_digitada,guion,1,True,3656312-7,texto,Documento 3656312-7,10,19,si
+ci_mal_digitada,plano,1,True,18252205,columna,18252205,0,8,no
+ci_mal_digitada,plano,1,True,18252205,texto,Valor 18252205 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,5.321.587-3,columna,5.321.587-3,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.321.587-3,texto,C.I. 5.321.587-3,5,16,si
+ci_mal_digitada,guion,1,True,4799374-2,columna,4799374-2,0,9,no
+ci_mal_digitada,guion,1,True,4799374-2,texto,Valor 4799374-2 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,45716727,columna,45716727,0,8,no
+ci_mal_digitada,plano,1,True,45716727,texto,CI 45716727,3,11,si
+ci_mal_digitada,puntos_guion,1,True,1.539.346-7,columna,1.539.346-7,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.539.346-7,texto,Se registró el número 1.539.346-7 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,5181056-7,columna,5181056-7,0,9,no
+ci_mal_digitada,guion,1,True,5181056-7,texto,Identificación del cliente: 5181056-7,28,37,si
+ci_mal_digitada,plano,1,True,18108640,columna,18108640,0,8,no
+ci_mal_digitada,plano,1,True,18108640,texto,Se registró el número 18108640 en el sistema.,22,30,no
+ci_mal_digitada,puntos_guion,1,True,4.450.325-5,columna,4.450.325-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.450.325-5,texto,Documento 4.450.325-5,10,21,si
+ci_mal_digitada,guion,1,True,4769796-6,columna,4769796-6,0,9,no
+ci_mal_digitada,guion,1,True,4769796-6,texto,Dato: 4769796-6,6,15,no
+ci_mal_digitada,plano,1,True,17731661,columna,17731661,0,8,no
+ci_mal_digitada,plano,1,True,17731661,texto,CI 17731661,3,11,si
+ci_mal_digitada,puntos_guion,1,True,4.785.194-0,columna,4.785.194-0,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.785.194-0,texto,Dato: 4.785.194-0,6,17,no
+ci_mal_digitada,guion,1,True,1696804-0,columna,1696804-0,0,9,no
+ci_mal_digitada,guion,1,True,1696804-0,texto,"El titular, con cédula 1696804-0, pidió el cambio.",23,32,si
+ci_mal_digitada,plano,1,True,30790126,columna,30790126,0,8,no
+ci_mal_digitada,plano,1,True,30790126,texto,Dato: 30790126,6,14,no
+ci_mal_digitada,puntos_guion,1,True,1.374.627-6,columna,1.374.627-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.374.627-6,texto,Identificación del cliente: 1.374.627-6,28,39,si
+ci_mal_digitada,guion,1,True,3252646-6,columna,3252646-6,0,9,no
+ci_mal_digitada,guion,1,True,3252646-6,texto,Se registró el número 3252646-6 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,22982281,columna,22982281,0,8,no
+ci_mal_digitada,plano,1,True,22982281,texto,C.I. 22982281,5,13,si
+ci_mal_digitada,puntos_guion,1,True,3.629.348-7,columna,3.629.348-7,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.629.348-7,texto,Valor 3.629.348-7 cargado.,6,17,no
+ci_mal_digitada,guion,1,True,2131326-7,columna,2131326-7,0,9,no
+ci_mal_digitada,guion,1,True,2131326-7,texto,"El titular, con cédula 2131326-7, pidió el cambio.",23,32,si
+ci_mal_digitada,plano,1,True,28700523,columna,28700523,0,8,no
+ci_mal_digitada,plano,1,True,28700523,texto,Dato: 28700523,6,14,no
+ci_mal_digitada,puntos_guion,1,True,5.931.952-4,columna,5.931.952-4,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.931.952-4,texto,"El titular, con cédula 5.931.952-4, pidió el cambio.",23,34,si
+ci_mal_digitada,guion,1,True,5233909-2,columna,5233909-2,0,9,no
+ci_mal_digitada,guion,1,True,5233909-2,texto,Se registró el número 5233909-2 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,17082775,columna,17082775,0,8,no
+ci_mal_digitada,plano,1,True,17082775,texto,Cédula de identidad: 17082775,21,29,si
+ci_mal_digitada,puntos_guion,1,True,2.343.196-2,columna,2.343.196-2,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.343.196-2,texto,Se registró el número 2.343.196-2 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,5915969-3,columna,5915969-3,0,9,no
+ci_mal_digitada,guion,1,True,5915969-3,texto,CI 5915969-3,3,12,si
+ci_mal_digitada,plano,1,True,52589128,columna,52589128,0,8,no
+ci_mal_digitada,plano,1,True,52589128,texto,Valor 52589128 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,4.274.973-6,columna,4.274.973-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.274.973-6,texto,Documento 4.274.973-6,10,21,si
+ci_mal_digitada,guion,1,True,5362335-8,columna,5362335-8,0,9,no
+ci_mal_digitada,guion,1,True,5362335-8,texto,Se registró el número 5362335-8 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,41541680,columna,41541680,0,8,no
+ci_mal_digitada,plano,1,True,41541680,texto,"El titular, con cédula 41541680, pidió el cambio.",23,31,si
+ci_mal_digitada,puntos_guion,1,True,1.890.316-6,columna,1.890.316-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.890.316-6,texto,Valor 1.890.316-6 cargado.,6,17,no
+ci_mal_digitada,guion,1,True,1616003-3,columna,1616003-3,0,9,no
+ci_mal_digitada,guion,1,True,1616003-3,texto,Documento 1616003-3,10,19,si
+ci_mal_digitada,plano,1,True,39109966,columna,39109966,0,8,no
+ci_mal_digitada,plano,1,True,39109966,texto,Dato: 39109966,6,14,no
+ci_mal_digitada,puntos_guion,1,True,1.216.344-5,columna,1.216.344-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.216.344-5,texto,C.I. 1.216.344-5,5,16,si
+ci_mal_digitada,guion,1,True,5281443-1,columna,5281443-1,0,9,no
+ci_mal_digitada,guion,1,True,5281443-1,texto,Valor 5281443-1 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,37494502,columna,37494502,0,8,no
+ci_mal_digitada,plano,1,True,37494502,texto,"El titular, con cédula 37494502, pidió el cambio.",23,31,si
+ci_mal_digitada,puntos_guion,1,True,4.776.051-8,columna,4.776.051-8,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.776.051-8,texto,Dato: 4.776.051-8,6,17,no
+ci_mal_digitada,guion,1,True,2018149-6,columna,2018149-6,0,9,no
+ci_mal_digitada,guion,1,True,2018149-6,texto,Documento 2018149-6,10,19,si
+ci_mal_digitada,plano,1,True,49139807,columna,49139807,0,8,no
+ci_mal_digitada,plano,1,True,49139807,texto,Valor 49139807 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,2.290.927-7,columna,2.290.927-7,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.290.927-7,texto,CI 2.290.927-7,3,14,si
+ci_mal_digitada,guion,1,True,2736321-6,columna,2736321-6,0,9,no
+ci_mal_digitada,guion,1,True,2736321-6,texto,Se registró el número 2736321-6 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,38220856,columna,38220856,0,8,no
+ci_mal_digitada,plano,1,True,38220856,texto,Identificación del cliente: 38220856,28,36,si
+ci_mal_digitada,puntos_guion,1,True,2.957.284-6,columna,2.957.284-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.957.284-6,texto,Dato: 2.957.284-6,6,17,no
+ci_mal_digitada,guion,1,True,5591537-6,columna,5591537-6,0,9,no
+ci_mal_digitada,guion,1,True,5591537-6,texto,Documento 5591537-6,10,19,si
+ci_mal_digitada,plano,1,True,12864935,columna,12864935,0,8,no
+ci_mal_digitada,plano,1,True,12864935,texto,Dato: 12864935,6,14,no
+ci_mal_digitada,puntos_guion,1,True,2.454.281-3,columna,2.454.281-3,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.454.281-3,texto,Identificación del cliente: 2.454.281-3,28,39,si
+ci_mal_digitada,guion,1,True,5569832-0,columna,5569832-0,0,9,no
+ci_mal_digitada,guion,1,True,5569832-0,texto,Se registró el número 5569832-0 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,47901481,columna,47901481,0,8,no
+ci_mal_digitada,plano,1,True,47901481,texto,"El titular, con cédula 47901481, pidió el cambio.",23,31,si
+ci_mal_digitada,puntos_guion,1,True,5.058.750-8,columna,5.058.750-8,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.058.750-8,texto,Se registró el número 5.058.750-8 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,2083302-4,columna,2083302-4,0,9,no
+ci_mal_digitada,guion,1,True,2083302-4,texto,Documento 2083302-4,10,19,si
+ci_mal_digitada,plano,1,True,28347855,columna,28347855,0,8,no
+ci_mal_digitada,plano,1,True,28347855,texto,Se registró el número 28347855 en el sistema.,22,30,no
+ci_mal_digitada,puntos_guion,1,True,2.155.293-4,columna,2.155.293-4,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.155.293-4,texto,"El titular, con cédula 2.155.293-4, pidió el cambio.",23,34,si
+ci_mal_digitada,guion,1,True,2560324-0,columna,2560324-0,0,9,no
+ci_mal_digitada,guion,1,True,2560324-0,texto,Valor 2560324-0 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,32884708,columna,32884708,0,8,no
+ci_mal_digitada,plano,1,True,32884708,texto,C.I. 32884708,5,13,si
+ci_mal_digitada,puntos_guion,1,True,5.471.219-7,columna,5.471.219-7,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.471.219-7,texto,Se registró el número 5.471.219-7 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,1659837-3,columna,1659837-3,0,9,no
+ci_mal_digitada,guion,1,True,1659837-3,texto,Documento 1659837-3,10,19,si
+ci_mal_digitada,plano,1,True,35577647,columna,35577647,0,8,no
+ci_mal_digitada,plano,1,True,35577647,texto,Dato: 35577647,6,14,no
+ci_mal_digitada,puntos_guion,1,True,3.886.234-2,columna,3.886.234-2,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.886.234-2,texto,CI 3.886.234-2,3,14,si
+ci_mal_digitada,guion,1,True,3209925-1,columna,3209925-1,0,9,no
+ci_mal_digitada,guion,1,True,3209925-1,texto,Se registró el número 3209925-1 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,51741917,columna,51741917,0,8,no
+ci_mal_digitada,plano,1,True,51741917,texto,CI 51741917,3,11,si
+ci_mal_digitada,puntos_guion,1,True,3.413.153-4,columna,3.413.153-4,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.413.153-4,texto,Valor 3.413.153-4 cargado.,6,17,no
+ci_mal_digitada,guion,1,True,2484467-4,columna,2484467-4,0,9,no
+ci_mal_digitada,guion,1,True,2484467-4,texto,Identificación del cliente: 2484467-4,28,37,si
+ci_mal_digitada,plano,1,True,53564986,columna,53564986,0,8,no
+ci_mal_digitada,plano,1,True,53564986,texto,Se registró el número 53564986 en el sistema.,22,30,no
+ci_mal_digitada,puntos_guion,1,True,4.729.431-5,columna,4.729.431-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.729.431-5,texto,Identificación del cliente: 4.729.431-5,28,39,si
+ci_mal_digitada,guion,1,True,5422909-3,columna,5422909-3,0,9,no
+ci_mal_digitada,guion,1,True,5422909-3,texto,Valor 5422909-3 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,32970740,columna,32970740,0,8,no
+ci_mal_digitada,plano,1,True,32970740,texto,CI 32970740,3,11,si
+ci_mal_digitada,puntos_guion,1,True,2.797.938-1,columna,2.797.938-1,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.797.938-1,texto,Dato: 2.797.938-1,6,17,no
+ci_mal_digitada,guion,1,True,1041153-8,columna,1041153-8,0,9,no
+ci_mal_digitada,guion,1,True,1041153-8,texto,CI 1041153-8,3,12,si
+ci_mal_digitada,plano,1,True,48093817,columna,48093817,0,8,no
+ci_mal_digitada,plano,1,True,48093817,texto,Valor 48093817 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,4.422.572-6,columna,4.422.572-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,4.422.572-6,texto,C.I. 4.422.572-6,5,16,si
+ci_mal_digitada,guion,1,True,2530513-3,columna,2530513-3,0,9,no
+ci_mal_digitada,guion,1,True,2530513-3,texto,Se registró el número 2530513-3 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,39523719,columna,39523719,0,8,no
+ci_mal_digitada,plano,1,True,39523719,texto,Cédula de identidad: 39523719,21,29,si
+ci_mal_digitada,puntos_guion,1,True,3.950.287-8,columna,3.950.287-8,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.950.287-8,texto,Se registró el número 3.950.287-8 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,5801070-9,columna,5801070-9,0,9,no
+ci_mal_digitada,guion,1,True,5801070-9,texto,CI 5801070-9,3,12,si
+ci_mal_digitada,plano,1,True,28164892,columna,28164892,0,8,no
+ci_mal_digitada,plano,1,True,28164892,texto,Valor 28164892 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,3.352.771-5,columna,3.352.771-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.352.771-5,texto,Cédula de identidad: 3.352.771-5,21,32,si
+ci_mal_digitada,guion,1,True,5765077-9,columna,5765077-9,0,9,no
+ci_mal_digitada,guion,1,True,5765077-9,texto,Se registró el número 5765077-9 en el sistema.,22,31,no
+ci_mal_digitada,plano,1,True,57801228,columna,57801228,0,8,no
+ci_mal_digitada,plano,1,True,57801228,texto,Documento 57801228,10,18,si
+ci_mal_digitada,puntos_guion,1,True,5.721.371-6,columna,5.721.371-6,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.721.371-6,texto,Se registró el número 5.721.371-6 en el sistema.,22,33,no
+ci_mal_digitada,guion,1,True,5661836-3,columna,5661836-3,0,9,no
+ci_mal_digitada,guion,1,True,5661836-3,texto,"El titular, con cédula 5661836-3, pidió el cambio.",23,32,si
+ci_mal_digitada,plano,1,True,18510725,columna,18510725,0,8,no
+ci_mal_digitada,plano,1,True,18510725,texto,Se registró el número 18510725 en el sistema.,22,30,no
+ci_mal_digitada,puntos_guion,1,True,1.808.919-4,columna,1.808.919-4,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.808.919-4,texto,Cédula de identidad: 1.808.919-4,21,32,si
+ci_mal_digitada,guion,1,True,2436759-3,columna,2436759-3,0,9,no
+ci_mal_digitada,guion,1,True,2436759-3,texto,Valor 2436759-3 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,15068902,columna,15068902,0,8,no
+ci_mal_digitada,plano,1,True,15068902,texto,"El titular, con cédula 15068902, pidió el cambio.",23,31,si
+ci_mal_digitada,puntos_guion,1,True,2.556.046-5,columna,2.556.046-5,0,11,no
+ci_mal_digitada,puntos_guion,1,True,2.556.046-5,texto,Dato: 2.556.046-5,6,17,no
+ci_mal_digitada,guion,1,True,5249892-0,columna,5249892-0,0,9,no
+ci_mal_digitada,guion,1,True,5249892-0,texto,C.I. 5249892-0,5,14,si
+ci_mal_digitada,plano,1,True,33218490,columna,33218490,0,8,no
+ci_mal_digitada,plano,1,True,33218490,texto,Valor 33218490 cargado.,6,14,no
+ci_mal_digitada,puntos_guion,1,True,3.441.388-1,columna,3.441.388-1,0,11,no
+ci_mal_digitada,puntos_guion,1,True,3.441.388-1,texto,Identificación del cliente: 3.441.388-1,28,39,si
+ci_mal_digitada,guion,1,True,2353844-7,columna,2353844-7,0,9,no
+ci_mal_digitada,guion,1,True,2353844-7,texto,Valor 2353844-7 cargado.,6,15,no
+ci_mal_digitada,plano,1,True,31485247,columna,31485247,0,8,no
+ci_mal_digitada,plano,1,True,31485247,texto,Identificación del cliente: 31485247,28,36,si
+ci_mal_digitada,puntos_guion,1,True,1.116.354-7,columna,1.116.354-7,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.116.354-7,texto,Valor 1.116.354-7 cargado.,6,17,no
+ci_mal_digitada,guion,1,True,3156224-6,columna,3156224-6,0,9,no
+ci_mal_digitada,guion,1,True,3156224-6,texto,Cédula de identidad: 3156224-6,21,30,si
+ci_mal_digitada,plano,1,True,11294364,columna,11294364,0,8,no
+ci_mal_digitada,plano,1,True,11294364,texto,Dato: 11294364,6,14,no
+ci_mal_digitada,puntos_guion,1,True,1.809.080-3,columna,1.809.080-3,0,11,no
+ci_mal_digitada,puntos_guion,1,True,1.809.080-3,texto,Cédula de identidad: 1.809.080-3,21,32,si
+ci_mal_digitada,guion,1,True,1192750-1,columna,1192750-1,0,9,no
+ci_mal_digitada,guion,1,True,1192750-1,texto,Dato: 1192750-1,6,15,no
+ci_mal_digitada,plano,1,True,20319699,columna,20319699,0,8,no
+ci_mal_digitada,plano,1,True,20319699,texto,Documento 20319699,10,18,si
+ci_mal_digitada,puntos_guion,1,True,5.707.504-8,columna,5.707.504-8,0,11,no
+ci_mal_digitada,puntos_guion,1,True,5.707.504-8,texto,Valor 5.707.504-8 cargado.,6,17,no
+telefono_movil,,0,False,+598 92 898 740,columna,+598 92 898 740,0,15,no
+telefono_movil,,0,False,+598 92 898 740,texto,Teléfono: +598 92 898 740,10,25,no
+telefono_movil,,0,False,+598 91 729 423,columna,+598 91 729 423,0,15,no
+telefono_movil,,0,False,+598 91 729 423,texto,Teléfono: +598 91 729 423,10,25,no
+telefono_movil,,0,False,090 708 573,columna,090 708 573,0,11,no
+telefono_movil,,0,False,090 708 573,texto,Llamar al 090 708 573,10,21,no
+telefono_movil,,0,False,092483613,columna,092483613,0,9,no
+telefono_movil,,0,False,092483613,texto,Contacto 092483613,9,18,no
+telefono_movil,,0,False,+598 98 398 159,columna,+598 98 398 159,0,15,no
+telefono_movil,,0,False,+598 98 398 159,texto,Contacto +598 98 398 159,9,24,no
+telefono_movil,,0,False,+598 92 547 388,columna,+598 92 547 388,0,15,no
+telefono_movil,,0,False,+598 92 547 388,texto,Llamar al +598 92 547 388,10,25,no
+telefono_movil,,0,False,098 396 844,columna,098 396 844,0,11,no
+telefono_movil,,0,False,098 396 844,texto,Contacto 098 396 844,9,20,no
+telefono_movil,,0,False,094 886 526,columna,094 886 526,0,11,no
+telefono_movil,,0,False,094 886 526,texto,Teléfono: 094 886 526,10,21,no
+telefono_movil,,0,False,+598 95 450 157,columna,+598 95 450 157,0,15,no
+telefono_movil,,0,False,+598 95 450 157,texto,Teléfono: +598 95 450 157,10,25,no
+telefono_movil,,0,False,095 266 733,columna,095 266 733,0,11,no
+telefono_movil,,0,False,095 266 733,texto,Teléfono: 095 266 733,10,21,no
+telefono_movil,,0,False,+598 98 635 763,columna,+598 98 635 763,0,15,no
+telefono_movil,,0,False,+598 98 635 763,texto,Contacto +598 98 635 763,9,24,no
+telefono_movil,,0,False,099129692,columna,099129692,0,9,no
+telefono_movil,,0,False,099129692,texto,Teléfono: 099129692,10,19,no
+telefono_movil,,0,False,095493345,columna,095493345,0,9,no
+telefono_movil,,0,False,095493345,texto,Contacto 095493345,9,18,no
+telefono_movil,,0,False,+598 98 324 287,columna,+598 98 324 287,0,15,no
+telefono_movil,,0,False,+598 98 324 287,texto,Llamar al +598 98 324 287,10,25,no
+telefono_movil,,0,False,+598 99 777 800,columna,+598 99 777 800,0,15,no
+telefono_movil,,0,False,+598 99 777 800,texto,Llamar al +598 99 777 800,10,25,no
+telefono_movil,,0,False,096 361 905,columna,096 361 905,0,11,no
+telefono_movil,,0,False,096 361 905,texto,Llamar al 096 361 905,10,21,no
+telefono_movil,,0,False,096383590,columna,096383590,0,9,no
+telefono_movil,,0,False,096383590,texto,Contacto 096383590,9,18,no
+telefono_movil,,0,False,092 241 741,columna,092 241 741,0,11,no
+telefono_movil,,0,False,092 241 741,texto,Teléfono: 092 241 741,10,21,no
+telefono_movil,,0,False,+598 96 138 943,columna,+598 96 138 943,0,15,no
+telefono_movil,,0,False,+598 96 138 943,texto,Contacto +598 96 138 943,9,24,no
+telefono_movil,,0,False,+598 99 371 632,columna,+598 99 371 632,0,15,no
+telefono_movil,,0,False,+598 99 371 632,texto,Teléfono: +598 99 371 632,10,25,no
+telefono_movil,,0,False,+598 95 157 111,columna,+598 95 157 111,0,15,no
+telefono_movil,,0,False,+598 95 157 111,texto,Teléfono: +598 95 157 111,10,25,no
+telefono_movil,,0,False,+598 98 581 795,columna,+598 98 581 795,0,15,no
+telefono_movil,,0,False,+598 98 581 795,texto,Teléfono: +598 98 581 795,10,25,no
+telefono_movil,,0,False,+598 92 254 508,columna,+598 92 254 508,0,15,no
+telefono_movil,,0,False,+598 92 254 508,texto,Contacto +598 92 254 508,9,24,no
+telefono_movil,,0,False,098909675,columna,098909675,0,9,no
+telefono_movil,,0,False,098909675,texto,Llamar al 098909675,10,19,no
+telefono_movil,,0,False,091981483,columna,091981483,0,9,no
+telefono_movil,,0,False,091981483,texto,Contacto 091981483,9,18,no
+telefono_movil,,0,False,+598 92 568 585,columna,+598 92 568 585,0,15,no
+telefono_movil,,0,False,+598 92 568 585,texto,Contacto +598 92 568 585,9,24,no
+telefono_movil,,0,False,094419262,columna,094419262,0,9,no
+telefono_movil,,0,False,094419262,texto,Llamar al 094419262,10,19,no
+telefono_movil,,0,False,+598 97 596 933,columna,+598 97 596 933,0,15,no
+telefono_movil,,0,False,+598 97 596 933,texto,Teléfono: +598 97 596 933,10,25,no
+telefono_movil,,0,False,099 518 914,columna,099 518 914,0,11,no
+telefono_movil,,0,False,099 518 914,texto,Teléfono: 099 518 914,10,21,no
+telefono_movil,,0,False,096406659,columna,096406659,0,9,no
+telefono_movil,,0,False,096406659,texto,Llamar al 096406659,10,19,no
+telefono_movil,,0,False,+598 91 831 118,columna,+598 91 831 118,0,15,no
+telefono_movil,,0,False,+598 91 831 118,texto,Teléfono: +598 91 831 118,10,25,no
+telefono_movil,,0,False,092970812,columna,092970812,0,9,no
+telefono_movil,,0,False,092970812,texto,Teléfono: 092970812,10,19,no
+telefono_movil,,0,False,+598 96 145 651,columna,+598 96 145 651,0,15,no
+telefono_movil,,0,False,+598 96 145 651,texto,Llamar al +598 96 145 651,10,25,no
+telefono_movil,,0,False,091 759 777,columna,091 759 777,0,11,no
+telefono_movil,,0,False,091 759 777,texto,Teléfono: 091 759 777,10,21,no
+telefono_movil,,0,False,+598 97 245 441,columna,+598 97 245 441,0,15,no
+telefono_movil,,0,False,+598 97 245 441,texto,Contacto +598 97 245 441,9,24,no
+telefono_movil,,0,False,+598 97 417 706,columna,+598 97 417 706,0,15,no
+telefono_movil,,0,False,+598 97 417 706,texto,Teléfono: +598 97 417 706,10,25,no
+telefono_movil,,0,False,+598 96 294 402,columna,+598 96 294 402,0,15,no
+telefono_movil,,0,False,+598 96 294 402,texto,Teléfono: +598 96 294 402,10,25,no
+telefono_movil,,0,False,+598 92 465 293,columna,+598 92 465 293,0,15,no
+telefono_movil,,0,False,+598 92 465 293,texto,Llamar al +598 92 465 293,10,25,no
+telefono_movil,,0,False,094109720,columna,094109720,0,9,no
+telefono_movil,,0,False,094109720,texto,Teléfono: 094109720,10,19,no
+telefono_movil,,0,False,+598 92 464 895,columna,+598 92 464 895,0,15,no
+telefono_movil,,0,False,+598 92 464 895,texto,Teléfono: +598 92 464 895,10,25,no
+telefono_movil,,0,False,094839130,columna,094839130,0,9,no
+telefono_movil,,0,False,094839130,texto,Teléfono: 094839130,10,19,no
+telefono_movil,,0,False,+598 92 248 219,columna,+598 92 248 219,0,15,no
+telefono_movil,,0,False,+598 92 248 219,texto,Llamar al +598 92 248 219,10,25,no
+telefono_movil,,0,False,093821885,columna,093821885,0,9,no
+telefono_movil,,0,False,093821885,texto,Contacto 093821885,9,18,no
+telefono_movil,,0,False,095 476 409,columna,095 476 409,0,11,no
+telefono_movil,,0,False,095 476 409,texto,Teléfono: 095 476 409,10,21,no
+telefono_movil,,0,False,093724229,columna,093724229,0,9,no
+telefono_movil,,0,False,093724229,texto,Contacto 093724229,9,18,no
+telefono_movil,,0,False,096 209 994,columna,096 209 994,0,11,no
+telefono_movil,,0,False,096 209 994,texto,Contacto 096 209 994,9,20,no
+telefono_movil,,0,False,090 368 731,columna,090 368 731,0,11,no
+telefono_movil,,0,False,090 368 731,texto,Teléfono: 090 368 731,10,21,no
+telefono_movil,,0,False,+598 96 585 668,columna,+598 96 585 668,0,15,no
+telefono_movil,,0,False,+598 96 585 668,texto,Llamar al +598 96 585 668,10,25,no
+telefono_movil,,0,False,092948799,columna,092948799,0,9,no
+telefono_movil,,0,False,092948799,texto,Teléfono: 092948799,10,19,no
+telefono_movil,,0,False,099 453 184,columna,099 453 184,0,11,no
+telefono_movil,,0,False,099 453 184,texto,Llamar al 099 453 184,10,21,no
+telefono_movil,,0,False,+598 97 606 371,columna,+598 97 606 371,0,15,no
+telefono_movil,,0,False,+598 97 606 371,texto,Teléfono: +598 97 606 371,10,25,no
+telefono_movil,,0,False,+598 91 272 618,columna,+598 91 272 618,0,15,no
+telefono_movil,,0,False,+598 91 272 618,texto,Contacto +598 91 272 618,9,24,no
+telefono_movil,,0,False,099430772,columna,099430772,0,9,no
+telefono_movil,,0,False,099430772,texto,Contacto 099430772,9,18,no
+telefono_movil,,0,False,092421301,columna,092421301,0,9,no
+telefono_movil,,0,False,092421301,texto,Contacto 092421301,9,18,no
+telefono_movil,,0,False,095986456,columna,095986456,0,9,no
+telefono_movil,,0,False,095986456,texto,Teléfono: 095986456,10,19,no
+telefono_movil,,0,False,099 951 922,columna,099 951 922,0,11,no
+telefono_movil,,0,False,099 951 922,texto,Llamar al 099 951 922,10,21,no
+telefono_movil,,0,False,+598 98 552 772,columna,+598 98 552 772,0,15,no
+telefono_movil,,0,False,+598 98 552 772,texto,Teléfono: +598 98 552 772,10,25,no
+telefono_movil,,0,False,090 541 374,columna,090 541 374,0,11,no
+telefono_movil,,0,False,090 541 374,texto,Teléfono: 090 541 374,10,21,no
+telefono_movil,,0,False,097372987,columna,097372987,0,9,no
+telefono_movil,,0,False,097372987,texto,Llamar al 097372987,10,19,no
+telefono_movil,,0,False,098658374,columna,098658374,0,9,no
+telefono_movil,,0,False,098658374,texto,Llamar al 098658374,10,19,no
+telefono_movil,,0,False,096674226,columna,096674226,0,9,no
+telefono_movil,,0,False,096674226,texto,Teléfono: 096674226,10,19,no
+telefono_movil,,0,False,098 569 748,columna,098 569 748,0,11,no
+telefono_movil,,0,False,098 569 748,texto,Contacto 098 569 748,9,20,no
+telefono_movil,,0,False,092833790,columna,092833790,0,9,no
+telefono_movil,,0,False,092833790,texto,Teléfono: 092833790,10,19,no
+telefono_movil,,0,False,+598 97 795 794,columna,+598 97 795 794,0,15,no
+telefono_movil,,0,False,+598 97 795 794,texto,Teléfono: +598 97 795 794,10,25,no
+telefono_movil,,0,False,091 783 882,columna,091 783 882,0,11,no
+telefono_movil,,0,False,091 783 882,texto,Contacto 091 783 882,9,20,no
+telefono_movil,,0,False,094460438,columna,094460438,0,9,no
+telefono_movil,,0,False,094460438,texto,Contacto 094460438,9,18,no
+telefono_movil,,0,False,+598 91 277 672,columna,+598 91 277 672,0,15,no
+telefono_movil,,0,False,+598 91 277 672,texto,Contacto +598 91 277 672,9,24,no
+telefono_movil,,0,False,+598 98 233 759,columna,+598 98 233 759,0,15,no
+telefono_movil,,0,False,+598 98 233 759,texto,Llamar al +598 98 233 759,10,25,no
+telefono_movil,,0,False,094952921,columna,094952921,0,9,no
+telefono_movil,,0,False,094952921,texto,Contacto 094952921,9,18,no
+telefono_movil,,0,False,+598 96 112 325,columna,+598 96 112 325,0,15,no
+telefono_movil,,0,False,+598 96 112 325,texto,Teléfono: +598 96 112 325,10,25,no
+telefono_movil,,0,False,093 776 972,columna,093 776 972,0,11,no
+telefono_movil,,0,False,093 776 972,texto,Teléfono: 093 776 972,10,21,no
+telefono_movil,,0,False,098314568,columna,098314568,0,9,no
+telefono_movil,,0,False,098314568,texto,Teléfono: 098314568,10,19,no
+telefono_movil,,0,False,+598 97 745 669,columna,+598 97 745 669,0,15,no
+telefono_movil,,0,False,+598 97 745 669,texto,Contacto +598 97 745 669,9,24,no
+telefono_movil,,0,False,092 651 887,columna,092 651 887,0,11,no
+telefono_movil,,0,False,092 651 887,texto,Contacto 092 651 887,9,20,no
+telefono_movil,,0,False,+598 97 324 720,columna,+598 97 324 720,0,15,no
+telefono_movil,,0,False,+598 97 324 720,texto,Llamar al +598 97 324 720,10,25,no
+telefono_movil,,0,False,094822186,columna,094822186,0,9,no
+telefono_movil,,0,False,094822186,texto,Teléfono: 094822186,10,19,no
+telefono_movil,,0,False,098 634 797,columna,098 634 797,0,11,no
+telefono_movil,,0,False,098 634 797,texto,Teléfono: 098 634 797,10,21,no
+telefono_movil,,0,False,090 128 377,columna,090 128 377,0,11,no
+telefono_movil,,0,False,090 128 377,texto,Llamar al 090 128 377,10,21,no
+telefono_movil,,0,False,+598 93 851 582,columna,+598 93 851 582,0,15,no
+telefono_movil,,0,False,+598 93 851 582,texto,Contacto +598 93 851 582,9,24,no
+telefono_movil,,0,False,+598 98 449 425,columna,+598 98 449 425,0,15,no
+telefono_movil,,0,False,+598 98 449 425,texto,Contacto +598 98 449 425,9,24,no
+telefono_movil,,0,False,091361434,columna,091361434,0,9,no
+telefono_movil,,0,False,091361434,texto,Contacto 091361434,9,18,no
+telefono_movil,,0,False,097759236,columna,097759236,0,9,no
+telefono_movil,,0,False,097759236,texto,Llamar al 097759236,10,19,no
+telefono_movil,,0,False,098474956,columna,098474956,0,9,no
+telefono_movil,,0,False,098474956,texto,Llamar al 098474956,10,19,no
+telefono_movil,,0,False,+598 93 476 962,columna,+598 93 476 962,0,15,no
+telefono_movil,,0,False,+598 93 476 962,texto,Teléfono: +598 93 476 962,10,25,no
+telefono_movil,,0,False,099411695,columna,099411695,0,9,no
+telefono_movil,,0,False,099411695,texto,Contacto 099411695,9,18,no
+telefono_movil,,0,False,+598 93 166 760,columna,+598 93 166 760,0,15,no
+telefono_movil,,0,False,+598 93 166 760,texto,Teléfono: +598 93 166 760,10,25,no
+telefono_movil,,0,False,091798884,columna,091798884,0,9,no
+telefono_movil,,0,False,091798884,texto,Llamar al 091798884,10,19,no
+telefono_movil,,0,False,+598 94 731 621,columna,+598 94 731 621,0,15,no
+telefono_movil,,0,False,+598 94 731 621,texto,Contacto +598 94 731 621,9,24,no
+telefono_movil,,0,False,090432425,columna,090432425,0,9,no
+telefono_movil,,0,False,090432425,texto,Teléfono: 090432425,10,19,no
+telefono_movil,,0,False,098 285 179,columna,098 285 179,0,11,no
+telefono_movil,,0,False,098 285 179,texto,Contacto 098 285 179,9,20,no
+telefono_movil,,0,False,097363640,columna,097363640,0,9,no
+telefono_movil,,0,False,097363640,texto,Contacto 097363640,9,18,no
+telefono_movil,,0,False,095208319,columna,095208319,0,9,no
+telefono_movil,,0,False,095208319,texto,Teléfono: 095208319,10,19,no
+telefono_movil,,0,False,+598 96 314 976,columna,+598 96 314 976,0,15,no
+telefono_movil,,0,False,+598 96 314 976,texto,Llamar al +598 96 314 976,10,25,no
+telefono_movil,,0,False,099626910,columna,099626910,0,9,no
+telefono_movil,,0,False,099626910,texto,Teléfono: 099626910,10,19,no
+telefono_movil,,0,False,+598 94 994 239,columna,+598 94 994 239,0,15,no
+telefono_movil,,0,False,+598 94 994 239,texto,Llamar al +598 94 994 239,10,25,no
+telefono_movil,,0,False,+598 94 960 472,columna,+598 94 960 472,0,15,no
+telefono_movil,,0,False,+598 94 960 472,texto,Teléfono: +598 94 960 472,10,25,no
+telefono_movil,,0,False,091 645 730,columna,091 645 730,0,11,no
+telefono_movil,,0,False,091 645 730,texto,Llamar al 091 645 730,10,21,no
+telefono_movil,,0,False,+598 95 721 256,columna,+598 95 721 256,0,15,no
+telefono_movil,,0,False,+598 95 721 256,texto,Teléfono: +598 95 721 256,10,25,no
+telefono_movil,,0,False,+598 97 234 918,columna,+598 97 234 918,0,15,no
+telefono_movil,,0,False,+598 97 234 918,texto,Contacto +598 97 234 918,9,24,no
+telefono_movil,,0,False,096 162 921,columna,096 162 921,0,11,no
+telefono_movil,,0,False,096 162 921,texto,Llamar al 096 162 921,10,21,no
+telefono_fijo,,0,False,2287 5904,columna,2287 5904,0,9,no
+telefono_fijo,,0,False,2287 5904,texto,Llamar al 2287 5904,10,19,no
+telefono_fijo,,0,False,29633932,columna,29633932,0,8,no
+telefono_fijo,,0,False,29633932,texto,Llamar al 29633932,10,18,no
+telefono_fijo,,0,False,2142 5383,columna,2142 5383,0,9,no
+telefono_fijo,,0,False,2142 5383,texto,Contacto 2142 5383,9,18,no
+telefono_fijo,,0,False,29869852,columna,29869852,0,8,no
+telefono_fijo,,0,False,29869852,texto,Llamar al 29869852,10,18,no
+telefono_fijo,,0,False,2709 6843,columna,2709 6843,0,9,no
+telefono_fijo,,0,False,2709 6843,texto,Llamar al 2709 6843,10,19,no
+telefono_fijo,,0,False,21318492,columna,21318492,0,8,no
+telefono_fijo,,0,False,21318492,texto,Teléfono: 21318492,10,18,no
+telefono_fijo,,0,False,2172 4056,columna,2172 4056,0,9,no
+telefono_fijo,,0,False,2172 4056,texto,Teléfono: 2172 4056,10,19,no
+telefono_fijo,,0,False,27091878,columna,27091878,0,8,no
+telefono_fijo,,0,False,27091878,texto,Teléfono: 27091878,10,18,no
+telefono_fijo,,0,False,2769 4041,columna,2769 4041,0,9,no
+telefono_fijo,,0,False,2769 4041,texto,Contacto 2769 4041,9,18,no
+telefono_fijo,,0,False,26963521,columna,26963521,0,8,no
+telefono_fijo,,0,False,26963521,texto,Contacto 26963521,9,17,no
+telefono_fijo,,0,False,2423 9023,columna,2423 9023,0,9,no
+telefono_fijo,,0,False,2423 9023,texto,Contacto 2423 9023,9,18,no
+telefono_fijo,,0,False,29349946,columna,29349946,0,8,no
+telefono_fijo,,0,False,29349946,texto,Teléfono: 29349946,10,18,no
+telefono_fijo,,0,False,2980 1475,columna,2980 1475,0,9,no
+telefono_fijo,,0,False,2980 1475,texto,Teléfono: 2980 1475,10,19,no
+telefono_fijo,,0,False,23074619,columna,23074619,0,8,no
+telefono_fijo,,0,False,23074619,texto,Teléfono: 23074619,10,18,no
+telefono_fijo,,0,False,2526 6966,columna,2526 6966,0,9,no
+telefono_fijo,,0,False,2526 6966,texto,Teléfono: 2526 6966,10,19,no
+telefono_fijo,,0,False,29099892,columna,29099892,0,8,no
+telefono_fijo,,0,False,29099892,texto,Contacto 29099892,9,17,no
+telefono_fijo,,0,False,2094 8629,columna,2094 8629,0,9,no
+telefono_fijo,,0,False,2094 8629,texto,Contacto 2094 8629,9,18,no
+telefono_fijo,,0,False,26967664,columna,26967664,0,8,no
+telefono_fijo,,0,False,26967664,texto,Contacto 26967664,9,17,no
+telefono_fijo,,0,False,2158 6316,columna,2158 6316,0,9,no
+telefono_fijo,,0,False,2158 6316,texto,Contacto 2158 6316,9,18,no
+telefono_fijo,,0,False,21499326,columna,21499326,0,8,no
+telefono_fijo,,0,False,21499326,texto,Contacto 21499326,9,17,no
+telefono_fijo,,0,False,2041 8714,columna,2041 8714,0,9,no
+telefono_fijo,,0,False,2041 8714,texto,Teléfono: 2041 8714,10,19,no
+telefono_fijo,,0,False,20071953,columna,20071953,0,8,no
+telefono_fijo,,0,False,20071953,texto,Contacto 20071953,9,17,no
+telefono_fijo,,0,False,2096 6783,columna,2096 6783,0,9,no
+telefono_fijo,,0,False,2096 6783,texto,Teléfono: 2096 6783,10,19,no
+telefono_fijo,,0,False,26005214,columna,26005214,0,8,no
+telefono_fijo,,0,False,26005214,texto,Llamar al 26005214,10,18,no
+telefono_fijo,,0,False,2336 1460,columna,2336 1460,0,9,no
+telefono_fijo,,0,False,2336 1460,texto,Llamar al 2336 1460,10,19,no
+telefono_fijo,,0,False,21679245,columna,21679245,0,8,no
+telefono_fijo,,0,False,21679245,texto,Teléfono: 21679245,10,18,no
+telefono_fijo,,0,False,2195 2475,columna,2195 2475,0,9,no
+telefono_fijo,,0,False,2195 2475,texto,Contacto 2195 2475,9,18,no
+telefono_fijo,,0,False,24328096,columna,24328096,0,8,no
+telefono_fijo,,0,False,24328096,texto,Llamar al 24328096,10,18,no
+telefono_fijo,,0,False,2204 3796,columna,2204 3796,0,9,no
+telefono_fijo,,0,False,2204 3796,texto,Llamar al 2204 3796,10,19,no
+telefono_fijo,,0,False,22464680,columna,22464680,0,8,no
+telefono_fijo,,0,False,22464680,texto,Contacto 22464680,9,17,no
+telefono_fijo,,0,False,2677 9102,columna,2677 9102,0,9,no
+telefono_fijo,,0,False,2677 9102,texto,Contacto 2677 9102,9,18,no
+telefono_fijo,,0,False,22177100,columna,22177100,0,8,no
+telefono_fijo,,0,False,22177100,texto,Teléfono: 22177100,10,18,no
+telefono_fijo,,0,False,2162 9779,columna,2162 9779,0,9,no
+telefono_fijo,,0,False,2162 9779,texto,Llamar al 2162 9779,10,19,no
+telefono_fijo,,0,False,28917913,columna,28917913,0,8,no
+telefono_fijo,,0,False,28917913,texto,Contacto 28917913,9,17,no
+telefono_fijo,,0,False,2738 7933,columna,2738 7933,0,9,no
+telefono_fijo,,0,False,2738 7933,texto,Contacto 2738 7933,9,18,no
+telefono_fijo,,0,False,24706950,columna,24706950,0,8,no
+telefono_fijo,,0,False,24706950,texto,Teléfono: 24706950,10,18,no
+telefono_fijo,,0,False,2721 4427,columna,2721 4427,0,9,no
+telefono_fijo,,0,False,2721 4427,texto,Llamar al 2721 4427,10,19,no
+telefono_fijo,,0,False,29916057,columna,29916057,0,8,no
+telefono_fijo,,0,False,29916057,texto,Contacto 29916057,9,17,no
+telefono_fijo,,0,False,2644 8216,columna,2644 8216,0,9,no
+telefono_fijo,,0,False,2644 8216,texto,Contacto 2644 8216,9,18,no
+telefono_fijo,,0,False,29578893,columna,29578893,0,8,no
+telefono_fijo,,0,False,29578893,texto,Llamar al 29578893,10,18,no
+telefono_fijo,,0,False,2093 4457,columna,2093 4457,0,9,no
+telefono_fijo,,0,False,2093 4457,texto,Llamar al 2093 4457,10,19,no
+telefono_fijo,,0,False,27564202,columna,27564202,0,8,no
+telefono_fijo,,0,False,27564202,texto,Teléfono: 27564202,10,18,no
+telefono_fijo,,0,False,2118 2291,columna,2118 2291,0,9,no
+telefono_fijo,,0,False,2118 2291,texto,Teléfono: 2118 2291,10,19,no
+telefono_fijo,,0,False,23623589,columna,23623589,0,8,no
+telefono_fijo,,0,False,23623589,texto,Llamar al 23623589,10,18,no
+telefono_fijo,,0,False,2117 3820,columna,2117 3820,0,9,no
+telefono_fijo,,0,False,2117 3820,texto,Llamar al 2117 3820,10,19,no
+telefono_fijo,,0,False,22088103,columna,22088103,0,8,no
+telefono_fijo,,0,False,22088103,texto,Llamar al 22088103,10,18,no
+telefono_fijo,,0,False,2193 8010,columna,2193 8010,0,9,no
+telefono_fijo,,0,False,2193 8010,texto,Llamar al 2193 8010,10,19,no
+telefono_fijo,,0,False,20319960,columna,20319960,0,8,no
+telefono_fijo,,0,False,20319960,texto,Llamar al 20319960,10,18,no
+telefono_fijo,,0,False,2994 3373,columna,2994 3373,0,9,no
+telefono_fijo,,0,False,2994 3373,texto,Teléfono: 2994 3373,10,19,no
+telefono_fijo,,0,False,26635402,columna,26635402,0,8,no
+telefono_fijo,,0,False,26635402,texto,Llamar al 26635402,10,18,no
+telefono_fijo,,0,False,2294 6983,columna,2294 6983,0,9,no
+telefono_fijo,,0,False,2294 6983,texto,Contacto 2294 6983,9,18,no
+telefono_fijo,,0,False,24071156,columna,24071156,0,8,no
+telefono_fijo,,0,False,24071156,texto,Teléfono: 24071156,10,18,no
+telefono_fijo,,0,False,2488 9536,columna,2488 9536,0,9,no
+telefono_fijo,,0,False,2488 9536,texto,Llamar al 2488 9536,10,19,no
+telefono_fijo,,0,False,24715474,columna,24715474,0,8,no
+telefono_fijo,,0,False,24715474,texto,Contacto 24715474,9,17,no
+telefono_fijo,,0,False,2860 6802,columna,2860 6802,0,9,no
+telefono_fijo,,0,False,2860 6802,texto,Teléfono: 2860 6802,10,19,no
+telefono_fijo,,0,False,24993260,columna,24993260,0,8,no
+telefono_fijo,,0,False,24993260,texto,Contacto 24993260,9,17,no
+telefono_fijo,,0,False,2110 3359,columna,2110 3359,0,9,no
+telefono_fijo,,0,False,2110 3359,texto,Llamar al 2110 3359,10,19,no
+telefono_fijo,,0,False,25734646,columna,25734646,0,8,no
+telefono_fijo,,0,False,25734646,texto,Contacto 25734646,9,17,no
+telefono_fijo,,0,False,2992 6881,columna,2992 6881,0,9,no
+telefono_fijo,,0,False,2992 6881,texto,Llamar al 2992 6881,10,19,no
+telefono_fijo,,0,False,24667183,columna,24667183,0,8,no
+telefono_fijo,,0,False,24667183,texto,Llamar al 24667183,10,18,no
+telefono_fijo,,0,False,2623 1790,columna,2623 1790,0,9,no
+telefono_fijo,,0,False,2623 1790,texto,Llamar al 2623 1790,10,19,no
+telefono_fijo,,0,False,29536345,columna,29536345,0,8,no
+telefono_fijo,,0,False,29536345,texto,Llamar al 29536345,10,18,no
+telefono_fijo,,0,False,2773 5175,columna,2773 5175,0,9,no
+telefono_fijo,,0,False,2773 5175,texto,Llamar al 2773 5175,10,19,no
+telefono_fijo,,0,False,29902291,columna,29902291,0,8,no
+telefono_fijo,,0,False,29902291,texto,Contacto 29902291,9,17,no
+telefono_fijo,,0,False,2472 8676,columna,2472 8676,0,9,no
+telefono_fijo,,0,False,2472 8676,texto,Llamar al 2472 8676,10,19,no
+telefono_fijo,,0,False,23549947,columna,23549947,0,8,no
+telefono_fijo,,0,False,23549947,texto,Llamar al 23549947,10,18,no
+telefono_fijo,,0,False,2845 9608,columna,2845 9608,0,9,no
+telefono_fijo,,0,False,2845 9608,texto,Contacto 2845 9608,9,18,no
+telefono_fijo,,0,False,28409688,columna,28409688,0,8,no
+telefono_fijo,,0,False,28409688,texto,Teléfono: 28409688,10,18,no
+telefono_fijo,,0,False,2969 2610,columna,2969 2610,0,9,no
+telefono_fijo,,0,False,2969 2610,texto,Contacto 2969 2610,9,18,no
+telefono_fijo,,0,False,28335523,columna,28335523,0,8,no
+telefono_fijo,,0,False,28335523,texto,Teléfono: 28335523,10,18,no
+telefono_fijo,,0,False,2303 1609,columna,2303 1609,0,9,no
+telefono_fijo,,0,False,2303 1609,texto,Teléfono: 2303 1609,10,19,no
+telefono_fijo,,0,False,20821686,columna,20821686,0,8,no
+telefono_fijo,,0,False,20821686,texto,Teléfono: 20821686,10,18,no
+telefono_fijo,,0,False,2071 9644,columna,2071 9644,0,9,no
+telefono_fijo,,0,False,2071 9644,texto,Teléfono: 2071 9644,10,19,no
+telefono_fijo,,0,False,29448412,columna,29448412,0,8,no
+telefono_fijo,,0,False,29448412,texto,Llamar al 29448412,10,18,no
+telefono_fijo,,0,False,2577 2782,columna,2577 2782,0,9,no
+telefono_fijo,,0,False,2577 2782,texto,Llamar al 2577 2782,10,19,no
+telefono_fijo,,0,False,23958486,columna,23958486,0,8,no
+telefono_fijo,,0,False,23958486,texto,Teléfono: 23958486,10,18,no
+telefono_fijo,,0,False,2628 8841,columna,2628 8841,0,9,no
+telefono_fijo,,0,False,2628 8841,texto,Contacto 2628 8841,9,18,no
+telefono_fijo,,0,False,25531359,columna,25531359,0,8,no
+telefono_fijo,,0,False,25531359,texto,Contacto 25531359,9,17,no
+telefono_fijo,,0,False,2156 6216,columna,2156 6216,0,9,no
+telefono_fijo,,0,False,2156 6216,texto,Teléfono: 2156 6216,10,19,no
+telefono_fijo,,0,False,21371435,columna,21371435,0,8,no
+telefono_fijo,,0,False,21371435,texto,Llamar al 21371435,10,18,no
+telefono_fijo,,0,False,2107 7419,columna,2107 7419,0,9,no
+telefono_fijo,,0,False,2107 7419,texto,Llamar al 2107 7419,10,19,no
+telefono_fijo,,0,False,20943755,columna,20943755,0,8,no
+telefono_fijo,,0,False,20943755,texto,Contacto 20943755,9,17,no
+telefono_fijo,,0,False,2547 5177,columna,2547 5177,0,9,no
+telefono_fijo,,0,False,2547 5177,texto,Teléfono: 2547 5177,10,19,no
+telefono_fijo,,0,False,20181756,columna,20181756,0,8,no
+telefono_fijo,,0,False,20181756,texto,Teléfono: 20181756,10,18,no
+telefono_fijo,,0,False,2766 2165,columna,2766 2165,0,9,no
+telefono_fijo,,0,False,2766 2165,texto,Contacto 2766 2165,9,18,no
+telefono_fijo,,0,False,27709533,columna,27709533,0,8,no
+telefono_fijo,,0,False,27709533,texto,Teléfono: 27709533,10,18,no
+telefono_fijo,,0,False,2122 6487,columna,2122 6487,0,9,no
+telefono_fijo,,0,False,2122 6487,texto,Llamar al 2122 6487,10,19,no
+telefono_fijo,,0,False,27343510,columna,27343510,0,8,no
+telefono_fijo,,0,False,27343510,texto,Contacto 27343510,9,17,no
+telefono_fijo,,0,False,2314 8713,columna,2314 8713,0,9,no
+telefono_fijo,,0,False,2314 8713,texto,Contacto 2314 8713,9,18,no
+telefono_fijo,,0,False,22476279,columna,22476279,0,8,no
+telefono_fijo,,0,False,22476279,texto,Llamar al 22476279,10,18,no
+telefono_fijo,,0,False,2734 8678,columna,2734 8678,0,9,no
+telefono_fijo,,0,False,2734 8678,texto,Llamar al 2734 8678,10,19,no
+telefono_fijo,,0,False,27074973,columna,27074973,0,8,no
+telefono_fijo,,0,False,27074973,texto,Llamar al 27074973,10,18,no
+telefono_fijo,,0,False,2409 4906,columna,2409 4906,0,9,no
+telefono_fijo,,0,False,2409 4906,texto,Llamar al 2409 4906,10,19,no
+telefono_fijo,,0,False,25266121,columna,25266121,0,8,no
+telefono_fijo,,0,False,25266121,texto,Llamar al 25266121,10,18,no
+telefono_fijo,,0,False,2428 1676,columna,2428 1676,0,9,no
+telefono_fijo,,0,False,2428 1676,texto,Teléfono: 2428 1676,10,19,no
+telefono_fijo,,0,False,25005083,columna,25005083,0,8,no
+telefono_fijo,,0,False,25005083,texto,Llamar al 25005083,10,18,no
+telefono_fijo,,0,False,2609 4019,columna,2609 4019,0,9,no
+telefono_fijo,,0,False,2609 4019,texto,Contacto 2609 4019,9,18,no
+telefono_fijo,,0,False,24494090,columna,24494090,0,8,no
+telefono_fijo,,0,False,24494090,texto,Contacto 24494090,9,17,no
+telefono_fijo,,0,False,2787 2863,columna,2787 2863,0,9,no
+telefono_fijo,,0,False,2787 2863,texto,Llamar al 2787 2863,10,19,no
+telefono_fijo,,0,False,26028803,columna,26028803,0,8,no
+telefono_fijo,,0,False,26028803,texto,Llamar al 26028803,10,18,no
+codigo_postal,,0,False,87404,columna,87404,0,5,no
+codigo_postal,,0,False,87404,texto,CP 87404,3,8,no
+codigo_postal,,0,False,60019,columna,60019,0,5,no
+codigo_postal,,0,False,60019,texto,CP 60019,3,8,no
+codigo_postal,,0,False,73286,columna,73286,0,5,no
+codigo_postal,,0,False,73286,texto,CP 73286,3,8,no
+codigo_postal,,0,False,79456,columna,79456,0,5,no
+codigo_postal,,0,False,79456,texto,Código postal 79456,14,19,no
+codigo_postal,,0,False,12142,columna,12142,0,5,no
+codigo_postal,,0,False,12142,texto,Código postal 12142,14,19,no
+codigo_postal,,0,False,75399,columna,75399,0,5,no
+codigo_postal,,0,False,75399,texto,CP 75399,3,8,no
+codigo_postal,,0,False,38647,columna,38647,0,5,no
+codigo_postal,,0,False,38647,texto,CP 38647,3,8,no
+codigo_postal,,0,False,60426,columna,60426,0,5,no
+codigo_postal,,0,False,60426,texto,Código postal 60426,14,19,no
+codigo_postal,,0,False,14461,columna,14461,0,5,no
+codigo_postal,,0,False,14461,texto,CP 14461,3,8,no
+codigo_postal,,0,False,79407,columna,79407,0,5,no
+codigo_postal,,0,False,79407,texto,Código postal 79407,14,19,no
+codigo_postal,,0,False,71003,columna,71003,0,5,no
+codigo_postal,,0,False,71003,texto,CP 71003,3,8,no
+codigo_postal,,0,False,28387,columna,28387,0,5,no
+codigo_postal,,0,False,28387,texto,Código postal 28387,14,19,no
+codigo_postal,,0,False,48623,columna,48623,0,5,no
+codigo_postal,,0,False,48623,texto,Código postal 48623,14,19,no
+codigo_postal,,0,False,41593,columna,41593,0,5,no
+codigo_postal,,0,False,41593,texto,Código postal 41593,14,19,no
+codigo_postal,,0,False,78334,columna,78334,0,5,no
+codigo_postal,,0,False,78334,texto,Código postal 78334,14,19,no
+codigo_postal,,0,False,51140,columna,51140,0,5,no
+codigo_postal,,0,False,51140,texto,Código postal 51140,14,19,no
+codigo_postal,,0,False,45036,columna,45036,0,5,no
+codigo_postal,,0,False,45036,texto,Código postal 45036,14,19,no
+codigo_postal,,0,False,66585,columna,66585,0,5,no
+codigo_postal,,0,False,66585,texto,Código postal 66585,14,19,no
+codigo_postal,,0,False,86066,columna,86066,0,5,no
+codigo_postal,,0,False,86066,texto,CP 86066,3,8,no
+codigo_postal,,0,False,13446,columna,13446,0,5,no
+codigo_postal,,0,False,13446,texto,Código postal 13446,14,19,no
+codigo_postal,,0,False,56329,columna,56329,0,5,no
+codigo_postal,,0,False,56329,texto,CP 56329,3,8,no
+codigo_postal,,0,False,88933,columna,88933,0,5,no
+codigo_postal,,0,False,88933,texto,Código postal 88933,14,19,no
+codigo_postal,,0,False,78158,columna,78158,0,5,no
+codigo_postal,,0,False,78158,texto,CP 78158,3,8,no
+codigo_postal,,0,False,31805,columna,31805,0,5,no
+codigo_postal,,0,False,31805,texto,Código postal 31805,14,19,no
+codigo_postal,,0,False,79517,columna,79517,0,5,no
+codigo_postal,,0,False,79517,texto,CP 79517,3,8,no
+codigo_postal,,0,False,26012,columna,26012,0,5,no
+codigo_postal,,0,False,26012,texto,Código postal 26012,14,19,no
+codigo_postal,,0,False,83760,columna,83760,0,5,no
+codigo_postal,,0,False,83760,texto,CP 83760,3,8,no
+codigo_postal,,0,False,58298,columna,58298,0,5,no
+codigo_postal,,0,False,58298,texto,Código postal 58298,14,19,no
+codigo_postal,,0,False,38416,columna,38416,0,5,no
+codigo_postal,,0,False,38416,texto,CP 38416,3,8,no
+codigo_postal,,0,False,86882,columna,86882,0,5,no
+codigo_postal,,0,False,86882,texto,CP 86882,3,8,no
+codigo_postal,,0,False,19958,columna,19958,0,5,no
+codigo_postal,,0,False,19958,texto,CP 19958,3,8,no
+codigo_postal,,0,False,82700,columna,82700,0,5,no
+codigo_postal,,0,False,82700,texto,Código postal 82700,14,19,no
+codigo_postal,,0,False,32290,columna,32290,0,5,no
+codigo_postal,,0,False,32290,texto,CP 32290,3,8,no
+codigo_postal,,0,False,69937,columna,69937,0,5,no
+codigo_postal,,0,False,69937,texto,Código postal 69937,14,19,no
+codigo_postal,,0,False,63136,columna,63136,0,5,no
+codigo_postal,,0,False,63136,texto,CP 63136,3,8,no
+codigo_postal,,0,False,24556,columna,24556,0,5,no
+codigo_postal,,0,False,24556,texto,Código postal 24556,14,19,no
+codigo_postal,,0,False,23848,columna,23848,0,5,no
+codigo_postal,,0,False,23848,texto,CP 23848,3,8,no
+codigo_postal,,0,False,64514,columna,64514,0,5,no
+codigo_postal,,0,False,64514,texto,Código postal 64514,14,19,no
+codigo_postal,,0,False,62548,columna,62548,0,5,no
+codigo_postal,,0,False,62548,texto,Código postal 62548,14,19,no
+codigo_postal,,0,False,10756,columna,10756,0,5,no
+codigo_postal,,0,False,10756,texto,CP 10756,3,8,no
+codigo_postal,,0,False,42022,columna,42022,0,5,no
+codigo_postal,,0,False,42022,texto,CP 42022,3,8,no
+codigo_postal,,0,False,35774,columna,35774,0,5,no
+codigo_postal,,0,False,35774,texto,Código postal 35774,14,19,no
+codigo_postal,,0,False,16699,columna,16699,0,5,no
+codigo_postal,,0,False,16699,texto,CP 16699,3,8,no
+codigo_postal,,0,False,44429,columna,44429,0,5,no
+codigo_postal,,0,False,44429,texto,CP 44429,3,8,no
+codigo_postal,,0,False,32150,columna,32150,0,5,no
+codigo_postal,,0,False,32150,texto,CP 32150,3,8,no
+codigo_postal,,0,False,78776,columna,78776,0,5,no
+codigo_postal,,0,False,78776,texto,CP 78776,3,8,no
+codigo_postal,,0,False,44916,columna,44916,0,5,no
+codigo_postal,,0,False,44916,texto,CP 44916,3,8,no
+codigo_postal,,0,False,59052,columna,59052,0,5,no
+codigo_postal,,0,False,59052,texto,CP 59052,3,8,no
+codigo_postal,,0,False,21082,columna,21082,0,5,no
+codigo_postal,,0,False,21082,texto,CP 21082,3,8,no
+codigo_postal,,0,False,43469,columna,43469,0,5,no
+codigo_postal,,0,False,43469,texto,Código postal 43469,14,19,no
+codigo_postal,,0,False,31971,columna,31971,0,5,no
+codigo_postal,,0,False,31971,texto,Código postal 31971,14,19,no
+codigo_postal,,0,False,14763,columna,14763,0,5,no
+codigo_postal,,0,False,14763,texto,Código postal 14763,14,19,no
+codigo_postal,,0,False,38646,columna,38646,0,5,no
+codigo_postal,,0,False,38646,texto,Código postal 38646,14,19,no
+codigo_postal,,0,False,92691,columna,92691,0,5,no
+codigo_postal,,0,False,92691,texto,CP 92691,3,8,no
+codigo_postal,,0,False,83707,columna,83707,0,5,no
+codigo_postal,,0,False,83707,texto,Código postal 83707,14,19,no
+codigo_postal,,0,False,25163,columna,25163,0,5,no
+codigo_postal,,0,False,25163,texto,Código postal 25163,14,19,no
+codigo_postal,,0,False,68641,columna,68641,0,5,no
+codigo_postal,,0,False,68641,texto,Código postal 68641,14,19,no
+codigo_postal,,0,False,82050,columna,82050,0,5,no
+codigo_postal,,0,False,82050,texto,CP 82050,3,8,no
+codigo_postal,,0,False,97426,columna,97426,0,5,no
+codigo_postal,,0,False,97426,texto,CP 97426,3,8,no
+codigo_postal,,0,False,14662,columna,14662,0,5,no
+codigo_postal,,0,False,14662,texto,CP 14662,3,8,no
+codigo_postal,,0,False,56618,columna,56618,0,5,no
+codigo_postal,,0,False,56618,texto,CP 56618,3,8,no
+codigo_postal,,0,False,71207,columna,71207,0,5,no
+codigo_postal,,0,False,71207,texto,CP 71207,3,8,no
+codigo_postal,,0,False,77566,columna,77566,0,5,no
+codigo_postal,,0,False,77566,texto,Código postal 77566,14,19,no
+codigo_postal,,0,False,92638,columna,92638,0,5,no
+codigo_postal,,0,False,92638,texto,Código postal 92638,14,19,no
+codigo_postal,,0,False,14543,columna,14543,0,5,no
+codigo_postal,,0,False,14543,texto,CP 14543,3,8,no
+codigo_postal,,0,False,34904,columna,34904,0,5,no
+codigo_postal,,0,False,34904,texto,Código postal 34904,14,19,no
+codigo_postal,,0,False,95253,columna,95253,0,5,no
+codigo_postal,,0,False,95253,texto,Código postal 95253,14,19,no
+codigo_postal,,0,False,95354,columna,95354,0,5,no
+codigo_postal,,0,False,95354,texto,Código postal 95354,14,19,no
+codigo_postal,,0,False,73105,columna,73105,0,5,no
+codigo_postal,,0,False,73105,texto,CP 73105,3,8,no
+codigo_postal,,0,False,16162,columna,16162,0,5,no
+codigo_postal,,0,False,16162,texto,Código postal 16162,14,19,no
+codigo_postal,,0,False,48183,columna,48183,0,5,no
+codigo_postal,,0,False,48183,texto,Código postal 48183,14,19,no
+codigo_postal,,0,False,21939,columna,21939,0,5,no
+codigo_postal,,0,False,21939,texto,CP 21939,3,8,no
+codigo_postal,,0,False,32064,columna,32064,0,5,no
+codigo_postal,,0,False,32064,texto,Código postal 32064,14,19,no
+codigo_postal,,0,False,95441,columna,95441,0,5,no
+codigo_postal,,0,False,95441,texto,CP 95441,3,8,no
+codigo_postal,,0,False,18586,columna,18586,0,5,no
+codigo_postal,,0,False,18586,texto,Código postal 18586,14,19,no
+codigo_postal,,0,False,46585,columna,46585,0,5,no
+codigo_postal,,0,False,46585,texto,CP 46585,3,8,no
+codigo_postal,,0,False,36817,columna,36817,0,5,no
+codigo_postal,,0,False,36817,texto,Código postal 36817,14,19,no
+codigo_postal,,0,False,10957,columna,10957,0,5,no
+codigo_postal,,0,False,10957,texto,Código postal 10957,14,19,no
+codigo_postal,,0,False,47604,columna,47604,0,5,no
+codigo_postal,,0,False,47604,texto,CP 47604,3,8,no
+codigo_postal,,0,False,90969,columna,90969,0,5,no
+codigo_postal,,0,False,90969,texto,CP 90969,3,8,no
+codigo_postal,,0,False,94718,columna,94718,0,5,no
+codigo_postal,,0,False,94718,texto,Código postal 94718,14,19,no
+codigo_postal,,0,False,15715,columna,15715,0,5,no
+codigo_postal,,0,False,15715,texto,Código postal 15715,14,19,no
+codigo_postal,,0,False,71785,columna,71785,0,5,no
+codigo_postal,,0,False,71785,texto,CP 71785,3,8,no
+codigo_postal,,0,False,43992,columna,43992,0,5,no
+codigo_postal,,0,False,43992,texto,Código postal 43992,14,19,no
+codigo_postal,,0,False,19346,columna,19346,0,5,no
+codigo_postal,,0,False,19346,texto,Código postal 19346,14,19,no
+codigo_postal,,0,False,81634,columna,81634,0,5,no
+codigo_postal,,0,False,81634,texto,CP 81634,3,8,no
+codigo_postal,,0,False,31967,columna,31967,0,5,no
+codigo_postal,,0,False,31967,texto,CP 31967,3,8,no
+codigo_postal,,0,False,81755,columna,81755,0,5,no
+codigo_postal,,0,False,81755,texto,Código postal 81755,14,19,no
+codigo_postal,,0,False,93321,columna,93321,0,5,no
+codigo_postal,,0,False,93321,texto,CP 93321,3,8,no
+codigo_postal,,0,False,77724,columna,77724,0,5,no
+codigo_postal,,0,False,77724,texto,CP 77724,3,8,no
+codigo_postal,,0,False,86508,columna,86508,0,5,no
+codigo_postal,,0,False,86508,texto,CP 86508,3,8,no
+codigo_postal,,0,False,80807,columna,80807,0,5,no
+codigo_postal,,0,False,80807,texto,CP 80807,3,8,no
+codigo_postal,,0,False,41193,columna,41193,0,5,no
+codigo_postal,,0,False,41193,texto,CP 41193,3,8,no
+codigo_postal,,0,False,74915,columna,74915,0,5,no
+codigo_postal,,0,False,74915,texto,CP 74915,3,8,no
+codigo_postal,,0,False,16976,columna,16976,0,5,no
+codigo_postal,,0,False,16976,texto,CP 16976,3,8,no
+codigo_postal,,0,False,80997,columna,80997,0,5,no
+codigo_postal,,0,False,80997,texto,CP 80997,3,8,no
+codigo_postal,,0,False,56138,columna,56138,0,5,no
+codigo_postal,,0,False,56138,texto,Código postal 56138,14,19,no
+codigo_postal,,0,False,39923,columna,39923,0,5,no
+codigo_postal,,0,False,39923,texto,CP 39923,3,8,no
+codigo_postal,,0,False,80354,columna,80354,0,5,no
+codigo_postal,,0,False,80354,texto,CP 80354,3,8,no
+codigo_postal,,0,False,61508,columna,61508,0,5,no
+codigo_postal,,0,False,61508,texto,CP 61508,3,8,no
+monto,,0,False,"7.785.018,11",columna,"7.785.018,11",0,12,no
+monto,,0,False,"7.785.018,11",texto,"Importe 7.785.018,11",8,20,no
+monto,,0,False,"4.064.905,04",columna,"4.064.905,04",0,12,no
+monto,,0,False,"4.064.905,04",texto,"Total 4.064.905,04",6,18,no
+monto,,0,False,"253.852,52",columna,"253.852,52",0,10,no
+monto,,0,False,"253.852,52",texto,"Importe 253.852,52",8,18,no
+monto,,0,False,"6.473.275,71",columna,"6.473.275,71",0,12,no
+monto,,0,False,"6.473.275,71",texto,"Importe 6.473.275,71",8,20,no
+monto,,0,False,"1.499.445,56",columna,"1.499.445,56",0,12,no
+monto,,0,False,"1.499.445,56",texto,"Total 1.499.445,56",6,18,no
+monto,,0,False,"2.994.237,21",columna,"2.994.237,21",0,12,no
+monto,,0,False,"2.994.237,21",texto,"Importe 2.994.237,21",8,20,no
+monto,,0,False,"3.974.285,21",columna,"3.974.285,21",0,12,no
+monto,,0,False,"3.974.285,21",texto,"Total 3.974.285,21",6,18,no
+monto,,0,False,"9.381.383,25",columna,"9.381.383,25",0,12,no
+monto,,0,False,"9.381.383,25",texto,"Total 9.381.383,25",6,18,no
+monto,,0,False,"8.469.937,96",columna,"8.469.937,96",0,12,no
+monto,,0,False,"8.469.937,96",texto,"Importe 8.469.937,96",8,20,no
+monto,,0,False,"5.655.465,51",columna,"5.655.465,51",0,12,no
+monto,,0,False,"5.655.465,51",texto,"Importe 5.655.465,51",8,20,no
+monto,,0,False,"4.679.636,82",columna,"4.679.636,82",0,12,no
+monto,,0,False,"4.679.636,82",texto,"Total 4.679.636,82",6,18,no
+monto,,0,False,"2.833.939,59",columna,"2.833.939,59",0,12,no
+monto,,0,False,"2.833.939,59",texto,"Total 2.833.939,59",6,18,no
+monto,,0,False,"1.550.478,02",columna,"1.550.478,02",0,12,no
+monto,,0,False,"1.550.478,02",texto,"Importe 1.550.478,02",8,20,no
+monto,,0,False,"5.776.907,09",columna,"5.776.907,09",0,12,no
+monto,,0,False,"5.776.907,09",texto,"Total 5.776.907,09",6,18,no
+monto,,0,False,"2.185.927,72",columna,"2.185.927,72",0,12,no
+monto,,0,False,"2.185.927,72",texto,"Total 2.185.927,72",6,18,no
+monto,,0,False,"8.670.769,99",columna,"8.670.769,99",0,12,no
+monto,,0,False,"8.670.769,99",texto,"Importe 8.670.769,99",8,20,no
+monto,,0,False,"4.080.356,60",columna,"4.080.356,60",0,12,no
+monto,,0,False,"4.080.356,60",texto,"Total 4.080.356,60",6,18,no
+monto,,0,False,"2.499.542,87",columna,"2.499.542,87",0,12,no
+monto,,0,False,"2.499.542,87",texto,"Total 2.499.542,87",6,18,no
+monto,,0,False,"5.408.871,22",columna,"5.408.871,22",0,12,no
+monto,,0,False,"5.408.871,22",texto,"Total 5.408.871,22",6,18,no
+monto,,0,False,"8.304.351,70",columna,"8.304.351,70",0,12,no
+monto,,0,False,"8.304.351,70",texto,"Total 8.304.351,70",6,18,no
+monto,,0,False,"1.935.591,17",columna,"1.935.591,17",0,12,no
+monto,,0,False,"1.935.591,17",texto,"Total 1.935.591,17",6,18,no
+monto,,0,False,"25.286,48",columna,"25.286,48",0,9,no
+monto,,0,False,"25.286,48",texto,"Importe 25.286,48",8,17,no
+monto,,0,False,"1.503.065,89",columna,"1.503.065,89",0,12,no
+monto,,0,False,"1.503.065,89",texto,"Total 1.503.065,89",6,18,no
+monto,,0,False,"8.355.370,80",columna,"8.355.370,80",0,12,no
+monto,,0,False,"8.355.370,80",texto,"Total 8.355.370,80",6,18,no
+monto,,0,False,"7.023.434,85",columna,"7.023.434,85",0,12,no
+monto,,0,False,"7.023.434,85",texto,"Importe 7.023.434,85",8,20,no
+monto,,0,False,"9.508.574,43",columna,"9.508.574,43",0,12,no
+monto,,0,False,"9.508.574,43",texto,"Total 9.508.574,43",6,18,no
+monto,,0,False,"8.595.156,45",columna,"8.595.156,45",0,12,no
+monto,,0,False,"8.595.156,45",texto,"Total 8.595.156,45",6,18,no
+monto,,0,False,"1.396.222,95",columna,"1.396.222,95",0,12,no
+monto,,0,False,"1.396.222,95",texto,"Total 1.396.222,95",6,18,no
+monto,,0,False,"9.919.703,02",columna,"9.919.703,02",0,12,no
+monto,,0,False,"9.919.703,02",texto,"Importe 9.919.703,02",8,20,no
+monto,,0,False,"4.232.717,30",columna,"4.232.717,30",0,12,no
+monto,,0,False,"4.232.717,30",texto,"Importe 4.232.717,30",8,20,no
+monto,,0,False,"1.939.136,48",columna,"1.939.136,48",0,12,no
+monto,,0,False,"1.939.136,48",texto,"Importe 1.939.136,48",8,20,no
+monto,,0,False,"4.106.368,38",columna,"4.106.368,38",0,12,no
+monto,,0,False,"4.106.368,38",texto,"Total 4.106.368,38",6,18,no
+monto,,0,False,"9.976.748,86",columna,"9.976.748,86",0,12,no
+monto,,0,False,"9.976.748,86",texto,"Importe 9.976.748,86",8,20,no
+monto,,0,False,"9.667.897,87",columna,"9.667.897,87",0,12,no
+monto,,0,False,"9.667.897,87",texto,"Importe 9.667.897,87",8,20,no
+monto,,0,False,"9.503.160,22",columna,"9.503.160,22",0,12,no
+monto,,0,False,"9.503.160,22",texto,"Importe 9.503.160,22",8,20,no
+monto,,0,False,"5.148.544,95",columna,"5.148.544,95",0,12,no
+monto,,0,False,"5.148.544,95",texto,"Importe 5.148.544,95",8,20,no
+monto,,0,False,"8.912.911,01",columna,"8.912.911,01",0,12,no
+monto,,0,False,"8.912.911,01",texto,"Total 8.912.911,01",6,18,no
+monto,,0,False,"479.025,43",columna,"479.025,43",0,10,no
+monto,,0,False,"479.025,43",texto,"Importe 479.025,43",8,18,no
+monto,,0,False,"2.944.750,91",columna,"2.944.750,91",0,12,no
+monto,,0,False,"2.944.750,91",texto,"Total 2.944.750,91",6,18,no
+monto,,0,False,"7.687.043,75",columna,"7.687.043,75",0,12,no
+monto,,0,False,"7.687.043,75",texto,"Importe 7.687.043,75",8,20,no
+monto,,0,False,"1.628.826,31",columna,"1.628.826,31",0,12,no
+monto,,0,False,"1.628.826,31",texto,"Importe 1.628.826,31",8,20,no
+monto,,0,False,"7.909.836,96",columna,"7.909.836,96",0,12,no
+monto,,0,False,"7.909.836,96",texto,"Importe 7.909.836,96",8,20,no
+monto,,0,False,"2.669.894,77",columna,"2.669.894,77",0,12,no
+monto,,0,False,"2.669.894,77",texto,"Total 2.669.894,77",6,18,no
+monto,,0,False,"8.432.431,84",columna,"8.432.431,84",0,12,no
+monto,,0,False,"8.432.431,84",texto,"Importe 8.432.431,84",8,20,no
+monto,,0,False,"8.021.477,14",columna,"8.021.477,14",0,12,no
+monto,,0,False,"8.021.477,14",texto,"Importe 8.021.477,14",8,20,no
+monto,,0,False,"1.132.763,16",columna,"1.132.763,16",0,12,no
+monto,,0,False,"1.132.763,16",texto,"Importe 1.132.763,16",8,20,no
+monto,,0,False,"66.723,78",columna,"66.723,78",0,9,no
+monto,,0,False,"66.723,78",texto,"Importe 66.723,78",8,17,no
+monto,,0,False,"8.849.267,39",columna,"8.849.267,39",0,12,no
+monto,,0,False,"8.849.267,39",texto,"Importe 8.849.267,39",8,20,no
+monto,,0,False,"2.476.878,52",columna,"2.476.878,52",0,12,no
+monto,,0,False,"2.476.878,52",texto,"Total 2.476.878,52",6,18,no
+monto,,0,False,"4.228.750,02",columna,"4.228.750,02",0,12,no
+monto,,0,False,"4.228.750,02",texto,"Total 4.228.750,02",6,18,no
+monto,,0,False,"7.454.286,77",columna,"7.454.286,77",0,12,no
+monto,,0,False,"7.454.286,77",texto,"Importe 7.454.286,77",8,20,no
+monto,,0,False,"4.957.494,19",columna,"4.957.494,19",0,12,no
+monto,,0,False,"4.957.494,19",texto,"Importe 4.957.494,19",8,20,no
+monto,,0,False,"6.394.446,81",columna,"6.394.446,81",0,12,no
+monto,,0,False,"6.394.446,81",texto,"Importe 6.394.446,81",8,20,no
+monto,,0,False,"84.033,56",columna,"84.033,56",0,9,no
+monto,,0,False,"84.033,56",texto,"Total 84.033,56",6,15,no
+monto,,0,False,"9.852.615,15",columna,"9.852.615,15",0,12,no
+monto,,0,False,"9.852.615,15",texto,"Importe 9.852.615,15",8,20,no
+monto,,0,False,"1.614.527,29",columna,"1.614.527,29",0,12,no
+monto,,0,False,"1.614.527,29",texto,"Total 1.614.527,29",6,18,no
+monto,,0,False,"5.448.584,56",columna,"5.448.584,56",0,12,no
+monto,,0,False,"5.448.584,56",texto,"Importe 5.448.584,56",8,20,no
+monto,,0,False,"1.145.156,49",columna,"1.145.156,49",0,12,no
+monto,,0,False,"1.145.156,49",texto,"Importe 1.145.156,49",8,20,no
+monto,,0,False,"4.592.123,56",columna,"4.592.123,56",0,12,no
+monto,,0,False,"4.592.123,56",texto,"Total 4.592.123,56",6,18,no
+monto,,0,False,"7.449.200,93",columna,"7.449.200,93",0,12,no
+monto,,0,False,"7.449.200,93",texto,"Total 7.449.200,93",6,18,no
+monto,,0,False,"4.989.514,32",columna,"4.989.514,32",0,12,no
+monto,,0,False,"4.989.514,32",texto,"Importe 4.989.514,32",8,20,no
+monto,,0,False,"7.481.759,94",columna,"7.481.759,94",0,12,no
+monto,,0,False,"7.481.759,94",texto,"Total 7.481.759,94",6,18,no
+monto,,0,False,"6.886.068,60",columna,"6.886.068,60",0,12,no
+monto,,0,False,"6.886.068,60",texto,"Total 6.886.068,60",6,18,no
+monto,,0,False,"4.973.501,40",columna,"4.973.501,40",0,12,no
+monto,,0,False,"4.973.501,40",texto,"Total 4.973.501,40",6,18,no
+monto,,0,False,"2.821.125,13",columna,"2.821.125,13",0,12,no
+monto,,0,False,"2.821.125,13",texto,"Total 2.821.125,13",6,18,no
+monto,,0,False,"9.192.572,03",columna,"9.192.572,03",0,12,no
+monto,,0,False,"9.192.572,03",texto,"Total 9.192.572,03",6,18,no
+monto,,0,False,"3.432.235,27",columna,"3.432.235,27",0,12,no
+monto,,0,False,"3.432.235,27",texto,"Total 3.432.235,27",6,18,no
+monto,,0,False,"4.940.328,91",columna,"4.940.328,91",0,12,no
+monto,,0,False,"4.940.328,91",texto,"Importe 4.940.328,91",8,20,no
+monto,,0,False,"6.767.443,28",columna,"6.767.443,28",0,12,no
+monto,,0,False,"6.767.443,28",texto,"Total 6.767.443,28",6,18,no
+monto,,0,False,"5.459.828,21",columna,"5.459.828,21",0,12,no
+monto,,0,False,"5.459.828,21",texto,"Total 5.459.828,21",6,18,no
+monto,,0,False,"1.703.000,29",columna,"1.703.000,29",0,12,no
+monto,,0,False,"1.703.000,29",texto,"Total 1.703.000,29",6,18,no
+monto,,0,False,"6.461.949,16",columna,"6.461.949,16",0,12,no
+monto,,0,False,"6.461.949,16",texto,"Importe 6.461.949,16",8,20,no
+monto,,0,False,"5.624.370,82",columna,"5.624.370,82",0,12,no
+monto,,0,False,"5.624.370,82",texto,"Importe 5.624.370,82",8,20,no
+monto,,0,False,"9.000.955,50",columna,"9.000.955,50",0,12,no
+monto,,0,False,"9.000.955,50",texto,"Total 9.000.955,50",6,18,no
+monto,,0,False,"3.484.050,78",columna,"3.484.050,78",0,12,no
+monto,,0,False,"3.484.050,78",texto,"Total 3.484.050,78",6,18,no
+monto,,0,False,"9.212.009,38",columna,"9.212.009,38",0,12,no
+monto,,0,False,"9.212.009,38",texto,"Importe 9.212.009,38",8,20,no
+monto,,0,False,"9.108.835,68",columna,"9.108.835,68",0,12,no
+monto,,0,False,"9.108.835,68",texto,"Total 9.108.835,68",6,18,no
+monto,,0,False,"6.342.401,88",columna,"6.342.401,88",0,12,no
+monto,,0,False,"6.342.401,88",texto,"Total 6.342.401,88",6,18,no
+monto,,0,False,"4.423.412,44",columna,"4.423.412,44",0,12,no
+monto,,0,False,"4.423.412,44",texto,"Importe 4.423.412,44",8,20,no
+monto,,0,False,"7.585.880,31",columna,"7.585.880,31",0,12,no
+monto,,0,False,"7.585.880,31",texto,"Importe 7.585.880,31",8,20,no
+monto,,0,False,"2.946.537,65",columna,"2.946.537,65",0,12,no
+monto,,0,False,"2.946.537,65",texto,"Importe 2.946.537,65",8,20,no
+monto,,0,False,"5.067.133,04",columna,"5.067.133,04",0,12,no
+monto,,0,False,"5.067.133,04",texto,"Importe 5.067.133,04",8,20,no
+monto,,0,False,"3.278.106,38",columna,"3.278.106,38",0,12,no
+monto,,0,False,"3.278.106,38",texto,"Total 3.278.106,38",6,18,no
+monto,,0,False,"2.849.341,55",columna,"2.849.341,55",0,12,no
+monto,,0,False,"2.849.341,55",texto,"Importe 2.849.341,55",8,20,no
+monto,,0,False,"9.738.603,16",columna,"9.738.603,16",0,12,no
+monto,,0,False,"9.738.603,16",texto,"Importe 9.738.603,16",8,20,no
+monto,,0,False,"7.462.990,48",columna,"7.462.990,48",0,12,no
+monto,,0,False,"7.462.990,48",texto,"Importe 7.462.990,48",8,20,no
+monto,,0,False,"8.336.530,87",columna,"8.336.530,87",0,12,no
+monto,,0,False,"8.336.530,87",texto,"Importe 8.336.530,87",8,20,no
+monto,,0,False,"992.779,78",columna,"992.779,78",0,10,no
+monto,,0,False,"992.779,78",texto,"Importe 992.779,78",8,18,no
+monto,,0,False,"5.152.745,94",columna,"5.152.745,94",0,12,no
+monto,,0,False,"5.152.745,94",texto,"Importe 5.152.745,94",8,20,no
+monto,,0,False,"606.695,76",columna,"606.695,76",0,10,no
+monto,,0,False,"606.695,76",texto,"Total 606.695,76",6,16,no
+monto,,0,False,"8.620.782,43",columna,"8.620.782,43",0,12,no
+monto,,0,False,"8.620.782,43",texto,"Importe 8.620.782,43",8,20,no
+monto,,0,False,"9.424.950,38",columna,"9.424.950,38",0,12,no
+monto,,0,False,"9.424.950,38",texto,"Total 9.424.950,38",6,18,no
+monto,,0,False,"6.946.176,28",columna,"6.946.176,28",0,12,no
+monto,,0,False,"6.946.176,28",texto,"Total 6.946.176,28",6,18,no
+monto,,0,False,"8.973.676,65",columna,"8.973.676,65",0,12,no
+monto,,0,False,"8.973.676,65",texto,"Total 8.973.676,65",6,18,no
+monto,,0,False,"4.791.057,85",columna,"4.791.057,85",0,12,no
+monto,,0,False,"4.791.057,85",texto,"Total 4.791.057,85",6,18,no
+monto,,0,False,"8.489.708,44",columna,"8.489.708,44",0,12,no
+monto,,0,False,"8.489.708,44",texto,"Importe 8.489.708,44",8,20,no
+monto,,0,False,"5.884.162,96",columna,"5.884.162,96",0,12,no
+monto,,0,False,"5.884.162,96",texto,"Importe 5.884.162,96",8,20,no
+monto,,0,False,"6.535.294,67",columna,"6.535.294,67",0,12,no
+monto,,0,False,"6.535.294,67",texto,"Total 6.535.294,67",6,18,no
+monto,,0,False,"3.700.252,01",columna,"3.700.252,01",0,12,no
+monto,,0,False,"3.700.252,01",texto,"Importe 3.700.252,01",8,20,no
+monto,,0,False,"7.067.881,67",columna,"7.067.881,67",0,12,no
+monto,,0,False,"7.067.881,67",texto,"Total 7.067.881,67",6,18,no
+fecha,,0,False,14/07/2024,columna,14/07/2024,0,10,no
+fecha,,0,False,14/07/2024,texto,Fecha: 14/07/2024,7,17,no
+fecha,,0,False,12/04/2023,columna,12/04/2023,0,10,no
+fecha,,0,False,12/04/2023,texto,Vence el 12/04/2023,9,19,no
+fecha,,0,False,19/07/2020,columna,19/07/2020,0,10,no
+fecha,,0,False,19/07/2020,texto,Fecha: 19/07/2020,7,17,no
+fecha,,0,False,28/12/2015,columna,28/12/2015,0,10,no
+fecha,,0,False,28/12/2015,texto,Vence el 28/12/2015,9,19,no
+fecha,,0,False,04/04/2018,columna,04/04/2018,0,10,no
+fecha,,0,False,04/04/2018,texto,Fecha: 04/04/2018,7,17,no
+fecha,,0,False,06/08/2024,columna,06/08/2024,0,10,no
+fecha,,0,False,06/08/2024,texto,Fecha: 06/08/2024,7,17,no
+fecha,,0,False,13/08/2017,columna,13/08/2017,0,10,no
+fecha,,0,False,13/08/2017,texto,Fecha: 13/08/2017,7,17,no
+fecha,,0,False,14/09/2018,columna,14/09/2018,0,10,no
+fecha,,0,False,14/09/2018,texto,Fecha: 14/09/2018,7,17,no
+fecha,,0,False,12/01/2023,columna,12/01/2023,0,10,no
+fecha,,0,False,12/01/2023,texto,Vence el 12/01/2023,9,19,no
+fecha,,0,False,03/02/2016,columna,03/02/2016,0,10,no
+fecha,,0,False,03/02/2016,texto,Vence el 03/02/2016,9,19,no
+fecha,,0,False,07/07/2016,columna,07/07/2016,0,10,no
+fecha,,0,False,07/07/2016,texto,Fecha: 07/07/2016,7,17,no
+fecha,,0,False,15/10/2020,columna,15/10/2020,0,10,no
+fecha,,0,False,15/10/2020,texto,Fecha: 15/10/2020,7,17,no
+fecha,,0,False,21/09/2025,columna,21/09/2025,0,10,no
+fecha,,0,False,21/09/2025,texto,Fecha: 21/09/2025,7,17,no
+fecha,,0,False,04/07/2018,columna,04/07/2018,0,10,no
+fecha,,0,False,04/07/2018,texto,Vence el 04/07/2018,9,19,no
+fecha,,0,False,11/05/2015,columna,11/05/2015,0,10,no
+fecha,,0,False,11/05/2015,texto,Fecha: 11/05/2015,7,17,no
+fecha,,0,False,04/02/2020,columna,04/02/2020,0,10,no
+fecha,,0,False,04/02/2020,texto,Vence el 04/02/2020,9,19,no
+fecha,,0,False,22/03/2022,columna,22/03/2022,0,10,no
+fecha,,0,False,22/03/2022,texto,Vence el 22/03/2022,9,19,no
+fecha,,0,False,21/07/2016,columna,21/07/2016,0,10,no
+fecha,,0,False,21/07/2016,texto,Vence el 21/07/2016,9,19,no
+fecha,,0,False,21/02/2018,columna,21/02/2018,0,10,no
+fecha,,0,False,21/02/2018,texto,Vence el 21/02/2018,9,19,no
+fecha,,0,False,28/09/2022,columna,28/09/2022,0,10,no
+fecha,,0,False,28/09/2022,texto,Vence el 28/09/2022,9,19,no
+fecha,,0,False,11/10/2017,columna,11/10/2017,0,10,no
+fecha,,0,False,11/10/2017,texto,Vence el 11/10/2017,9,19,no
+fecha,,0,False,04/02/2020,columna,04/02/2020,0,10,no
+fecha,,0,False,04/02/2020,texto,Vence el 04/02/2020,9,19,no
+fecha,,0,False,08/03/2022,columna,08/03/2022,0,10,no
+fecha,,0,False,08/03/2022,texto,Vence el 08/03/2022,9,19,no
+fecha,,0,False,15/02/2023,columna,15/02/2023,0,10,no
+fecha,,0,False,15/02/2023,texto,Fecha: 15/02/2023,7,17,no
+fecha,,0,False,26/07/2017,columna,26/07/2017,0,10,no
+fecha,,0,False,26/07/2017,texto,Vence el 26/07/2017,9,19,no
+fecha,,0,False,03/01/2025,columna,03/01/2025,0,10,no
+fecha,,0,False,03/01/2025,texto,Vence el 03/01/2025,9,19,no
+fecha,,0,False,15/07/2016,columna,15/07/2016,0,10,no
+fecha,,0,False,15/07/2016,texto,Fecha: 15/07/2016,7,17,no
+fecha,,0,False,15/08/2015,columna,15/08/2015,0,10,no
+fecha,,0,False,15/08/2015,texto,Vence el 15/08/2015,9,19,no
+fecha,,0,False,15/08/2020,columna,15/08/2020,0,10,no
+fecha,,0,False,15/08/2020,texto,Fecha: 15/08/2020,7,17,no
+fecha,,0,False,24/02/2015,columna,24/02/2015,0,10,no
+fecha,,0,False,24/02/2015,texto,Fecha: 24/02/2015,7,17,no
+fecha,,0,False,14/03/2021,columna,14/03/2021,0,10,no
+fecha,,0,False,14/03/2021,texto,Fecha: 14/03/2021,7,17,no
+fecha,,0,False,21/02/2019,columna,21/02/2019,0,10,no
+fecha,,0,False,21/02/2019,texto,Fecha: 21/02/2019,7,17,no
+fecha,,0,False,23/09/2023,columna,23/09/2023,0,10,no
+fecha,,0,False,23/09/2023,texto,Fecha: 23/09/2023,7,17,no
+fecha,,0,False,08/07/2016,columna,08/07/2016,0,10,no
+fecha,,0,False,08/07/2016,texto,Vence el 08/07/2016,9,19,no
+fecha,,0,False,12/03/2015,columna,12/03/2015,0,10,no
+fecha,,0,False,12/03/2015,texto,Fecha: 12/03/2015,7,17,no
+fecha,,0,False,28/03/2024,columna,28/03/2024,0,10,no
+fecha,,0,False,28/03/2024,texto,Vence el 28/03/2024,9,19,no
+fecha,,0,False,20/05/2019,columna,20/05/2019,0,10,no
+fecha,,0,False,20/05/2019,texto,Vence el 20/05/2019,9,19,no
+fecha,,0,False,25/07/2016,columna,25/07/2016,0,10,no
+fecha,,0,False,25/07/2016,texto,Vence el 25/07/2016,9,19,no
+fecha,,0,False,23/04/2020,columna,23/04/2020,0,10,no
+fecha,,0,False,23/04/2020,texto,Fecha: 23/04/2020,7,17,no
+fecha,,0,False,25/02/2021,columna,25/02/2021,0,10,no
+fecha,,0,False,25/02/2021,texto,Fecha: 25/02/2021,7,17,no
+fecha,,0,False,21/02/2024,columna,21/02/2024,0,10,no
+fecha,,0,False,21/02/2024,texto,Vence el 21/02/2024,9,19,no
+fecha,,0,False,25/10/2019,columna,25/10/2019,0,10,no
+fecha,,0,False,25/10/2019,texto,Fecha: 25/10/2019,7,17,no
+fecha,,0,False,11/07/2024,columna,11/07/2024,0,10,no
+fecha,,0,False,11/07/2024,texto,Vence el 11/07/2024,9,19,no
+fecha,,0,False,28/10/2019,columna,28/10/2019,0,10,no
+fecha,,0,False,28/10/2019,texto,Fecha: 28/10/2019,7,17,no
+fecha,,0,False,08/12/2024,columna,08/12/2024,0,10,no
+fecha,,0,False,08/12/2024,texto,Vence el 08/12/2024,9,19,no
+fecha,,0,False,17/03/2023,columna,17/03/2023,0,10,no
+fecha,,0,False,17/03/2023,texto,Vence el 17/03/2023,9,19,no
+fecha,,0,False,14/05/2015,columna,14/05/2015,0,10,no
+fecha,,0,False,14/05/2015,texto,Vence el 14/05/2015,9,19,no
+fecha,,0,False,18/10/2019,columna,18/10/2019,0,10,no
+fecha,,0,False,18/10/2019,texto,Fecha: 18/10/2019,7,17,no
+fecha,,0,False,17/08/2019,columna,17/08/2019,0,10,no
+fecha,,0,False,17/08/2019,texto,Vence el 17/08/2019,9,19,no
+fecha,,0,False,14/12/2019,columna,14/12/2019,0,10,no
+fecha,,0,False,14/12/2019,texto,Vence el 14/12/2019,9,19,no
+fecha,,0,False,07/12/2026,columna,07/12/2026,0,10,no
+fecha,,0,False,07/12/2026,texto,Fecha: 07/12/2026,7,17,no
+fecha,,0,False,19/08/2017,columna,19/08/2017,0,10,no
+fecha,,0,False,19/08/2017,texto,Vence el 19/08/2017,9,19,no
+fecha,,0,False,12/09/2019,columna,12/09/2019,0,10,no
+fecha,,0,False,12/09/2019,texto,Fecha: 12/09/2019,7,17,no
+fecha,,0,False,09/05/2016,columna,09/05/2016,0,10,no
+fecha,,0,False,09/05/2016,texto,Vence el 09/05/2016,9,19,no
+fecha,,0,False,28/10/2018,columna,28/10/2018,0,10,no
+fecha,,0,False,28/10/2018,texto,Vence el 28/10/2018,9,19,no
+fecha,,0,False,01/04/2024,columna,01/04/2024,0,10,no
+fecha,,0,False,01/04/2024,texto,Vence el 01/04/2024,9,19,no
+fecha,,0,False,20/06/2026,columna,20/06/2026,0,10,no
+fecha,,0,False,20/06/2026,texto,Fecha: 20/06/2026,7,17,no
+fecha,,0,False,11/12/2025,columna,11/12/2025,0,10,no
+fecha,,0,False,11/12/2025,texto,Vence el 11/12/2025,9,19,no
+fecha,,0,False,04/11/2020,columna,04/11/2020,0,10,no
+fecha,,0,False,04/11/2020,texto,Vence el 04/11/2020,9,19,no
+fecha,,0,False,13/11/2021,columna,13/11/2021,0,10,no
+fecha,,0,False,13/11/2021,texto,Vence el 13/11/2021,9,19,no
+fecha,,0,False,20/08/2024,columna,20/08/2024,0,10,no
+fecha,,0,False,20/08/2024,texto,Fecha: 20/08/2024,7,17,no
+fecha,,0,False,13/11/2016,columna,13/11/2016,0,10,no
+fecha,,0,False,13/11/2016,texto,Fecha: 13/11/2016,7,17,no
+fecha,,0,False,12/07/2025,columna,12/07/2025,0,10,no
+fecha,,0,False,12/07/2025,texto,Fecha: 12/07/2025,7,17,no
+fecha,,0,False,15/10/2020,columna,15/10/2020,0,10,no
+fecha,,0,False,15/10/2020,texto,Vence el 15/10/2020,9,19,no
+fecha,,0,False,19/07/2020,columna,19/07/2020,0,10,no
+fecha,,0,False,19/07/2020,texto,Vence el 19/07/2020,9,19,no
+fecha,,0,False,01/06/2021,columna,01/06/2021,0,10,no
+fecha,,0,False,01/06/2021,texto,Fecha: 01/06/2021,7,17,no
+fecha,,0,False,24/06/2019,columna,24/06/2019,0,10,no
+fecha,,0,False,24/06/2019,texto,Vence el 24/06/2019,9,19,no
+fecha,,0,False,26/08/2015,columna,26/08/2015,0,10,no
+fecha,,0,False,26/08/2015,texto,Vence el 26/08/2015,9,19,no
+fecha,,0,False,12/07/2022,columna,12/07/2022,0,10,no
+fecha,,0,False,12/07/2022,texto,Fecha: 12/07/2022,7,17,no
+fecha,,0,False,02/10/2015,columna,02/10/2015,0,10,no
+fecha,,0,False,02/10/2015,texto,Fecha: 02/10/2015,7,17,no
+fecha,,0,False,28/12/2019,columna,28/12/2019,0,10,no
+fecha,,0,False,28/12/2019,texto,Fecha: 28/12/2019,7,17,no
+fecha,,0,False,18/09/2015,columna,18/09/2015,0,10,no
+fecha,,0,False,18/09/2015,texto,Vence el 18/09/2015,9,19,no
+fecha,,0,False,04/06/2021,columna,04/06/2021,0,10,no
+fecha,,0,False,04/06/2021,texto,Vence el 04/06/2021,9,19,no
+fecha,,0,False,09/07/2019,columna,09/07/2019,0,10,no
+fecha,,0,False,09/07/2019,texto,Vence el 09/07/2019,9,19,no
+fecha,,0,False,28/12/2019,columna,28/12/2019,0,10,no
+fecha,,0,False,28/12/2019,texto,Fecha: 28/12/2019,7,17,no
+fecha,,0,False,01/04/2018,columna,01/04/2018,0,10,no
+fecha,,0,False,01/04/2018,texto,Fecha: 01/04/2018,7,17,no
+fecha,,0,False,02/02/2018,columna,02/02/2018,0,10,no
+fecha,,0,False,02/02/2018,texto,Vence el 02/02/2018,9,19,no
+fecha,,0,False,06/01/2026,columna,06/01/2026,0,10,no
+fecha,,0,False,06/01/2026,texto,Fecha: 06/01/2026,7,17,no
+fecha,,0,False,12/10/2023,columna,12/10/2023,0,10,no
+fecha,,0,False,12/10/2023,texto,Vence el 12/10/2023,9,19,no
+fecha,,0,False,15/02/2025,columna,15/02/2025,0,10,no
+fecha,,0,False,15/02/2025,texto,Fecha: 15/02/2025,7,17,no
+fecha,,0,False,20/09/2023,columna,20/09/2023,0,10,no
+fecha,,0,False,20/09/2023,texto,Fecha: 20/09/2023,7,17,no
+fecha,,0,False,21/10/2015,columna,21/10/2015,0,10,no
+fecha,,0,False,21/10/2015,texto,Vence el 21/10/2015,9,19,no
+fecha,,0,False,10/03/2016,columna,10/03/2016,0,10,no
+fecha,,0,False,10/03/2016,texto,Fecha: 10/03/2016,7,17,no
+fecha,,0,False,28/07/2018,columna,28/07/2018,0,10,no
+fecha,,0,False,28/07/2018,texto,Fecha: 28/07/2018,7,17,no
+fecha,,0,False,04/12/2016,columna,04/12/2016,0,10,no
+fecha,,0,False,04/12/2016,texto,Fecha: 04/12/2016,7,17,no
+fecha,,0,False,04/02/2024,columna,04/02/2024,0,10,no
+fecha,,0,False,04/02/2024,texto,Fecha: 04/02/2024,7,17,no
+fecha,,0,False,28/12/2026,columna,28/12/2026,0,10,no
+fecha,,0,False,28/12/2026,texto,Fecha: 28/12/2026,7,17,no
+fecha,,0,False,13/01/2017,columna,13/01/2017,0,10,no
+fecha,,0,False,13/01/2017,texto,Fecha: 13/01/2017,7,17,no
+fecha,,0,False,15/09/2026,columna,15/09/2026,0,10,no
+fecha,,0,False,15/09/2026,texto,Vence el 15/09/2026,9,19,no
+fecha,,0,False,01/05/2021,columna,01/05/2021,0,10,no
+fecha,,0,False,01/05/2021,texto,Fecha: 01/05/2021,7,17,no
+fecha,,0,False,12/09/2025,columna,12/09/2025,0,10,no
+fecha,,0,False,12/09/2025,texto,Vence el 12/09/2025,9,19,no
+fecha,,0,False,27/08/2018,columna,27/08/2018,0,10,no
+fecha,,0,False,27/08/2018,texto,Vence el 27/08/2018,9,19,no
+fecha,,0,False,02/07/2019,columna,02/07/2019,0,10,no
+fecha,,0,False,02/07/2019,texto,Vence el 02/07/2019,9,19,no
+fecha,,0,False,05/05/2025,columna,05/05/2025,0,10,no
+fecha,,0,False,05/05/2025,texto,Vence el 05/05/2025,9,19,no
+fecha,,0,False,18/03/2024,columna,18/03/2024,0,10,no
+fecha,,0,False,18/03/2024,texto,Vence el 18/03/2024,9,19,no
+fecha,,0,False,13/12/2015,columna,13/12/2015,0,10,no
+fecha,,0,False,13/12/2015,texto,Vence el 13/12/2015,9,19,no
+fecha,,0,False,03/08/2024,columna,03/08/2024,0,10,no
+fecha,,0,False,03/08/2024,texto,Vence el 03/08/2024,9,19,no
+fecha,,0,False,14/08/2022,columna,14/08/2022,0,10,no
+fecha,,0,False,14/08/2022,texto,Vence el 14/08/2022,9,19,no
+fecha,,0,False,21/11/2017,columna,21/11/2017,0,10,no
+fecha,,0,False,21/11/2017,texto,Vence el 21/11/2017,9,19,no
+fecha,,0,False,26/01/2019,columna,26/01/2019,0,10,no
+fecha,,0,False,26/01/2019,texto,Vence el 26/01/2019,9,19,no
+fecha_iso,,0,False,2016-03-14,columna,2016-03-14,0,10,no
+fecha_iso,,0,False,2016-03-14,texto,Fecha: 2016-03-14,7,17,no
+fecha_iso,,0,False,2018-05-24,columna,2018-05-24,0,10,no
+fecha_iso,,0,False,2018-05-24,texto,Fecha: 2018-05-24,7,17,no
+fecha_iso,,0,False,2022-09-20,columna,2022-09-20,0,10,no
+fecha_iso,,0,False,2022-09-20,texto,Vence el 2022-09-20,9,19,no
+fecha_iso,,0,False,2017-04-11,columna,2017-04-11,0,10,no
+fecha_iso,,0,False,2017-04-11,texto,Vence el 2017-04-11,9,19,no
+fecha_iso,,0,False,2017-12-10,columna,2017-12-10,0,10,no
+fecha_iso,,0,False,2017-12-10,texto,Fecha: 2017-12-10,7,17,no
+fecha_iso,,0,False,2015-02-07,columna,2015-02-07,0,10,no
+fecha_iso,,0,False,2015-02-07,texto,Vence el 2015-02-07,9,19,no
+fecha_iso,,0,False,2022-07-03,columna,2022-07-03,0,10,no
+fecha_iso,,0,False,2022-07-03,texto,Vence el 2022-07-03,9,19,no
+fecha_iso,,0,False,2020-07-03,columna,2020-07-03,0,10,no
+fecha_iso,,0,False,2020-07-03,texto,Fecha: 2020-07-03,7,17,no
+fecha_iso,,0,False,2015-06-19,columna,2015-06-19,0,10,no
+fecha_iso,,0,False,2015-06-19,texto,Fecha: 2015-06-19,7,17,no
+fecha_iso,,0,False,2025-02-09,columna,2025-02-09,0,10,no
+fecha_iso,,0,False,2025-02-09,texto,Fecha: 2025-02-09,7,17,no
+fecha_iso,,0,False,2023-04-07,columna,2023-04-07,0,10,no
+fecha_iso,,0,False,2023-04-07,texto,Vence el 2023-04-07,9,19,no
+fecha_iso,,0,False,2020-05-03,columna,2020-05-03,0,10,no
+fecha_iso,,0,False,2020-05-03,texto,Vence el 2020-05-03,9,19,no
+fecha_iso,,0,False,2019-09-18,columna,2019-09-18,0,10,no
+fecha_iso,,0,False,2019-09-18,texto,Fecha: 2019-09-18,7,17,no
+fecha_iso,,0,False,2016-09-03,columna,2016-09-03,0,10,no
+fecha_iso,,0,False,2016-09-03,texto,Fecha: 2016-09-03,7,17,no
+fecha_iso,,0,False,2026-04-15,columna,2026-04-15,0,10,no
+fecha_iso,,0,False,2026-04-15,texto,Vence el 2026-04-15,9,19,no
+fecha_iso,,0,False,2023-06-26,columna,2023-06-26,0,10,no
+fecha_iso,,0,False,2023-06-26,texto,Vence el 2023-06-26,9,19,no
+fecha_iso,,0,False,2017-03-05,columna,2017-03-05,0,10,no
+fecha_iso,,0,False,2017-03-05,texto,Vence el 2017-03-05,9,19,no
+fecha_iso,,0,False,2018-09-09,columna,2018-09-09,0,10,no
+fecha_iso,,0,False,2018-09-09,texto,Vence el 2018-09-09,9,19,no
+fecha_iso,,0,False,2025-02-13,columna,2025-02-13,0,10,no
+fecha_iso,,0,False,2025-02-13,texto,Vence el 2025-02-13,9,19,no
+fecha_iso,,0,False,2019-10-21,columna,2019-10-21,0,10,no
+fecha_iso,,0,False,2019-10-21,texto,Vence el 2019-10-21,9,19,no
+fecha_iso,,0,False,2022-06-07,columna,2022-06-07,0,10,no
+fecha_iso,,0,False,2022-06-07,texto,Vence el 2022-06-07,9,19,no
+fecha_iso,,0,False,2018-03-12,columna,2018-03-12,0,10,no
+fecha_iso,,0,False,2018-03-12,texto,Fecha: 2018-03-12,7,17,no
+fecha_iso,,0,False,2022-02-21,columna,2022-02-21,0,10,no
+fecha_iso,,0,False,2022-02-21,texto,Fecha: 2022-02-21,7,17,no
+fecha_iso,,0,False,2024-03-20,columna,2024-03-20,0,10,no
+fecha_iso,,0,False,2024-03-20,texto,Fecha: 2024-03-20,7,17,no
+fecha_iso,,0,False,2019-09-02,columna,2019-09-02,0,10,no
+fecha_iso,,0,False,2019-09-02,texto,Fecha: 2019-09-02,7,17,no
+fecha_iso,,0,False,2023-06-28,columna,2023-06-28,0,10,no
+fecha_iso,,0,False,2023-06-28,texto,Fecha: 2023-06-28,7,17,no
+fecha_iso,,0,False,2018-12-09,columna,2018-12-09,0,10,no
+fecha_iso,,0,False,2018-12-09,texto,Vence el 2018-12-09,9,19,no
+fecha_iso,,0,False,2022-11-02,columna,2022-11-02,0,10,no
+fecha_iso,,0,False,2022-11-02,texto,Fecha: 2022-11-02,7,17,no
+fecha_iso,,0,False,2019-03-09,columna,2019-03-09,0,10,no
+fecha_iso,,0,False,2019-03-09,texto,Vence el 2019-03-09,9,19,no
+fecha_iso,,0,False,2022-07-26,columna,2022-07-26,0,10,no
+fecha_iso,,0,False,2022-07-26,texto,Fecha: 2022-07-26,7,17,no
+fecha_iso,,0,False,2026-02-07,columna,2026-02-07,0,10,no
+fecha_iso,,0,False,2026-02-07,texto,Vence el 2026-02-07,9,19,no
+fecha_iso,,0,False,2019-02-09,columna,2019-02-09,0,10,no
+fecha_iso,,0,False,2019-02-09,texto,Vence el 2019-02-09,9,19,no
+fecha_iso,,0,False,2025-07-03,columna,2025-07-03,0,10,no
+fecha_iso,,0,False,2025-07-03,texto,Vence el 2025-07-03,9,19,no
+fecha_iso,,0,False,2022-06-10,columna,2022-06-10,0,10,no
+fecha_iso,,0,False,2022-06-10,texto,Fecha: 2022-06-10,7,17,no
+fecha_iso,,0,False,2019-03-23,columna,2019-03-23,0,10,no
+fecha_iso,,0,False,2019-03-23,texto,Fecha: 2019-03-23,7,17,no
+fecha_iso,,0,False,2015-02-10,columna,2015-02-10,0,10,no
+fecha_iso,,0,False,2015-02-10,texto,Vence el 2015-02-10,9,19,no
+fecha_iso,,0,False,2021-02-07,columna,2021-02-07,0,10,no
+fecha_iso,,0,False,2021-02-07,texto,Fecha: 2021-02-07,7,17,no
+fecha_iso,,0,False,2025-04-18,columna,2025-04-18,0,10,no
+fecha_iso,,0,False,2025-04-18,texto,Fecha: 2025-04-18,7,17,no
+fecha_iso,,0,False,2015-01-11,columna,2015-01-11,0,10,no
+fecha_iso,,0,False,2015-01-11,texto,Fecha: 2015-01-11,7,17,no
+fecha_iso,,0,False,2018-01-21,columna,2018-01-21,0,10,no
+fecha_iso,,0,False,2018-01-21,texto,Fecha: 2018-01-21,7,17,no
+fecha_iso,,0,False,2020-02-09,columna,2020-02-09,0,10,no
+fecha_iso,,0,False,2020-02-09,texto,Fecha: 2020-02-09,7,17,no
+fecha_iso,,0,False,2022-09-27,columna,2022-09-27,0,10,no
+fecha_iso,,0,False,2022-09-27,texto,Vence el 2022-09-27,9,19,no
+fecha_iso,,0,False,2021-11-11,columna,2021-11-11,0,10,no
+fecha_iso,,0,False,2021-11-11,texto,Vence el 2021-11-11,9,19,no
+fecha_iso,,0,False,2023-12-20,columna,2023-12-20,0,10,no
+fecha_iso,,0,False,2023-12-20,texto,Fecha: 2023-12-20,7,17,no
+fecha_iso,,0,False,2018-01-12,columna,2018-01-12,0,10,no
+fecha_iso,,0,False,2018-01-12,texto,Fecha: 2018-01-12,7,17,no
+fecha_iso,,0,False,2025-10-23,columna,2025-10-23,0,10,no
+fecha_iso,,0,False,2025-10-23,texto,Fecha: 2025-10-23,7,17,no
+fecha_iso,,0,False,2022-11-16,columna,2022-11-16,0,10,no
+fecha_iso,,0,False,2022-11-16,texto,Fecha: 2022-11-16,7,17,no
+fecha_iso,,0,False,2026-07-02,columna,2026-07-02,0,10,no
+fecha_iso,,0,False,2026-07-02,texto,Fecha: 2026-07-02,7,17,no
+fecha_iso,,0,False,2025-11-11,columna,2025-11-11,0,10,no
+fecha_iso,,0,False,2025-11-11,texto,Vence el 2025-11-11,9,19,no
+fecha_iso,,0,False,2020-04-18,columna,2020-04-18,0,10,no
+fecha_iso,,0,False,2020-04-18,texto,Fecha: 2020-04-18,7,17,no
+fecha_iso,,0,False,2019-09-21,columna,2019-09-21,0,10,no
+fecha_iso,,0,False,2019-09-21,texto,Vence el 2019-09-21,9,19,no
+fecha_iso,,0,False,2023-06-26,columna,2023-06-26,0,10,no
+fecha_iso,,0,False,2023-06-26,texto,Vence el 2023-06-26,9,19,no
+fecha_iso,,0,False,2021-09-28,columna,2021-09-28,0,10,no
+fecha_iso,,0,False,2021-09-28,texto,Fecha: 2021-09-28,7,17,no
+fecha_iso,,0,False,2016-11-21,columna,2016-11-21,0,10,no
+fecha_iso,,0,False,2016-11-21,texto,Fecha: 2016-11-21,7,17,no
+fecha_iso,,0,False,2015-07-15,columna,2015-07-15,0,10,no
+fecha_iso,,0,False,2015-07-15,texto,Vence el 2015-07-15,9,19,no
+fecha_iso,,0,False,2025-01-21,columna,2025-01-21,0,10,no
+fecha_iso,,0,False,2025-01-21,texto,Vence el 2025-01-21,9,19,no
+fecha_iso,,0,False,2024-01-16,columna,2024-01-16,0,10,no
+fecha_iso,,0,False,2024-01-16,texto,Vence el 2024-01-16,9,19,no
+fecha_iso,,0,False,2017-11-16,columna,2017-11-16,0,10,no
+fecha_iso,,0,False,2017-11-16,texto,Vence el 2017-11-16,9,19,no
+fecha_iso,,0,False,2021-02-23,columna,2021-02-23,0,10,no
+fecha_iso,,0,False,2021-02-23,texto,Vence el 2021-02-23,9,19,no
+fecha_iso,,0,False,2025-06-04,columna,2025-06-04,0,10,no
+fecha_iso,,0,False,2025-06-04,texto,Fecha: 2025-06-04,7,17,no
+fecha_iso,,0,False,2019-02-08,columna,2019-02-08,0,10,no
+fecha_iso,,0,False,2019-02-08,texto,Vence el 2019-02-08,9,19,no
+fecha_iso,,0,False,2021-04-21,columna,2021-04-21,0,10,no
+fecha_iso,,0,False,2021-04-21,texto,Vence el 2021-04-21,9,19,no
+fecha_iso,,0,False,2018-05-07,columna,2018-05-07,0,10,no
+fecha_iso,,0,False,2018-05-07,texto,Vence el 2018-05-07,9,19,no
+fecha_iso,,0,False,2022-11-01,columna,2022-11-01,0,10,no
+fecha_iso,,0,False,2022-11-01,texto,Vence el 2022-11-01,9,19,no
+fecha_iso,,0,False,2016-01-24,columna,2016-01-24,0,10,no
+fecha_iso,,0,False,2016-01-24,texto,Fecha: 2016-01-24,7,17,no
+fecha_iso,,0,False,2023-08-12,columna,2023-08-12,0,10,no
+fecha_iso,,0,False,2023-08-12,texto,Vence el 2023-08-12,9,19,no
+fecha_iso,,0,False,2017-07-26,columna,2017-07-26,0,10,no
+fecha_iso,,0,False,2017-07-26,texto,Vence el 2017-07-26,9,19,no
+fecha_iso,,0,False,2025-03-27,columna,2025-03-27,0,10,no
+fecha_iso,,0,False,2025-03-27,texto,Vence el 2025-03-27,9,19,no
+fecha_iso,,0,False,2018-12-20,columna,2018-12-20,0,10,no
+fecha_iso,,0,False,2018-12-20,texto,Fecha: 2018-12-20,7,17,no
+fecha_iso,,0,False,2019-03-10,columna,2019-03-10,0,10,no
+fecha_iso,,0,False,2019-03-10,texto,Vence el 2019-03-10,9,19,no
+fecha_iso,,0,False,2021-05-14,columna,2021-05-14,0,10,no
+fecha_iso,,0,False,2021-05-14,texto,Vence el 2021-05-14,9,19,no
+fecha_iso,,0,False,2021-09-14,columna,2021-09-14,0,10,no
+fecha_iso,,0,False,2021-09-14,texto,Vence el 2021-09-14,9,19,no
+fecha_iso,,0,False,2018-02-13,columna,2018-02-13,0,10,no
+fecha_iso,,0,False,2018-02-13,texto,Vence el 2018-02-13,9,19,no
+fecha_iso,,0,False,2021-06-28,columna,2021-06-28,0,10,no
+fecha_iso,,0,False,2021-06-28,texto,Fecha: 2021-06-28,7,17,no
+fecha_iso,,0,False,2018-10-18,columna,2018-10-18,0,10,no
+fecha_iso,,0,False,2018-10-18,texto,Vence el 2018-10-18,9,19,no
+fecha_iso,,0,False,2026-10-19,columna,2026-10-19,0,10,no
+fecha_iso,,0,False,2026-10-19,texto,Vence el 2026-10-19,9,19,no
+fecha_iso,,0,False,2026-08-09,columna,2026-08-09,0,10,no
+fecha_iso,,0,False,2026-08-09,texto,Vence el 2026-08-09,9,19,no
+fecha_iso,,0,False,2020-12-08,columna,2020-12-08,0,10,no
+fecha_iso,,0,False,2020-12-08,texto,Vence el 2020-12-08,9,19,no
+fecha_iso,,0,False,2026-12-28,columna,2026-12-28,0,10,no
+fecha_iso,,0,False,2026-12-28,texto,Fecha: 2026-12-28,7,17,no
+fecha_iso,,0,False,2020-09-03,columna,2020-09-03,0,10,no
+fecha_iso,,0,False,2020-09-03,texto,Fecha: 2020-09-03,7,17,no
+fecha_iso,,0,False,2018-12-09,columna,2018-12-09,0,10,no
+fecha_iso,,0,False,2018-12-09,texto,Vence el 2018-12-09,9,19,no
+fecha_iso,,0,False,2017-02-15,columna,2017-02-15,0,10,no
+fecha_iso,,0,False,2017-02-15,texto,Vence el 2017-02-15,9,19,no
+fecha_iso,,0,False,2017-04-24,columna,2017-04-24,0,10,no
+fecha_iso,,0,False,2017-04-24,texto,Vence el 2017-04-24,9,19,no
+fecha_iso,,0,False,2018-05-20,columna,2018-05-20,0,10,no
+fecha_iso,,0,False,2018-05-20,texto,Vence el 2018-05-20,9,19,no
+fecha_iso,,0,False,2021-08-27,columna,2021-08-27,0,10,no
+fecha_iso,,0,False,2021-08-27,texto,Vence el 2021-08-27,9,19,no
+fecha_iso,,0,False,2022-01-09,columna,2022-01-09,0,10,no
+fecha_iso,,0,False,2022-01-09,texto,Fecha: 2022-01-09,7,17,no
+fecha_iso,,0,False,2026-05-23,columna,2026-05-23,0,10,no
+fecha_iso,,0,False,2026-05-23,texto,Vence el 2026-05-23,9,19,no
+fecha_iso,,0,False,2016-11-02,columna,2016-11-02,0,10,no
+fecha_iso,,0,False,2016-11-02,texto,Fecha: 2016-11-02,7,17,no
+fecha_iso,,0,False,2019-08-11,columna,2019-08-11,0,10,no
+fecha_iso,,0,False,2019-08-11,texto,Fecha: 2019-08-11,7,17,no
+fecha_iso,,0,False,2026-02-25,columna,2026-02-25,0,10,no
+fecha_iso,,0,False,2026-02-25,texto,Vence el 2026-02-25,9,19,no
+fecha_iso,,0,False,2021-09-17,columna,2021-09-17,0,10,no
+fecha_iso,,0,False,2021-09-17,texto,Fecha: 2021-09-17,7,17,no
+fecha_iso,,0,False,2021-12-11,columna,2021-12-11,0,10,no
+fecha_iso,,0,False,2021-12-11,texto,Fecha: 2021-12-11,7,17,no
+fecha_iso,,0,False,2021-02-04,columna,2021-02-04,0,10,no
+fecha_iso,,0,False,2021-02-04,texto,Fecha: 2021-02-04,7,17,no
+fecha_iso,,0,False,2026-11-09,columna,2026-11-09,0,10,no
+fecha_iso,,0,False,2026-11-09,texto,Vence el 2026-11-09,9,19,no
+fecha_iso,,0,False,2016-12-02,columna,2016-12-02,0,10,no
+fecha_iso,,0,False,2016-12-02,texto,Fecha: 2016-12-02,7,17,no
+fecha_iso,,0,False,2023-03-08,columna,2023-03-08,0,10,no
+fecha_iso,,0,False,2023-03-08,texto,Fecha: 2023-03-08,7,17,no
+fecha_iso,,0,False,2020-10-11,columna,2020-10-11,0,10,no
+fecha_iso,,0,False,2020-10-11,texto,Vence el 2020-10-11,9,19,no
+fecha_iso,,0,False,2018-05-20,columna,2018-05-20,0,10,no
+fecha_iso,,0,False,2018-05-20,texto,Fecha: 2018-05-20,7,17,no
+fecha_iso,,0,False,2025-05-01,columna,2025-05-01,0,10,no
+fecha_iso,,0,False,2025-05-01,texto,Fecha: 2025-05-01,7,17,no
+fecha_iso,,0,False,2025-05-06,columna,2025-05-06,0,10,no
+fecha_iso,,0,False,2025-05-06,texto,Fecha: 2025-05-06,7,17,no
+numero_8_digitos,,0,False,85932944,columna,85932944,0,8,no
+numero_8_digitos,,0,False,85932944,texto,Orden 85932944,6,14,no
+numero_8_digitos,,0,False,46747568,columna,46747568,0,8,no
+numero_8_digitos,,0,False,46747568,texto,Número de operación 46747568,20,28,no
+numero_8_digitos,,0,False,74567639,columna,74567639,0,8,no
+numero_8_digitos,,0,False,74567639,texto,Número de operación 74567639,20,28,no
+numero_8_digitos,,0,False,47371830,columna,47371830,0,8,no
+numero_8_digitos,,0,False,47371830,texto,Orden 47371830,6,14,no
+numero_8_digitos,,0,False,71713926,columna,71713926,0,8,no
+numero_8_digitos,,0,False,71713926,texto,Se registró el número 71713926 en el sistema.,22,30,no
+numero_8_digitos,,0,False,79496093,columna,79496093,0,8,no
+numero_8_digitos,,0,False,79496093,texto,Número de operación 79496093,20,28,no
+numero_8_digitos,,0,False,19981323,columna,19981323,0,8,no
+numero_8_digitos,,0,False,19981323,texto,Se registró el número 19981323 en el sistema.,22,30,no
+numero_8_digitos,,0,False,83755576,columna,83755576,0,8,no
+numero_8_digitos,,0,False,83755576,texto,Se registró el número 83755576 en el sistema.,22,30,no
+numero_8_digitos,,0,False,27294900,columna,27294900,0,8,no
+numero_8_digitos,,0,False,27294900,texto,Se registró el número 27294900 en el sistema.,22,30,no
+numero_8_digitos,,0,False,45687515,columna,45687515,0,8,no
+numero_8_digitos,,0,False,45687515,texto,Se registró el número 45687515 en el sistema.,22,30,no
+numero_8_digitos,,0,False,45754717,columna,45754717,0,8,no
+numero_8_digitos,,0,False,45754717,texto,Número de operación 45754717,20,28,no
+numero_8_digitos,,0,False,63370777,columna,63370777,0,8,no
+numero_8_digitos,,0,False,63370777,texto,Número de operación 63370777,20,28,no
+numero_8_digitos,,0,False,11060454,columna,11060454,0,8,no
+numero_8_digitos,,0,False,11060454,texto,Orden 11060454,6,14,no
+numero_8_digitos,,0,False,34073935,columna,34073935,0,8,no
+numero_8_digitos,,0,False,34073935,texto,Se registró el número 34073935 en el sistema.,22,30,no
+numero_8_digitos,,0,False,62455801,columna,62455801,0,8,no
+numero_8_digitos,,0,False,62455801,texto,Número de operación 62455801,20,28,no
+numero_8_digitos,,0,False,22460920,columna,22460920,0,8,no
+numero_8_digitos,,0,False,22460920,texto,Número de operación 22460920,20,28,no
+numero_8_digitos,,0,False,92963892,columna,92963892,0,8,no
+numero_8_digitos,,0,False,92963892,texto,Número de operación 92963892,20,28,no
+numero_8_digitos,,0,False,59694461,columna,59694461,0,8,no
+numero_8_digitos,,0,False,59694461,texto,Se registró el número 59694461 en el sistema.,22,30,no
+numero_8_digitos,,0,False,64206890,columna,64206890,0,8,no
+numero_8_digitos,,0,False,64206890,texto,Número de operación 64206890,20,28,no
+numero_8_digitos,,0,False,84973569,columna,84973569,0,8,no
+numero_8_digitos,,0,False,84973569,texto,Número de operación 84973569,20,28,no
+numero_8_digitos,,0,False,11022130,columna,11022130,0,8,no
+numero_8_digitos,,0,False,11022130,texto,Se registró el número 11022130 en el sistema.,22,30,no
+numero_8_digitos,,0,False,85046521,columna,85046521,0,8,no
+numero_8_digitos,,0,False,85046521,texto,Orden 85046521,6,14,no
+numero_8_digitos,,0,False,10060519,columna,10060519,0,8,no
+numero_8_digitos,,0,False,10060519,texto,Número de operación 10060519,20,28,no
+numero_8_digitos,,0,False,19329696,columna,19329696,0,8,no
+numero_8_digitos,,0,False,19329696,texto,Orden 19329696,6,14,no
+numero_8_digitos,,0,False,17344705,columna,17344705,0,8,no
+numero_8_digitos,,0,False,17344705,texto,Número de operación 17344705,20,28,no
+numero_8_digitos,,0,False,12135503,columna,12135503,0,8,no
+numero_8_digitos,,0,False,12135503,texto,Número de operación 12135503,20,28,no
+numero_8_digitos,,0,False,15762104,columna,15762104,0,8,no
+numero_8_digitos,,0,False,15762104,texto,Se registró el número 15762104 en el sistema.,22,30,no
+numero_8_digitos,,0,False,94059886,columna,94059886,0,8,no
+numero_8_digitos,,0,False,94059886,texto,Se registró el número 94059886 en el sistema.,22,30,no
+numero_8_digitos,,0,False,52075442,columna,52075442,0,8,no
+numero_8_digitos,,0,False,52075442,texto,Se registró el número 52075442 en el sistema.,22,30,no
+numero_8_digitos,,0,False,95190545,columna,95190545,0,8,no
+numero_8_digitos,,0,False,95190545,texto,Orden 95190545,6,14,no
+numero_8_digitos,,0,False,27591590,columna,27591590,0,8,no
+numero_8_digitos,,0,False,27591590,texto,Orden 27591590,6,14,no
+numero_8_digitos,,0,False,12503177,columna,12503177,0,8,no
+numero_8_digitos,,0,False,12503177,texto,Orden 12503177,6,14,no
+numero_8_digitos,,0,False,12823520,columna,12823520,0,8,no
+numero_8_digitos,,0,False,12823520,texto,Se registró el número 12823520 en el sistema.,22,30,no
+numero_8_digitos,,0,False,75705310,columna,75705310,0,8,no
+numero_8_digitos,,0,False,75705310,texto,Número de operación 75705310,20,28,no
+numero_8_digitos,,0,False,16892986,columna,16892986,0,8,no
+numero_8_digitos,,0,False,16892986,texto,Orden 16892986,6,14,no
+numero_8_digitos,,0,False,12373671,columna,12373671,0,8,no
+numero_8_digitos,,0,False,12373671,texto,Número de operación 12373671,20,28,no
+numero_8_digitos,,0,False,89638825,columna,89638825,0,8,no
+numero_8_digitos,,0,False,89638825,texto,Se registró el número 89638825 en el sistema.,22,30,no
+numero_8_digitos,,0,False,24526215,columna,24526215,0,8,no
+numero_8_digitos,,0,False,24526215,texto,Número de operación 24526215,20,28,no
+numero_8_digitos,,0,False,69550658,columna,69550658,0,8,no
+numero_8_digitos,,0,False,69550658,texto,Se registró el número 69550658 en el sistema.,22,30,no
+numero_8_digitos,,0,False,16828135,columna,16828135,0,8,no
+numero_8_digitos,,0,False,16828135,texto,Número de operación 16828135,20,28,no
+numero_8_digitos,,0,False,36675933,columna,36675933,0,8,no
+numero_8_digitos,,0,False,36675933,texto,Orden 36675933,6,14,no
+numero_8_digitos,,0,False,89774583,columna,89774583,0,8,no
+numero_8_digitos,,0,False,89774583,texto,Número de operación 89774583,20,28,no
+numero_8_digitos,,0,False,30918371,columna,30918371,0,8,no
+numero_8_digitos,,0,False,30918371,texto,Número de operación 30918371,20,28,no
+numero_8_digitos,,0,False,76135907,columna,76135907,0,8,no
+numero_8_digitos,,0,False,76135907,texto,Se registró el número 76135907 en el sistema.,22,30,no
+numero_8_digitos,,0,False,36953492,columna,36953492,0,8,no
+numero_8_digitos,,0,False,36953492,texto,Número de operación 36953492,20,28,no
+numero_8_digitos,,0,False,39373988,columna,39373988,0,8,no
+numero_8_digitos,,0,False,39373988,texto,Orden 39373988,6,14,no
+numero_8_digitos,,0,False,15206397,columna,15206397,0,8,no
+numero_8_digitos,,0,False,15206397,texto,Orden 15206397,6,14,no
+numero_8_digitos,,0,False,60112542,columna,60112542,0,8,no
+numero_8_digitos,,0,False,60112542,texto,Se registró el número 60112542 en el sistema.,22,30,no
+numero_8_digitos,,0,False,70797557,columna,70797557,0,8,no
+numero_8_digitos,,0,False,70797557,texto,Orden 70797557,6,14,no
+numero_8_digitos,,0,False,14413016,columna,14413016,0,8,no
+numero_8_digitos,,0,False,14413016,texto,Orden 14413016,6,14,no
+numero_8_digitos,,0,False,36766343,columna,36766343,0,8,no
+numero_8_digitos,,0,False,36766343,texto,Número de operación 36766343,20,28,no
+numero_8_digitos,,0,False,14857511,columna,14857511,0,8,no
+numero_8_digitos,,0,False,14857511,texto,Se registró el número 14857511 en el sistema.,22,30,no
+numero_8_digitos,,0,False,51846762,columna,51846762,0,8,no
+numero_8_digitos,,0,False,51846762,texto,Orden 51846762,6,14,no
+numero_8_digitos,,0,False,80498733,columna,80498733,0,8,no
+numero_8_digitos,,0,False,80498733,texto,Número de operación 80498733,20,28,no
+numero_8_digitos,,0,False,77584213,columna,77584213,0,8,no
+numero_8_digitos,,0,False,77584213,texto,Número de operación 77584213,20,28,no
+numero_8_digitos,,0,False,74082405,columna,74082405,0,8,no
+numero_8_digitos,,0,False,74082405,texto,Se registró el número 74082405 en el sistema.,22,30,no
+numero_8_digitos,,0,False,70247790,columna,70247790,0,8,no
+numero_8_digitos,,0,False,70247790,texto,Orden 70247790,6,14,no
+numero_8_digitos,,0,False,81010270,columna,81010270,0,8,no
+numero_8_digitos,,0,False,81010270,texto,Orden 81010270,6,14,no
+numero_8_digitos,,0,False,22935591,columna,22935591,0,8,no
+numero_8_digitos,,0,False,22935591,texto,Número de operación 22935591,20,28,no
+numero_8_digitos,,0,False,66439753,columna,66439753,0,8,no
+numero_8_digitos,,0,False,66439753,texto,Número de operación 66439753,20,28,no
+numero_8_digitos,,0,False,63659674,columna,63659674,0,8,no
+numero_8_digitos,,0,False,63659674,texto,Se registró el número 63659674 en el sistema.,22,30,no
+numero_8_digitos,,0,False,20417339,columna,20417339,0,8,no
+numero_8_digitos,,0,False,20417339,texto,Número de operación 20417339,20,28,no
+numero_8_digitos,,0,False,24109447,columna,24109447,0,8,no
+numero_8_digitos,,0,False,24109447,texto,Número de operación 24109447,20,28,no
+numero_8_digitos,,0,False,51020839,columna,51020839,0,8,no
+numero_8_digitos,,0,False,51020839,texto,Orden 51020839,6,14,no
+numero_8_digitos,,0,False,63782093,columna,63782093,0,8,no
+numero_8_digitos,,0,False,63782093,texto,Se registró el número 63782093 en el sistema.,22,30,no
+numero_8_digitos,,0,False,41983382,columna,41983382,0,8,no
+numero_8_digitos,,0,False,41983382,texto,Se registró el número 41983382 en el sistema.,22,30,no
+numero_8_digitos,,0,False,57711000,columna,57711000,0,8,no
+numero_8_digitos,,0,False,57711000,texto,Se registró el número 57711000 en el sistema.,22,30,no
+numero_8_digitos,,0,False,21223621,columna,21223621,0,8,no
+numero_8_digitos,,0,False,21223621,texto,Se registró el número 21223621 en el sistema.,22,30,no
+numero_8_digitos,,0,False,20762256,columna,20762256,0,8,no
+numero_8_digitos,,0,False,20762256,texto,Se registró el número 20762256 en el sistema.,22,30,no
+numero_8_digitos,,0,False,10673434,columna,10673434,0,8,no
+numero_8_digitos,,0,False,10673434,texto,Número de operación 10673434,20,28,no
+numero_8_digitos,,0,False,34932905,columna,34932905,0,8,no
+numero_8_digitos,,0,False,34932905,texto,Orden 34932905,6,14,no
+numero_8_digitos,,0,False,13817462,columna,13817462,0,8,no
+numero_8_digitos,,0,False,13817462,texto,Se registró el número 13817462 en el sistema.,22,30,no
+numero_8_digitos,,0,False,42927294,columna,42927294,0,8,no
+numero_8_digitos,,0,False,42927294,texto,Número de operación 42927294,20,28,no
+numero_8_digitos,,0,False,78680664,columna,78680664,0,8,no
+numero_8_digitos,,0,False,78680664,texto,Se registró el número 78680664 en el sistema.,22,30,no
+numero_8_digitos,,0,False,42250025,columna,42250025,0,8,no
+numero_8_digitos,,0,False,42250025,texto,Orden 42250025,6,14,no
+numero_8_digitos,,0,False,15225472,columna,15225472,0,8,no
+numero_8_digitos,,0,False,15225472,texto,Número de operación 15225472,20,28,no
+numero_8_digitos,,0,False,16681913,columna,16681913,0,8,no
+numero_8_digitos,,0,False,16681913,texto,Orden 16681913,6,14,no
+numero_8_digitos,,0,False,50991638,columna,50991638,0,8,no
+numero_8_digitos,,0,False,50991638,texto,Se registró el número 50991638 en el sistema.,22,30,no
+numero_8_digitos,,0,False,10752947,columna,10752947,0,8,no
+numero_8_digitos,,0,False,10752947,texto,Orden 10752947,6,14,no
+numero_8_digitos,,0,False,94539529,columna,94539529,0,8,no
+numero_8_digitos,,0,False,94539529,texto,Orden 94539529,6,14,no
+numero_8_digitos,,0,False,37671495,columna,37671495,0,8,no
+numero_8_digitos,,0,False,37671495,texto,Número de operación 37671495,20,28,no
+numero_8_digitos,,0,False,10462465,columna,10462465,0,8,no
+numero_8_digitos,,0,False,10462465,texto,Orden 10462465,6,14,no
+numero_8_digitos,,0,False,10935522,columna,10935522,0,8,no
+numero_8_digitos,,0,False,10935522,texto,Orden 10935522,6,14,no
+numero_8_digitos,,0,False,51520225,columna,51520225,0,8,no
+numero_8_digitos,,0,False,51520225,texto,Orden 51520225,6,14,no
+numero_8_digitos,,0,False,32368932,columna,32368932,0,8,no
+numero_8_digitos,,0,False,32368932,texto,Se registró el número 32368932 en el sistema.,22,30,no
+numero_8_digitos,,0,False,62351368,columna,62351368,0,8,no
+numero_8_digitos,,0,False,62351368,texto,Número de operación 62351368,20,28,no
+numero_8_digitos,,0,False,36420056,columna,36420056,0,8,no
+numero_8_digitos,,0,False,36420056,texto,Se registró el número 36420056 en el sistema.,22,30,no
+numero_8_digitos,,0,False,69473114,columna,69473114,0,8,no
+numero_8_digitos,,0,False,69473114,texto,Se registró el número 69473114 en el sistema.,22,30,no
+numero_8_digitos,,0,False,21602922,columna,21602922,0,8,no
+numero_8_digitos,,0,False,21602922,texto,Número de operación 21602922,20,28,no
+numero_8_digitos,,0,False,67830118,columna,67830118,0,8,no
+numero_8_digitos,,0,False,67830118,texto,Número de operación 67830118,20,28,no
+numero_8_digitos,,0,False,76108263,columna,76108263,0,8,no
+numero_8_digitos,,0,False,76108263,texto,Orden 76108263,6,14,no
+numero_8_digitos,,0,False,23231370,columna,23231370,0,8,no
+numero_8_digitos,,0,False,23231370,texto,Orden 23231370,6,14,no
+numero_8_digitos,,0,False,55259240,columna,55259240,0,8,no
+numero_8_digitos,,0,False,55259240,texto,Número de operación 55259240,20,28,no
+numero_8_digitos,,0,False,57174432,columna,57174432,0,8,no
+numero_8_digitos,,0,False,57174432,texto,Orden 57174432,6,14,no
+numero_8_digitos,,0,False,33929086,columna,33929086,0,8,no
+numero_8_digitos,,0,False,33929086,texto,Se registró el número 33929086 en el sistema.,22,30,no
+numero_8_digitos,,0,False,89400188,columna,89400188,0,8,no
+numero_8_digitos,,0,False,89400188,texto,Orden 89400188,6,14,no
+numero_8_digitos,,0,False,42858139,columna,42858139,0,8,no
+numero_8_digitos,,0,False,42858139,texto,Se registró el número 42858139 en el sistema.,22,30,no
+numero_8_digitos,,0,False,16024597,columna,16024597,0,8,no
+numero_8_digitos,,0,False,16024597,texto,Orden 16024597,6,14,no
+numero_8_digitos,,0,False,20967457,columna,20967457,0,8,no
+numero_8_digitos,,0,False,20967457,texto,Orden 20967457,6,14,no
+numero_8_digitos,,0,False,28562197,columna,28562197,0,8,no
+numero_8_digitos,,0,False,28562197,texto,Número de operación 28562197,20,28,no

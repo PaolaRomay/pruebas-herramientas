@@ -9,8 +9,8 @@ sección.
 
 | Función | Pruebas con resultados | Tabla completa |
 |---|---|---|
-| A — Detectar | A1 (A7 en curso) | [`resultados_comparados/deteccion_resumen.md`](../resultados_comparados/deteccion_resumen.md) |
-| B — Anonimizar | B3 (B1 en curso) | [`pruebas/B3-arx/resultados/b3_resumen.md`](../pruebas/B3-arx/resultados/b3_resumen.md) |
+| A — Detectar | A1, A3 (A7 en curso) | [`resultados_comparados/deteccion_resumen.md`](../resultados_comparados/deteccion_resumen.md) |
+| B — Anonimizar | B2, B3 (B1 en curso) | [ficha de B2](../pruebas/B2-presidio-cifrado/ficha.md) · [ficha de B3](../pruebas/B3-arx/resultados/b3_resumen.md) |
 | C — Extraer subconjuntos | C1 (Condenser y script propio) | [ficha del script propio](../pruebas/C1-script-propio/ficha.md#resultados-frente-a-condenser-corrida-2) |
 | D — Sintetizar | D2, D5 | [`resultados_comparados/sintesis_resumen.md`](../resultados_comparados/sintesis_resumen.md) |
 | E — Validar privacidad | E3 (evaluador común), E5 (vía E3) | sección Privacidad de la tabla de D |

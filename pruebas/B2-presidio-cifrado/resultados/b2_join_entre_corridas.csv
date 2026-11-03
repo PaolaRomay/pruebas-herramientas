@@ -1,0 +1,6 @@
+variante,columna,emparejados_bien,filas_del_join,falsos_por_fila
+reemplazo,customer.email,799/799,638401,798.0
+hash_aleatoria,customer.email,0/799,0,0.0
+hash_fija,customer.email,799/799,799,0.0
+aes,customer.email,0/799,0,0.0
+aes_det,customer.email,799/799,799,0.0

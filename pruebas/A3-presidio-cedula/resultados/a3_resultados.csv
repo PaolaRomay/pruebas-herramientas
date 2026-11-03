@@ -1,0 +1,37 @@
+variante,conjunto,umbral,TP,FP,FN,TN,precision,recall,F1,ci_mal_digitada_detectadas
+V0 Presidio por defecto,columna,0.0,0,0,100,700,0.0,0.0,0.0,0/100
+V0 Presidio por defecto,texto,0.0,0,0,100,700,0.0,0.0,0.0,0/100
+V0 Presidio por defecto,columna,0.4,0,0,100,700,0.0,0.0,0.0,0/100
+V0 Presidio por defecto,texto,0.4,0,0,100,700,0.0,0.0,0.0,0/100
+V0 Presidio por defecto,columna,0.6,0,0,100,700,0.0,0.0,0.0,0/100
+V0 Presidio por defecto,texto,0.6,0,0,100,700,0.0,0.0,0.0,0/100
+"V1 regex sin dígito, sin contexto",columna,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V1 regex sin dígito, sin contexto",texto,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V1 regex sin dígito, sin contexto",columna,0.4,67,0,33,700,1.0,0.67,0.802,67/100
+"V1 regex sin dígito, sin contexto",texto,0.4,67,0,33,700,1.0,0.67,0.802,67/100
+"V1 regex sin dígito, sin contexto",columna,0.6,34,0,66,700,1.0,0.34,0.507,34/100
+"V1 regex sin dígito, sin contexto",texto,0.6,34,0,66,700,1.0,0.34,0.507,34/100
+"V2 regex sin dígito, contexto con «ci»",columna,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V2 regex sin dígito, contexto con «ci»",texto,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V2 regex sin dígito, contexto con «ci»",columna,0.4,67,0,33,700,1.0,0.67,0.802,67/100
+"V2 regex sin dígito, contexto con «ci»",texto,0.4,84,36,16,664,0.7,0.84,0.764,84/100
+"V2 regex sin dígito, contexto con «ci»",columna,0.6,34,0,66,700,1.0,0.34,0.507,34/100
+"V2 regex sin dígito, contexto con «ci»",texto,0.6,50,0,50,700,1.0,0.5,0.667,50/100
+"V3 regex sin dígito, contexto sin «ci»",columna,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V3 regex sin dígito, contexto sin «ci»",texto,0.0,100,150,0,550,0.4,1.0,0.571,100/100
+"V3 regex sin dígito, contexto sin «ci»",columna,0.4,67,0,33,700,1.0,0.67,0.802,67/100
+"V3 regex sin dígito, contexto sin «ci»",texto,0.4,76,0,24,700,1.0,0.76,0.864,78/100
+"V3 regex sin dígito, contexto sin «ci»",columna,0.6,34,0,66,700,1.0,0.34,0.507,34/100
+"V3 regex sin dígito, contexto sin «ci»",texto,0.6,42,0,58,700,1.0,0.42,0.592,46/100
+"V4 regex con dígito, sin contexto",columna,0.0,100,20,0,680,0.833,1.0,0.909,0/100
+"V4 regex con dígito, sin contexto",texto,0.0,100,20,0,680,0.833,1.0,0.909,0/100
+"V4 regex con dígito, sin contexto",columna,0.4,100,20,0,680,0.833,1.0,0.909,0/100
+"V4 regex con dígito, sin contexto",texto,0.4,100,20,0,680,0.833,1.0,0.909,0/100
+"V4 regex con dígito, sin contexto",columna,0.6,100,20,0,680,0.833,1.0,0.909,0/100
+"V4 regex con dígito, sin contexto",texto,0.6,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",columna,0.0,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",texto,0.0,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",columna,0.4,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",texto,0.4,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",columna,0.6,100,20,0,680,0.833,1.0,0.909,0/100
+"V5 regex con dígito, contexto con «ci»",texto,0.6,100,20,0,680,0.833,1.0,0.909,0/100

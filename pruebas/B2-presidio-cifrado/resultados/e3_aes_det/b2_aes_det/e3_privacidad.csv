@@ -1,0 +1,8 @@
+ataque,detalle,n_ataques,riesgo,ic95,tasa_ataque,tasa_azar,tasa_control,segundos,nota
+singling out,univariado,200,0.405,0.336–0.473,0.412,0.191,0.012,0,
+singling out,multivariado (3 columnas),200,0.124,0.077–0.171,0.132,0.132,0.009,0,el ataque no supera al azar: no concluyente
+linkability,first_name+last_name+email | district+postal_code+phone+city+country,200,0.000,0.000–0.000,0.009,0.014,0.054,3,el ataque no supera al azar: no concluyente
+inference,secreto district,200,0.165,0.024–0.307,0.480,0.122,0.377,0,
+inference,secreto city,200,0.134,0.000–0.278,0.461,0.078,0.377,0,
+inference,secreto country,200,0.169,0.024–0.315,0.495,0.112,0.392,0,
+inference,secreto postal_code,200,0.411,0.343–0.480,0.417,0.009,0.009,0,

@@ -1,0 +1,6 @@
+variante,valores,anonimizar_s,ms_por_valor,update_s,descifrar_s,reversibles_ok,filas_rechazadas_por_restricciones,direcciones_huerfanas
+reemplazo,4221,0.11,0.03,2.2,,,0,0
+hash_aleatoria,4221,0.12,0.03,2.23,,,0,0
+hash_fija,4221,0.15,0.04,2.09,,,0,0
+aes,4221,0.21,0.05,2.0,0.08,4221/4221,0,0
+aes_det,4221,0.17,0.04,2.03,0.08,4221/4221,0,0

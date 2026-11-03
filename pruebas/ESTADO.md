@@ -1,6 +1,6 @@
 # Estado de las pruebas
 
-Índice único de todas las pruebas del plan. Estado al 2026-11-02. Para qué mide cada función, ver [docs/plan-de-pruebas.md](../docs/plan-de-pruebas.md). El plan tiene su propia tabla de estado: **al cambiar un estado, actualizar las dos**.
+Índice único de todas las pruebas del plan. Estado al 2026-11-13. Para qué mide cada función, ver [docs/plan-de-pruebas.md](../docs/plan-de-pruebas.md). El plan tiene su propia tabla de estado: **al cambiar un estado, actualizar las dos**.
 
 Estados: **Hecha** · **Hecha fuera del repo** (hay que rehacerla o documentarla) · **En curso** · **Pendiente** · **Requiere trial** (Tonic Structural, 14 días). Fichas de herramienta (Bloque 1): [_herramientas/](_herramientas/).
 
@@ -9,14 +9,14 @@ Estados: **Hecha** · **Hecha fuera del repo** (hay que rehacerla o documentarla
 | A1 | Presidio | Detectar | Hecha | Paola | [A1-presidio](A1-presidio/ficha.md) |
 | A2a | LLM local, solo nombres de columnas (Gemma 12B y 26B) | Detectar | Hecha fuera del repo: rehacer sobre Pagila con las métricas de A | Jero | — |
 | A2b | LLM con nombres + muestra de valores | Detectar | Pendiente | Jero | — |
-| A3 | Presidio + reconocedor de cédula uruguaya | Detectar | Pendiente | Paola | — |
+| A3 | Presidio + reconocedor de cédula uruguaya | Detectar | Hecha (2026-11-03) | Paola | [A3-presidio-cedula](A3-presidio-cedula/ficha.md) |
 | A4 | GLiNER | Detectar | Pendiente | sin asignar | — |
 | A5 | `anon.detect` (PostgreSQL Anonymizer) | Detectar | Pendiente | sin asignar | — |
 | A6 | LLM propone por nombre y Presidio confirma | Detectar | Pendiente | Jero | — |
 | A7 | Tonic Textual | Detectar | En curso: scripts listos y texto libre revisado; falta correr las columnas | Jero | [A7-tonic-textual](A7-tonic-textual/ficha.md) |
 | A8 | Tonic Structural | Detectar | Requiere trial | sin asignar | [A8-tonic-structural](A8-tonic-structural/ficha.md) |
-| B1 | PostgreSQL Anonymizer | Anonimizar | En curso | Paola | — |
-| B2 | Presidio con cifrado reversible | Anonimizar | Pendiente | Paola | — |
+| B1 | PostgreSQL Anonymizer | Anonimizar | Pendiente (solo se comprobó que la extensión `anon` 3.2.3 arranca y se activa) | Paola, a confirmar | — |
+| B2 | Presidio con cifrado reversible | Anonimizar | Hecha (2026-11-03) | Paola | [B2-presidio-cifrado](B2-presidio-cifrado/ficha.md) |
 | B3 | ARX (k-anonimato) | Anonimizar | Hecha (2026-10-14) | Jero | [B3-arx](B3-arx/ficha.md) |
 | B4 | Tonic Structural (incluye el extra fail-closed) | Anonimizar | Requiere trial | sin asignar | [B4-tonic-structural](B4-tonic-structural/ficha.md) |
 | C1 | Condenser o script propio | Extraer subconjuntos | Hecha (2026-11-02): Condenser y script propio | Jero | [C1-condenser](C1-condenser/ficha.md) · [C1-script-propio](C1-script-propio/ficha.md) |
@@ -27,7 +27,7 @@ Estados: **Hecha** · **Hecha fuera del repo** (hay que rehacerla o documentarla
 | D4 | Faker (línea base) | Sintetizar | Pendiente | sin asignar | — |
 | D5 | Tonic Fabricate | Sintetizar | Hecha | Jero | [D5-tonic-fabricate](D5-tonic-fabricate/ficha.md) |
 | D6 | REaLTabFormer (prueba de descarte) | Sintetizar | Hecha (2026-10-14): confirma el descarte | Jero | [D6-realtabformer](D6-realtabformer/ficha.md) |
-| E1 | SDV + Anonymeter | Validar privacidad | En curso. Usa el split de E3 (decidido 2026-10-11, avisar a Paola) | Paola | — |
+| E1 | SDV + Anonymeter | Validar privacidad | Pendiente. Usa el split de E3 (decidido 2026-10-11) | Paola, a confirmar | — |
 | E3 | Chequeos propios (evaluador común) | Validar | Hecha | Jero | [E3-chequeos-propios](E3-chequeos-propios/ficha.md) |
 | E4 | SyntheRela | Validar | Pendiente | sin asignar | — |
 | E5 | Anonymeter sobre Fabricate (vía E3) | Validar privacidad | Hecha (confirmada: cubierta con E3 sobre D5, con el split que adoptó E1) | Jero | [E5-tonic-fabricate](E5-tonic-fabricate/ficha.md) |

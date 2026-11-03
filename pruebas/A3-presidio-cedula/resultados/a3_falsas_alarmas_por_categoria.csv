@@ -1,0 +1,85 @@
+variante,conjunto,categoria,falsas_alarmas
+V0 Presidio por defecto,columna,codigo_postal,0
+V0 Presidio por defecto,columna,fecha,0
+V0 Presidio por defecto,columna,fecha_iso,0
+V0 Presidio por defecto,columna,monto,0
+V0 Presidio por defecto,columna,numero_8_digitos,0
+V0 Presidio por defecto,columna,telefono_fijo,0
+V0 Presidio por defecto,columna,telefono_movil,0
+V0 Presidio por defecto,texto,codigo_postal,0
+V0 Presidio por defecto,texto,fecha,0
+V0 Presidio por defecto,texto,fecha_iso,0
+V0 Presidio por defecto,texto,monto,0
+V0 Presidio por defecto,texto,numero_8_digitos,0
+V0 Presidio por defecto,texto,telefono_fijo,0
+V0 Presidio por defecto,texto,telefono_movil,0
+"V1 regex sin dígito, sin contexto",columna,codigo_postal,0
+"V1 regex sin dígito, sin contexto",columna,fecha,0
+"V1 regex sin dígito, sin contexto",columna,fecha_iso,0
+"V1 regex sin dígito, sin contexto",columna,monto,0
+"V1 regex sin dígito, sin contexto",columna,numero_8_digitos,0
+"V1 regex sin dígito, sin contexto",columna,telefono_fijo,0
+"V1 regex sin dígito, sin contexto",columna,telefono_movil,0
+"V1 regex sin dígito, sin contexto",texto,codigo_postal,0
+"V1 regex sin dígito, sin contexto",texto,fecha,0
+"V1 regex sin dígito, sin contexto",texto,fecha_iso,0
+"V1 regex sin dígito, sin contexto",texto,monto,0
+"V1 regex sin dígito, sin contexto",texto,numero_8_digitos,0
+"V1 regex sin dígito, sin contexto",texto,telefono_fijo,0
+"V1 regex sin dígito, sin contexto",texto,telefono_movil,0
+"V2 regex sin dígito, contexto con «ci»",columna,codigo_postal,0
+"V2 regex sin dígito, contexto con «ci»",columna,fecha,0
+"V2 regex sin dígito, contexto con «ci»",columna,fecha_iso,0
+"V2 regex sin dígito, contexto con «ci»",columna,monto,0
+"V2 regex sin dígito, contexto con «ci»",columna,numero_8_digitos,0
+"V2 regex sin dígito, contexto con «ci»",columna,telefono_fijo,0
+"V2 regex sin dígito, contexto con «ci»",columna,telefono_movil,0
+"V2 regex sin dígito, contexto con «ci»",texto,codigo_postal,0
+"V2 regex sin dígito, contexto con «ci»",texto,fecha,0
+"V2 regex sin dígito, contexto con «ci»",texto,fecha_iso,0
+"V2 regex sin dígito, contexto con «ci»",texto,monto,0
+"V2 regex sin dígito, contexto con «ci»",texto,numero_8_digitos,36
+"V2 regex sin dígito, contexto con «ci»",texto,telefono_fijo,0
+"V2 regex sin dígito, contexto con «ci»",texto,telefono_movil,0
+"V3 regex sin dígito, contexto sin «ci»",columna,codigo_postal,0
+"V3 regex sin dígito, contexto sin «ci»",columna,fecha,0
+"V3 regex sin dígito, contexto sin «ci»",columna,fecha_iso,0
+"V3 regex sin dígito, contexto sin «ci»",columna,monto,0
+"V3 regex sin dígito, contexto sin «ci»",columna,numero_8_digitos,0
+"V3 regex sin dígito, contexto sin «ci»",columna,telefono_fijo,0
+"V3 regex sin dígito, contexto sin «ci»",columna,telefono_movil,0
+"V3 regex sin dígito, contexto sin «ci»",texto,codigo_postal,0
+"V3 regex sin dígito, contexto sin «ci»",texto,fecha,0
+"V3 regex sin dígito, contexto sin «ci»",texto,fecha_iso,0
+"V3 regex sin dígito, contexto sin «ci»",texto,monto,0
+"V3 regex sin dígito, contexto sin «ci»",texto,numero_8_digitos,0
+"V3 regex sin dígito, contexto sin «ci»",texto,telefono_fijo,0
+"V3 regex sin dígito, contexto sin «ci»",texto,telefono_movil,0
+"V4 regex con dígito, sin contexto",columna,codigo_postal,0
+"V4 regex con dígito, sin contexto",columna,fecha,0
+"V4 regex con dígito, sin contexto",columna,fecha_iso,0
+"V4 regex con dígito, sin contexto",columna,monto,0
+"V4 regex con dígito, sin contexto",columna,numero_8_digitos,13
+"V4 regex con dígito, sin contexto",columna,telefono_fijo,7
+"V4 regex con dígito, sin contexto",columna,telefono_movil,0
+"V4 regex con dígito, sin contexto",texto,codigo_postal,0
+"V4 regex con dígito, sin contexto",texto,fecha,0
+"V4 regex con dígito, sin contexto",texto,fecha_iso,0
+"V4 regex con dígito, sin contexto",texto,monto,0
+"V4 regex con dígito, sin contexto",texto,numero_8_digitos,13
+"V4 regex con dígito, sin contexto",texto,telefono_fijo,7
+"V4 regex con dígito, sin contexto",texto,telefono_movil,0
+"V5 regex con dígito, contexto con «ci»",columna,codigo_postal,0
+"V5 regex con dígito, contexto con «ci»",columna,fecha,0
+"V5 regex con dígito, contexto con «ci»",columna,fecha_iso,0
+"V5 regex con dígito, contexto con «ci»",columna,monto,0
+"V5 regex con dígito, contexto con «ci»",columna,numero_8_digitos,13
+"V5 regex con dígito, contexto con «ci»",columna,telefono_fijo,7
+"V5 regex con dígito, contexto con «ci»",columna,telefono_movil,0
+"V5 regex con dígito, contexto con «ci»",texto,codigo_postal,0
+"V5 regex con dígito, contexto con «ci»",texto,fecha,0
+"V5 regex con dígito, contexto con «ci»",texto,fecha_iso,0
+"V5 regex con dígito, contexto con «ci»",texto,monto,0
+"V5 regex con dígito, contexto con «ci»",texto,numero_8_digitos,13
+"V5 regex con dígito, contexto con «ci»",texto,telefono_fijo,7
+"V5 regex con dígito, contexto con «ci»",texto,telefono_movil,0

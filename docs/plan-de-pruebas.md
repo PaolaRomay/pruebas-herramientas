@@ -68,7 +68,7 @@ Estados: ✅ hecha · 🔄 en curso · 📝 hecha fuera del repo (hay que rehace
 | A1 | Presidio (por valor, con y sin contexto, y presidio-structured) | Paola | ✅ [ficha](../pruebas/A1-presidio/ficha.md) |
 | A2a | LLM local con solo los nombres de las columnas (Gemma 12B y 26B) | Jero | 📝 hecha fuera del repo, solo cualitativa: hay que rehacerla con las métricas de A |
 | A2b | LLM con nombres + una muestra de valores (p. ej. Qwen 3 14B) | Jero | ⏳ |
-| A3 | Reconocedor de cédula uruguaya en Presidio | Paola | ⏳ |
+| A3 | Reconocedor de cédula uruguaya en Presidio | Paola | ✅ [ficha](../pruebas/A3-presidio-cedula/ficha.md) |
 | A4 | GLiNER | sin asignar | ⏳ |
 | A5 | `anon.detect` de PostgreSQL Anonymizer | sin asignar | ⏳ |
 | A6 | El LLM propone por nombre y Presidio confirma por valor | Jero | ⏳ |
@@ -79,8 +79,8 @@ Estados: ✅ hecha · 🔄 en curso · 📝 hecha fuera del repo (hay que rehace
 
 | ID | Herramienta / variante | Responsable | Estado |
 |---|---|---|---|
-| B1 | PostgreSQL Anonymizer | Paola | 🔄 |
-| B2 | Presidio con cifrado reversible | Paola | ⏳ |
+| B1 | PostgreSQL Anonymizer | Paola (a confirmar) | ⏳ |
+| B2 | Presidio con cifrado reversible | Paola | ✅ [ficha](../pruebas/B2-presidio-cifrado/ficha.md) |
 | B3 | ARX (k-anonimato) | Jero | ✅ [ficha](../pruebas/B3-arx/ficha.md) |
 | B4 | Tonic Structural (con trial) | sin asignar | ⏳ |
 
@@ -106,7 +106,7 @@ Estados: ✅ hecha · 🔄 en curso · 📝 hecha fuera del repo (hay que rehace
 
 | ID | Herramienta / variante | Responsable | Estado |
 |---|---|---|---|
-| E1 | SDV + Anonymeter | Paola | 🔄 |
+| E1 | SDV + Anonymeter | Paola (a confirmar) | ⏳ |
 | E3 | Chequeos propios: carga con restricciones, huérfanas, distancia al registro más cercano | Jero | ✅ [ficha](../pruebas/E3-chequeos-propios/ficha.md). Es el **evaluador común** que se aplica a la salida de las demás pruebas. |
 | E4 | SyntheRela | sin asignar | ⏳ |
 | E5 | Anonymeter sobre la salida de Fabricate | Jero | ✅ **confirmada:** cubierta con E3 sobre la base de D5 ([ficha D5](../pruebas/D5-tonic-fabricate/ficha.md), sección Privacidad) |
