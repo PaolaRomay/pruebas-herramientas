@@ -1,0 +1,17 @@
+tabla,columna,apunta_a,declarada,filas,nulos,distintos,huerfanas,se_cumple
+mimiciv_hosp.admissions,admit_provider_id,mimiciv_hosp.provider.provider_id,no,275,0,170,0,sí
+mimiciv_hosp.emar,enter_provider_id,mimiciv_hosp.provider.provider_id,no,35835,32895,176,0,sí
+mimiciv_hosp.emar_detail,emar_id,mimiciv_hosp.emar.emar_id,sí,72018,0,35835,0,sí
+mimiciv_hosp.labevents,order_provider_id,mimiciv_hosp.provider.provider_id,no,107727,90897,151,0,sí
+mimiciv_hosp.microbiologyevents,order_provider_id,mimiciv_hosp.provider.provider_id,no,2899,2596,44,0,sí
+mimiciv_hosp.poe,discontinued_by_poe_id,mimiciv_hosp.poe.poe_id,no,45154,34695,10459,0,sí
+mimiciv_hosp.poe,order_provider_id,mimiciv_hosp.provider.provider_id,no,45154,792,1357,0,sí
+mimiciv_hosp.poe_detail,poe_id,mimiciv_hosp.poe.poe_id,sí,3795,0,2691,0,sí
+mimiciv_hosp.prescriptions,order_provider_id,mimiciv_hosp.provider.provider_id,no,18087,94,1016,0,sí
+mimiciv_hosp.prescriptions,pharmacy_id,mimiciv_hosp.pharmacy.pharmacy_id,no,18087,0,15225,0,sí
+mimiciv_icu.chartevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,668862,24240,692,0,sí
+mimiciv_icu.datetimeevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,15280,0,381,0,sí
+mimiciv_icu.ingredientevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,25728,0,391,0,sí
+mimiciv_icu.inputevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,20404,0,397,0,sí
+mimiciv_icu.outputevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,9362,0,435,0,sí
+mimiciv_icu.procedureevents,caregiver_id,mimiciv_icu.caregiver.caregiver_id,no,1468,242,297,0,sí

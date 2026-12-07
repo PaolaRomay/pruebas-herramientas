@@ -1,0 +1,186 @@
+{
+  "prueba": "f01-recomendado clinica_uy",
+  "fecha": "2026-12-07T09:48:38",
+  "configuracion": {
+    "prueba": "f01-recomendado clinica_uy",
+    "origen": "clinica_uy",
+    "destino": "f01_clinica_uy_sub",
+    "salida": "subconjunto",
+    "ancla": {
+      "tabla": "public.paciente",
+      "filtro": "(hashtext('c1' || id_paciente::text) % 10 = 0) and not (hashtext('control' || id_paciente::text) % 5 = 0)"
+    },
+    "control": "hashtext('control' || id_paciente::text) % 5 = 0",
+    "copiar_enteras": [],
+    "relaciones_csv": "prototipo/flujos/f01-recomendado/resultados/clinica_uy/relaciones_aprobadas.csv"
+  },
+  "configuracion_sha256": "9a413beedf92e7e8ec07f8cde0457e406dd1547ebd4aa00fb042b15434c8d9e9",
+  "esquema_origen_sha256": "7e8e999972b24eca04cf0fd47d016a23c0149a4d6c2019ec96ad0bd15af38096",
+  "entorno": {
+    "postgresql": "16.4 (Debian 16.4-1.pgdg120+2)",
+    "python": "3.11.16",
+    "psycopg2": "2.9.13",
+    "equipo": "arm64",
+    "commit_repo": "21b7e62"
+  },
+  "tablas_sin_pk": [],
+  "relaciones": {
+    "catalogo": 4,
+    "extra": 6
+  },
+  "ancla": {
+    "filas": 2000,
+    "control": 410,
+    "cumplen_filtro": 162,
+    "semilla": 162,
+    "fuera_del_filtro": 0,
+    "control_en_subconjunto": 0
+  },
+  "rondas_cierre": [
+    {
+      "ronda": 1,
+      "filas_nucleo_nuevas": 1526,
+      "filas_referenciadas_nuevas": 157,
+      "segundos": 0.03
+    },
+    {
+      "ronda": 2,
+      "filas_nucleo_nuevas": 1274,
+      "filas_referenciadas_nuevas": 48,
+      "segundos": 0.02
+    },
+    {
+      "ronda": 3,
+      "filas_nucleo_nuevas": 0,
+      "filas_referenciadas_nuevas": 0,
+      "segundos": 0.01
+    }
+  ],
+  "conteos": [
+    {
+      "tabla": "public.centro",
+      "origen": 30,
+      "subconjunto": 27,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.cie10",
+      "origen": 48,
+      "subconjunto": 48,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.consulta",
+      "origen": 8481,
+      "subconjunto": 686,
+      "nucleo": 686,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.contacto_emergencia",
+      "origen": 1403,
+      "subconjunto": 111,
+      "nucleo": 111,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.diagnostico",
+      "origen": 11056,
+      "subconjunto": 895,
+      "nucleo": 895,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.paciente",
+      "origen": 2000,
+      "subconjunto": 162,
+      "nucleo": 162,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.prestador",
+      "origen": 10,
+      "subconjunto": 10,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.profesional",
+      "origen": 120,
+      "subconjunto": 120,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.receta",
+      "origen": 4993,
+      "subconjunto": 379,
+      "nucleo": 379,
+      "clave": "pk"
+    },
+    {
+      "tabla": "public.resultado_lab",
+      "origen": 9545,
+      "subconjunto": 729,
+      "nucleo": 729,
+      "clave": "pk"
+    }
+  ],
+  "filas": {
+    "origen": 37686,
+    "subconjunto": 3167,
+    "porcentaje": 8.4
+  },
+  "integridad": {
+    "fk_catalogo_recreadas_en_destino": 4,
+    "relaciones_no_declaradas": [
+      {
+        "relacion": "public.paciente.cod_prestador -> public.prestador.cod_prestador",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "public.consulta.centro -> public.centro.id_centro",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "public.consulta.cod_profesional -> public.profesional.id_profesional",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "public.consulta.paciente_id -> public.paciente.id_paciente",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "public.diagnostico.codigo_cie10 -> public.cie10.codigo",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "public.resultado_lab.consulta -> public.consulta.id_consulta",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      }
+    ]
+  },
+  "secuencias_ajustadas": [],
+  "escala": {
+    "memoria_max_proceso_mb": 43.5,
+    "tablas_trabajo_mb": "0.9",
+    "temp_bytes_postgres_mb": 0.0,
+    "mayor_tabla_copiada_mb": 0.1,
+    "base_destino_mb": 8.4
+  },
+  "segundos": {
+    "seleccion": 0.06,
+    "esquema_pre": 0.29,
+    "copia_datos": 0.03,
+    "esquema_post": 0.08,
+    "total": 0.84
+  }
+}

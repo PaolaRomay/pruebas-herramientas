@@ -1,0 +1,11 @@
+tabla,origen,subconjunto,nucleo,clave
+public.centro,30,27,0,pk
+public.cie10,48,48,0,pk
+public.consulta,8481,686,686,pk
+public.contacto_emergencia,1403,111,111,pk
+public.diagnostico,11056,895,895,pk
+public.paciente,2000,162,162,pk
+public.prestador,10,10,0,pk
+public.profesional,120,120,0,pk
+public.receta,4993,379,379,pk
+public.resultado_lab,9545,729,729,pk

@@ -76,8 +76,9 @@ def plano(t):
     return str(t).lower().translate(str.maketrans("áéíóúüñàèìòùç", "aeiouunaeiouc"))
 
 
-def reglas(pais, d):
-    """Violaciones de reglas de negocio (conteos)."""
+def reglas(pais, d, localidad_generalizada=False):
+    """Violaciones de reglas de negocio (conteos). Con localidad_generalizada, una localidad igual a su departamento /
+    provincia no cuenta como error (la anonimización la generalizó a propósito)."""
     p, c, dx, r = d["paciente"], d["consulta"], d["diagnostico"], d["receta"]
     out = {"receta: fin >= inicio": int((r.fecha_fin < r.fecha_inicio).sum())}
     x = c.merge(p[["id_paciente", "fecha_nacimiento", "sexo"]], left_on="paciente_id", right_on="id_paciente")
@@ -98,7 +99,8 @@ def reglas(pais, d):
     else:
         locs = {pr: {plano(l) for l in v[1]} for pr, v in D.PROVINCIAS_ES.items()}
         pref = {pr: v[2] for pr, v in D.PROVINCIAS_ES.items()}
-    loc_ok = [plano(re.sub(r"\s*\(.*\)$", "", str(l))) in locs.get(g, set()) for g, l in zip(p[reg], p.localidad)]
+    loc_ok = [plano(re.sub(r"\s*\(.*\)$", "", str(l))) in locs.get(g, set()) or (localidad_generalizada and l == g)
+              for g, l in zip(p[reg], p.localidad)]
     out[f"localidad fuera de su {reg}"] = int(len(p) - sum(loc_ok))
     cp_ok = [str(cp).startswith(pref.get(g, "#")) for g, cp in zip(p[reg], p.codigo_postal)]
     out[f"código postal que no corresponde a{'l' if pais == 'uy' else ' la'} {reg}"] = int(len(p) - sum(cp_ok))

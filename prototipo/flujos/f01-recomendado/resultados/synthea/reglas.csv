@@ -1,0 +1,175 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+synthea.allergies,category,SALUD,queda (dato que se necesita para la utilidad),,,3
+synthea.allergies,description,SALUD,queda (dato que se necesita para la utilidad),,,19
+synthea.allergies,description1,SALUD,queda (dato que se necesita para la utilidad),,,12
+synthea.allergies,description2,SALUD,queda (dato que se necesita para la utilidad),,,7
+synthea.allergies,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",synthea.observations.encounter,12
+synthea.allergies,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",synthea.patients.id,12
+synthea.allergies,reaction1,SALUD,queda (dato que se necesita para la utilidad),,,12
+synthea.allergies,reaction2,SALUD,queda (dato que se necesita para la utilidad),,,7
+synthea.allergies,severity1,SALUD,queda (dato que se necesita para la utilidad),,,3
+synthea.allergies,severity2,SALUD,queda (dato que se necesita para la utilidad),,,2
+synthea.allergies,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,12
+synthea.allergies,type,SALUD,queda (dato que se necesita para la utilidad),,,2
+synthea.careplans,description,SALUD,queda (dato que se necesita para la utilidad),,,25
+synthea.careplans,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,243
+synthea.careplans,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,78
+synthea.careplans,reasondescription,SALUD,queda (dato que se necesita para la utilidad),,,32
+synthea.careplans,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,240
+synthea.careplans,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,136
+synthea.claims,appointmentid,ID_PERSONA,id,"masc.uuid_hash(""appointmentid"")",,3214
+synthea.claims,currentillnessdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""currentillnessdate"", ""patientid""::text)",,2750
+synthea.claims,diagnosis1,SALUD,queda (dato que se necesita para la utilidad),,,151
+synthea.claims,diagnosis2,SALUD,queda (dato que se necesita para la utilidad),,,114
+synthea.claims,diagnosis3,SALUD,queda (dato que se necesita para la utilidad),,,57
+synthea.claims,diagnosis4,SALUD,queda (dato que se necesita para la utilidad),,,25
+synthea.claims,diagnosis5,SALUD,queda (dato que se necesita para la utilidad),,,9
+synthea.claims,diagnosis6,SALUD,queda (dato que se necesita para la utilidad),,,4
+synthea.claims,diagnosis7,SALUD,queda (dato que se necesita para la utilidad),,,1
+synthea.claims,diagnosis8,SALUD,queda (dato que se necesita para la utilidad),,,0
+synthea.claims,id,,id,"masc.uuid_hash(""id"")",synthea.claims_transactions.claimid,
+synthea.claims,lastbilleddate1,DATE_TIME,fecha por paciente,"flujo.desplazar(""lastbilleddate1"", ""patientid""::text)",,3208
+synthea.claims,lastbilleddate2,DATE_TIME,fecha por paciente,"flujo.desplazar(""lastbilleddate2"", ""patientid""::text)",,2799
+synthea.claims,lastbilleddatep,DATE_TIME,fecha por paciente,"flujo.desplazar(""lastbilleddatep"", ""patientid""::text)",,3208
+synthea.claims,outstanding1,ECONOMICO,ruido,"anon.noise(""outstanding1"", 0.1)",,3
+synthea.claims,outstanding2,ECONOMICO,ruido,"anon.noise(""outstanding2"", 0.1)",,2
+synthea.claims,outstandingp,ECONOMICO,ruido,"anon.noise(""outstandingp"", 0.1)",,4
+synthea.claims,patientid,ID_PERSONA,id,"masc.uuid_hash(""patientid"")",,85
+synthea.claims,primarypatientinsuranceid,ID_PERSONA,queda (categoría: 9 valores distintos),,,9
+synthea.claims,providerid,PROFESIONAL,id,"masc.uuid_hash(""providerid"")",,211
+synthea.claims,referringproviderid,PROFESIONAL,queda (categoría: 0 valores distintos),,,0
+synthea.claims,secondarypatientinsuranceid,ID_PERSONA,queda (categoría: 1 valores distintos),,,1
+synthea.claims,servicedate,DATE_TIME,fecha por paciente,"flujo.desplazar(""servicedate"", ""patientid""::text)",,3194
+synthea.claims,supervisingproviderid,PROFESIONAL,id,"masc.uuid_hash(""supervisingproviderid"")",,211
+synthea.claims_transactions,adjustments,ECONOMICO,ruido,"anon.noise(""adjustments"", 0.1)",,1
+synthea.claims_transactions,amount,ECONOMICO,ruido,"anon.noise(""amount"", 0.1)",,2671
+synthea.claims_transactions,appointmentid,ID_PERSONA,id,"masc.uuid_hash(""appointmentid"")",,3214
+synthea.claims_transactions,claimid,ID_PERSONA,id,"masc.uuid_hash(""claimid"")",,4648
+synthea.claims_transactions,diagnosisref1,SALUD,queda (dato que se necesita para la utilidad),,,1
+synthea.claims_transactions,diagnosisref2,SALUD,queda (dato que se necesita para la utilidad),,,1
+synthea.claims_transactions,diagnosisref3,SALUD,queda (dato que se necesita para la utilidad),,,1
+synthea.claims_transactions,diagnosisref4,SALUD,queda (dato que se necesita para la utilidad),,,1
+synthea.claims_transactions,fromdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""fromdate"", ""patientid""::text)",,7102
+synthea.claims_transactions,notes,SALUD,queda (dato que se necesita para la utilidad),,,462
+synthea.claims_transactions,outstanding,ECONOMICO,ruido,"anon.noise(""outstanding"", 0.1)",,1566
+synthea.claims_transactions,patientid,ID_PERSONA,id,"masc.uuid_hash(""patientid"")",,85
+synthea.claims_transactions,patientinsuranceid,ID_PERSONA,id,"masc.uuid_hash(""patientinsuranceid"")",,898
+synthea.claims_transactions,payments,ECONOMICO,ruido,"anon.noise(""payments"", 0.1)",,2885
+synthea.claims_transactions,placeofservice,LOCATION,"queda (ubicación gruesa: 211 valores, 198 filas por valor)",,,211
+synthea.claims_transactions,procedurecode,SALUD,queda (dato que se necesita para la utilidad),,,443
+synthea.claims_transactions,providerid,PROFESIONAL,id,"masc.uuid_hash(""providerid"")",,211
+synthea.claims_transactions,supervisingproviderid,PROFESIONAL,id,"masc.uuid_hash(""supervisingproviderid"")",,211
+synthea.claims_transactions,todate,DATE_TIME,fecha por paciente,"flujo.desplazar(""todate"", ""patientid""::text)",,8299
+synthea.claims_transactions,transferoutid,ID_PERSONA,id,"flujo.id_perm(""transferoutid"")",,7444
+synthea.claims_transactions,transfers,ECONOMICO,ruido,"anon.noise(""transfers"", 0.1)",,1515
+synthea.claims_transactions,unitamount,ECONOMICO,ruido,"anon.noise(""unitamount"", 0.1)",,1847
+synthea.conditions,code,SALUD,queda (dato que se necesita para la utilidad),,,167
+synthea.conditions,description,SALUD,queda (dato que se necesita para la utilidad),,,166
+synthea.conditions,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,1579
+synthea.conditions,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,85
+synthea.conditions,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,1436
+synthea.conditions,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,974
+synthea.devices,description,SALUD,queda (dato que se necesita para la utilidad),,,14
+synthea.devices,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,77
+synthea.devices,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,48
+synthea.devices,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,79
+synthea.devices,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,18
+synthea.devices,udi,OTRO,id,"masc_es.alnum(""udi"")",,98
+synthea.encounters,base_encounter_cost,ECONOMICO,ruido,"anon.noise(""base_encounter_cost"", 0.1)",,10
+synthea.encounters,description,SALUD,queda (dato que se necesita para la utilidad),,,39
+synthea.encounters,encounterclass,SALUD,queda (dato que se necesita para la utilidad),,,10
+synthea.encounters,id,,id,"masc.uuid_hash(""id"")",synthea.observations.encounter,
+synthea.encounters,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,85
+synthea.encounters,payer,ID_PERSONA,queda (categoría: 10 valores distintos),,,10
+synthea.encounters,payer_coverage,ECONOMICO,ruido,"anon.noise(""payer_coverage"", 0.1)",,1090
+synthea.encounters,provider,PROFESIONAL,id,"masc.uuid_hash(""provider"")",,211
+synthea.encounters,reasondescription,SALUD,queda (dato que se necesita para la utilidad),,,87
+synthea.encounters,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,3194
+synthea.encounters,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,3208
+synthea.encounters,total_claim_cost,ECONOMICO,ruido,"anon.noise(""total_claim_cost"", 0.1)",,1368
+synthea.imaging_studies,bodysite_description,SALUD,queda (dato que se necesita para la utilidad),,,9
+synthea.imaging_studies,date,DATE_TIME,fecha por paciente,"flujo.desplazar(""date"", ""patient""::text)",,76
+synthea.imaging_studies,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,70
+synthea.imaging_studies,instance_uid,ID_PERSONA,id,"masc_es.alnum(""instance_uid"")",,111
+synthea.imaging_studies,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,22
+synthea.imaging_studies,series_uid,ID_PERSONA,id,"masc_es.alnum(""series_uid"")",,80
+synthea.imaging_studies,sop_code,IP_ADDRESS,queda (categoría: 5 valores distintos),,,5
+synthea.immunizations,base_cost,ECONOMICO,ruido,"anon.noise(""base_cost"", 0.1)",,1
+synthea.immunizations,date,DATE_TIME,fecha por paciente,"flujo.desplazar(""date"", ""patient""::text)",,824
+synthea.immunizations,description,SALUD,queda (dato que se necesita para la utilidad),,,21
+synthea.immunizations,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,830
+synthea.immunizations,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,84
+synthea.medications,base_cost,ECONOMICO,ruido,"anon.noise(""base_cost"", 0.1)",,444
+synthea.medications,description,SALUD,queda (dato que se necesita para la utilidad),,,109
+synthea.medications,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,781
+synthea.medications,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,81
+synthea.medications,payer,ID_PERSONA,queda (categoría: 10 valores distintos),,,10
+synthea.medications,payer_coverage,ECONOMICO,ruido,"anon.noise(""payer_coverage"", 0.1)",,211
+synthea.medications,reasondescription,SALUD,queda (dato que se necesita para la utilidad),,,23
+synthea.medications,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,809
+synthea.medications,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,696
+synthea.medications,totalcost,ECONOMICO,ruido,"anon.noise(""totalcost"", 0.1)",,536
+synthea.observations,category,SALUD,queda (dato que se necesita para la utilidad),,,6
+synthea.observations,date,DATE_TIME,fecha por paciente,"flujo.desplazar(""date"", ""patient""::text)",,4205
+synthea.observations,description,SALUD,queda (dato que se necesita para la utilidad),,,209
+synthea.observations,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,1209
+synthea.observations,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,85
+synthea.observations,value,OTRO,id,"masc_es.alnum(""value"")",,2437
+synthea.organizations,address,LOCATION,dirección,anon.fake_address(),,206
+synthea.organizations,city,LOCATION,ciudad falsa,"anon.pseudo_city(""city"")",,113
+synthea.organizations,lat,LOCATION,coordenada redondeada,"flujo.redondear(""lat"")",,199
+synthea.organizations,lon,LOCATION,coordenada redondeada,"flujo.redondear(""lon"")",,199
+synthea.organizations,phone,PHONE_EMAIL,teléfono,"masc_es.telefono(""phone"")",,205
+synthea.organizations,zip,LOCATION,código postal a centenas,"flujo.centenas(""zip"")",,208
+synthea.patients,address,LOCATION,dirección,anon.fake_address(),,85
+synthea.patients,birthdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""birthdate"", ""id""::text)",,84
+synthea.patients,birthplace,LOCATION,generalizada a county,"masc_es.igual(""county"")",,63
+synthea.patients,city,LOCATION,generalizada a county,"masc_es.igual(""county"")",,65
+synthea.patients,county,LOCATION,"queda (ubicación gruesa: 11 valores, 7 filas por valor)",,,11
+synthea.patients,deathdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""deathdate"", ""id""::text)",,9
+synthea.patients,drivers,US_DRIVER_LICENSE,documento,"masc.mismo_formato(""drivers"", ""drivers"")",,72
+synthea.patients,ethnicity,SALUD,queda (dato que se necesita para la utilidad),,,2
+synthea.patients,fips,LOCATION,"queda (ubicación gruesa: 11 valores, 5 filas por valor)",,,11
+synthea.patients,first,PERSON,nombre,"masc_es.nombres('en', ""first"")",,85
+synthea.patients,gender,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,2
+synthea.patients,healthcare_coverage,ECONOMICO,ruido,"anon.noise(""healthcare_coverage"", 0.1)",,80
+synthea.patients,healthcare_expenses,ECONOMICO,ruido,"anon.noise(""healthcare_expenses"", 0.1)",,85
+synthea.patients,id,ID_PERSONA,id,"masc.uuid_hash(""id"")",,85
+synthea.patients,income,ECONOMICO,ruido,"anon.noise(""income"", 0.1)",,84
+synthea.patients,last,PERSON,nombre,"masc_es.nombres('en', ""last"")",,79
+synthea.patients,lat,LOCATION,coordenada redondeada,"flujo.redondear(""lat"")",,85
+synthea.patients,lon,LOCATION,coordenada redondeada,"flujo.redondear(""lon"")",,85
+synthea.patients,maiden,PERSON,nombre,"masc_es.nombres('en', ""maiden"")",,24
+synthea.patients,marital,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,4
+synthea.patients,middle,PERSON,nombre,"masc_es.nombres('en', ""middle"")",,69
+synthea.patients,passport,US_PASSPORT,documento,"masc.mismo_formato(""passport"", ""passport"")",,68
+synthea.patients,prefix,PERSON,queda (categoría: 3 valores distintos),,,3
+synthea.patients,race,SALUD,queda (dato que se necesita para la utilidad),,,3
+synthea.patients,ssn,US_SSN,documento,"masc.mismo_formato(""ssn"", ""ssn"")",,85
+synthea.patients,state,LOCATION,"queda (ubicación gruesa: 1 valores, 85 filas por valor)",,,1
+synthea.patients,suffix,PERSON,queda (categoría: 2 valores distintos),,,2
+synthea.patients,zip,LOCATION,código postal a centenas,"flujo.centenas(""zip"")",,55
+synthea.payer_transitions,end_date,DATE_TIME,fecha por paciente,"flujo.desplazar(""end_date"", ""patient""::text)",,3185
+synthea.payer_transitions,memberid,ID_PERSONA,id,"masc.uuid_hash(""memberid"")",,1833
+synthea.payer_transitions,owner_name,PERSON,nombre,"masc_es.nombres('en', ""owner_name"")",,197
+synthea.payer_transitions,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,84
+synthea.payer_transitions,plan_ownership,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,3
+synthea.payer_transitions,start_date,DATE_TIME,fecha por paciente,"flujo.desplazar(""start_date"", ""patient""::text)",,3184
+synthea.procedures,base_cost,ECONOMICO,ruido,"anon.noise(""base_cost"", 0.1)",,1464
+synthea.procedures,description,SALUD,queda (dato que se necesita para la utilidad),,,295
+synthea.procedures,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,2034
+synthea.procedures,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,85
+synthea.procedures,reasondescription,SALUD,queda (dato que se necesita para la utilidad),,,37
+synthea.procedures,start,DATE_TIME,fecha por paciente,"flujo.desplazar(""start"", ""patient""::text)",,5826
+synthea.procedures,stop,DATE_TIME,fecha por paciente,"flujo.desplazar(""stop"", ""patient""::text)",,6264
+synthea.providers,address,LOCATION,dirección,anon.fake_address(),,206
+synthea.providers,city,LOCATION,ciudad falsa,"anon.pseudo_city(""city"")",,113
+synthea.providers,gender,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,2
+synthea.providers,id,,id,"masc.uuid_hash(""id"")",synthea.claims.providerid,
+synthea.providers,lat,LOCATION,coordenada redondeada,"flujo.redondear(""lat"")",,199
+synthea.providers,lon,LOCATION,coordenada redondeada,"flujo.redondear(""lon"")",,199
+synthea.providers,name,PERSON,nombre,"masc_es.nombres('en', ""name"")",,211
+synthea.providers,zip,LOCATION,código postal a centenas,"flujo.centenas(""zip"")",,208
+synthea.supplies,date,DATE_TIME,fecha por paciente,"flujo.desplazar(""date"", ""patient""::text)",,315
+synthea.supplies,encounter,ID_PERSONA,id,"masc.uuid_hash(""encounter"")",,329
+synthea.supplies,patient,ID_PERSONA,id,"masc.uuid_hash(""patient"")",,34

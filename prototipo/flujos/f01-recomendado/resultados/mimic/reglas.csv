@@ -1,0 +1,223 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+mimiciv_hosp.admissions,admission_location,LOCATION,"queda (ubicación gruesa: 9 valores, 12 filas por valor)",,,9
+mimiciv_hosp.admissions,admission_type,SALUD,queda (dato que se necesita para la utilidad),,,9
+mimiciv_hosp.admissions,admit_provider_id,PROFESIONAL,id,"masc_es.alnum(""admit_provider_id"")",,81
+mimiciv_hosp.admissions,admittime,DATE_TIME,fecha por paciente,"flujo.desplazar(""admittime"", ""subject_id""::text)",,115
+mimiciv_hosp.admissions,deathtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""deathtime"", ""subject_id""::text)",,7
+mimiciv_hosp.admissions,discharge_location,LOCATION,"queda (ubicación gruesa: 7 valores, 14 filas por valor)",,,7
+mimiciv_hosp.admissions,dischtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""dischtime"", ""subject_id""::text)",,115
+mimiciv_hosp.admissions,edouttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""edouttime"", ""subject_id""::text)",,60
+mimiciv_hosp.admissions,edregtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""edregtime"", ""subject_id""::text)",,60
+mimiciv_hosp.admissions,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,115
+mimiciv_hosp.admissions,insurance,ECONOMICO,queda (económico no numérico),,,3
+mimiciv_hosp.admissions,language,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.admissions,marital_status,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.admissions,race,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,11
+mimiciv_hosp.admissions,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.diagnoses_icd,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,115
+mimiciv_hosp.diagnoses_icd,icd_code,SALUD,queda (dato que se necesita para la utilidad),,,797
+mimiciv_hosp.diagnoses_icd,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.drgcodes,description,SALUD,queda (dato que se necesita para la utilidad),,,134
+mimiciv_hosp.drgcodes,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,98
+mimiciv_hosp.drgcodes,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.emar,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,6603
+mimiciv_hosp.emar,emar_id,ID_PERSONA,id,"masc_es.alnum(""emar_id"")",,11595
+mimiciv_hosp.emar,enter_provider_id,PROFESIONAL,id,"masc_es.alnum(""enter_provider_id"")",,78
+mimiciv_hosp.emar,event_txt,SALUD,queda (dato que se necesita para la utilidad),,,38
+mimiciv_hosp.emar,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,66
+mimiciv_hosp.emar,medication,SALUD,queda (dato que se necesita para la utilidad),,,309
+mimiciv_hosp.emar,poe_id,ID_PERSONA,id,"masc_es.alnum(""poe_id"")",,2494
+mimiciv_hosp.emar,scheduletime,DATE_TIME,fecha por paciente,"flujo.desplazar(""scheduletime"", ""subject_id""::text)",,6361
+mimiciv_hosp.emar,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,6327
+mimiciv_hosp.emar,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,30
+mimiciv_hosp.emar_detail,administration_type,SALUD,queda (dato que se necesita para la utilidad),,,16
+mimiciv_hosp.emar_detail,complete_dose_not_given,SALUD,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.emar_detail,completion_interval,SALUD,queda (dato que se necesita para la utilidad),,,10
+mimiciv_hosp.emar_detail,continued_infusion_in_other_location,SALUD,queda (dato que se necesita para la utilidad),,,1
+mimiciv_hosp.emar_detail,dose_due,SALUD,queda (dato que se necesita para la utilidad),,,174
+mimiciv_hosp.emar_detail,dose_due_unit,SALUD,queda (dato que se necesita para la utilidad),,,41
+mimiciv_hosp.emar_detail,dose_given,SALUD,queda (dato que se necesita para la utilidad),,,97
+mimiciv_hosp.emar_detail,dose_given_unit,SALUD,queda (dato que se necesita para la utilidad),,,28
+mimiciv_hosp.emar_detail,emar_id,ID_PERSONA,id,"masc_es.alnum(""emar_id"")",,11595
+mimiciv_hosp.emar_detail,infusion_complete,SALUD,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.emar_detail,infusion_rate,SALUD,queda (dato que se necesita para la utilidad),,,63
+mimiciv_hosp.emar_detail,infusion_rate_adjustment,SALUD,queda (dato que se necesita para la utilidad),,,7
+mimiciv_hosp.emar_detail,infusion_rate_adjustment_amount,SALUD,queda (dato que se necesita para la utilidad),,,6
+mimiciv_hosp.emar_detail,infusion_rate_unit,SALUD,queda (dato que se necesita para la utilidad),,,9
+mimiciv_hosp.emar_detail,new_iv_bag_hung,SALUD,queda (dato que se necesita para la utilidad),,,1
+mimiciv_hosp.emar_detail,prior_infusion_rate,SALUD,queda (dato que se necesita para la utilidad),,,54
+mimiciv_hosp.emar_detail,product_amount_given,SALUD,queda (dato que se necesita para la utilidad),,,61
+mimiciv_hosp.emar_detail,product_code,SALUD,queda (dato que se necesita para la utilidad),,,399
+mimiciv_hosp.emar_detail,product_description,SALUD,queda (dato que se necesita para la utilidad),,,397
+mimiciv_hosp.emar_detail,product_description_other,SALUD,queda (dato que se necesita para la utilidad),,,27
+mimiciv_hosp.emar_detail,product_unit,SALUD,queda (dato que se necesita para la utilidad),,,21
+mimiciv_hosp.emar_detail,restart_interval,SALUD,queda (dato que se necesita para la utilidad),,,5
+mimiciv_hosp.emar_detail,route,SALUD,queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.emar_detail,side,SALUD,queda (dato que se necesita para la utilidad),,,3
+mimiciv_hosp.emar_detail,site,SALUD,queda (dato que se necesita para la utilidad),,,17
+mimiciv_hosp.emar_detail,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,30
+mimiciv_hosp.emar_detail,will_remainder_of_dose_be_given,SALUD,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.hcpcsevents,chartdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""chartdate"", ""subject_id""::text)",,17
+mimiciv_hosp.hcpcsevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",mimiciv_hosp.admissions.hadm_id,16
+mimiciv_hosp.hcpcsevents,hcpcs_cd,SALUD,queda (dato que se necesita para la utilidad),,,14
+mimiciv_hosp.hcpcsevents,short_description,SALUD,queda (dato que se necesita para la utilidad),,,8
+mimiciv_hosp.hcpcsevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",mimiciv_hosp.patients.subject_id,9
+mimiciv_hosp.labevents,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,2521
+mimiciv_hosp.labevents,comments,SALUD,queda (dato que se necesita para la utilidad),,,455
+mimiciv_hosp.labevents,flag,SALUD,queda (dato que se necesita para la utilidad),,,1
+mimiciv_hosp.labevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,107
+mimiciv_hosp.labevents,order_provider_id,PROFESIONAL,id,"masc_es.alnum(""order_provider_id"")",,69
+mimiciv_hosp.labevents,specimen_id,ID_PERSONA,id,"flujo.id_perm(""specimen_id"")",,4766
+mimiciv_hosp.labevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,6431
+mimiciv_hosp.labevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.labevents,value,SALUD,queda (dato que se necesita para la utilidad),,,2505
+mimiciv_hosp.labevents,valuenum,SALUD,queda (dato que se necesita para la utilidad),,,2399
+mimiciv_hosp.microbiologyevents,ab_name,SALUD,queda (dato que se necesita para la utilidad),,,23
+mimiciv_hosp.microbiologyevents,chartdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""chartdate"", ""subject_id""::text)",,322
+mimiciv_hosp.microbiologyevents,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,499
+mimiciv_hosp.microbiologyevents,comments,SALUD,queda (dato que se necesita para la utilidad),,,98
+mimiciv_hosp.microbiologyevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,78
+mimiciv_hosp.microbiologyevents,interpretation,SALUD,queda (dato que se necesita para la utilidad),,,3
+mimiciv_hosp.microbiologyevents,micro_specimen_id,ID_PERSONA,id,"flujo.id_perm(""micro_specimen_id"")",,589
+mimiciv_hosp.microbiologyevents,order_provider_id,PROFESIONAL,id,"masc_es.alnum(""order_provider_id"")",mimiciv_hosp.provider.provider_id,18
+mimiciv_hosp.microbiologyevents,org_name,SALUD,queda (dato que se necesita para la utilidad),,,38
+mimiciv_hosp.microbiologyevents,spec_type_desc,SALUD,queda (dato que se necesita para la utilidad),,,33
+mimiciv_hosp.microbiologyevents,storedate,DATE_TIME,fecha por paciente,"flujo.desplazar(""storedate"", ""subject_id""::text)",,524
+mimiciv_hosp.microbiologyevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,744
+mimiciv_hosp.microbiologyevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,46
+mimiciv_hosp.microbiologyevents,test_name,SALUD,queda (dato que se necesita para la utilidad),,,60
+mimiciv_hosp.omr,chartdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""chartdate"", ""subject_id""::text)",,420
+mimiciv_hosp.omr,result_name,SALUD,queda (dato que se necesita para la utilidad),,,7
+mimiciv_hosp.omr,result_value,SALUD,queda (dato que se necesita para la utilidad),,,752
+mimiciv_hosp.omr,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,38
+mimiciv_hosp.patients,anchor_age,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,33
+mimiciv_hosp.patients,anchor_year,DATE_TIME,queda (fecha numérica o sin formato de fecha),,,39
+mimiciv_hosp.patients,anchor_year_group,DATE_TIME,queda (fecha numérica o sin formato de fecha),,,2
+mimiciv_hosp.patients,dod,DATE_TIME,fecha por paciente,"flujo.desplazar(""dod"", ""subject_id""::text)",,12
+mimiciv_hosp.patients,gender,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.patients,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.pharmacy,basal_rate,SALUD,queda (dato que se necesita para la utilidad),,,8
+mimiciv_hosp.pharmacy,disp_sched,SALUD,queda (dato que se necesita para la utilidad),,,127
+mimiciv_hosp.pharmacy,doses_per_24_hrs,SALUD,queda (dato que se necesita para la utilidad),,,9
+mimiciv_hosp.pharmacy,duration,SALUD,queda (dato que se necesita para la utilidad),,,44
+mimiciv_hosp.pharmacy,duration_interval,SALUD,queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.pharmacy,entertime,DATE_TIME,fecha por paciente,"flujo.desplazar(""entertime"", ""subject_id""::text)",,3670
+mimiciv_hosp.pharmacy,expiration_unit,SALUD,queda (dato que se necesita para la utilidad),,,3
+mimiciv_hosp.pharmacy,expiration_value,SALUD,queda (dato que se necesita para la utilidad),,,5
+mimiciv_hosp.pharmacy,expirationdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""expirationdate"", ""subject_id""::text)",,0
+mimiciv_hosp.pharmacy,frequency,SALUD,queda (dato que se necesita para la utilidad),,,74
+mimiciv_hosp.pharmacy,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,108
+mimiciv_hosp.pharmacy,infusion_type,SALUD,queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.pharmacy,lockout_interval,SALUD,queda (dato que se necesita para la utilidad),,,6
+mimiciv_hosp.pharmacy,medication,SALUD,queda (dato que se necesita para la utilidad),,,415
+mimiciv_hosp.pharmacy,one_hr_max,SALUD,queda (dato que se necesita para la utilidad),,,13
+mimiciv_hosp.pharmacy,poe_id,ID_PERSONA,id,"masc_es.alnum(""poe_id"")",,5812
+mimiciv_hosp.pharmacy,proc_type,SALUD,queda (dato que se necesita para la utilidad),,,6
+mimiciv_hosp.pharmacy,route,SALUD,queda (dato que se necesita para la utilidad),,,27
+mimiciv_hosp.pharmacy,sliding_scale,SALUD,queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.pharmacy,starttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""starttime"", ""subject_id""::text)",,2963
+mimiciv_hosp.pharmacy,stoptime,DATE_TIME,fecha por paciente,"flujo.desplazar(""stoptime"", ""subject_id""::text)",,2180
+mimiciv_hosp.pharmacy,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.pharmacy,verifiedtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""verifiedtime"", ""subject_id""::text)",,3666
+mimiciv_hosp.poe,discontinue_of_poe_id,ID_PERSONA,id,"masc_es.alnum(""discontinue_of_poe_id"")",,4461
+mimiciv_hosp.poe,discontinued_by_poe_id,ID_PERSONA,id,"masc_es.alnum(""discontinued_by_poe_id"")",,4451
+mimiciv_hosp.poe,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,113
+mimiciv_hosp.poe,order_provider_id,PROFESIONAL,id,"masc_es.alnum(""order_provider_id"")",,769
+mimiciv_hosp.poe,order_subtype,SALUD,queda (dato que se necesita para la utilidad),,,69
+mimiciv_hosp.poe,order_type,SALUD,queda (dato que se necesita para la utilidad),,,15
+mimiciv_hosp.poe,ordertime,DATE_TIME,fecha por paciente,"flujo.desplazar(""ordertime"", ""subject_id""::text)",,8769
+mimiciv_hosp.poe,poe_id,ID_PERSONA,id,"masc_es.alnum(""poe_id"")",,19144
+mimiciv_hosp.poe,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.poe_detail,field_name,SALUD,queda (dato que se necesita para la utilidad),,,11
+mimiciv_hosp.poe_detail,field_value,SALUD,queda (dato que se necesita para la utilidad),,,38
+mimiciv_hosp.poe_detail,poe_id,ID_PERSONA,id,"masc_es.alnum(""poe_id"")",,1129
+mimiciv_hosp.poe_detail,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.prescriptions,drug,SALUD,queda (dato que se necesita para la utilidad),,,452
+mimiciv_hosp.prescriptions,form_val_disp,PHONE_NUMBER,teléfono,"masc_es.telefono(""form_val_disp"")",,163
+mimiciv_hosp.prescriptions,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,108
+mimiciv_hosp.prescriptions,order_provider_id,PROFESIONAL,id,"masc_es.alnum(""order_provider_id"")",,575
+mimiciv_hosp.prescriptions,poe_id,ID_PERSONA,id,"masc_es.alnum(""poe_id"")",,5775
+mimiciv_hosp.prescriptions,starttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""starttime"", ""subject_id""::text)",,2934
+mimiciv_hosp.prescriptions,stoptime,DATE_TIME,fecha por paciente,"flujo.desplazar(""stoptime"", ""subject_id""::text)",,2180
+mimiciv_hosp.prescriptions,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.procedures_icd,chartdate,DATE_TIME,fecha por paciente,"flujo.desplazar(""chartdate"", ""subject_id""::text)",,186
+mimiciv_hosp.procedures_icd,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,90
+mimiciv_hosp.procedures_icd,icd_code,SALUD,queda (dato que se necesita para la utilidad),,,186
+mimiciv_hosp.procedures_icd,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,44
+mimiciv_hosp.provider,provider_id,PROFESIONAL,id,"masc_es.alnum(""provider_id"")",,982
+mimiciv_hosp.services,curr_service,SALUD,queda (dato que se necesita para la utilidad),,,12
+mimiciv_hosp.services,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,115
+mimiciv_hosp.services,prev_service,SALUD,queda (dato que se necesita para la utilidad),,,9
+mimiciv_hosp.services,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_hosp.services,transfertime,DATE_TIME,fecha por paciente,"flujo.desplazar(""transfertime"", ""subject_id""::text)",,134
+mimiciv_hosp.transfers,careunit,SALUD,queda (dato que se necesita para la utilidad),,,25
+mimiciv_hosp.transfers,eventtype,SALUD,queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.transfers,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,115
+mimiciv_hosp.transfers,intime,DATE_TIME,fecha por paciente,"flujo.desplazar(""intime"", ""subject_id""::text)",,507
+mimiciv_hosp.transfers,outtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""outtime"", ""subject_id""::text)",,392
+mimiciv_hosp.transfers,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.caregiver,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,493
+mimiciv_icu.chartevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,485
+mimiciv_icu.chartevents,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,15060
+mimiciv_icu.chartevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.chartevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,66
+mimiciv_icu.chartevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,23290
+mimiciv_icu.chartevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.chartevents,value,SALUD,queda (dato que se necesita para la utilidad),,,3315
+mimiciv_icu.chartevents,valuenum,SALUD,queda (dato que se necesita para la utilidad),,,1898
+mimiciv_icu.datetimeevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,236
+mimiciv_icu.datetimeevents,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,1633
+mimiciv_icu.datetimeevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.datetimeevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,65
+mimiciv_icu.datetimeevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,1770
+mimiciv_icu.datetimeevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.datetimeevents,value,DATE_TIME,fecha por paciente,"flujo.desplazar(""value"", ""subject_id""::text)",,536
+mimiciv_icu.icustays,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.icustays,intime,DATE_TIME,fecha por paciente,"flujo.desplazar(""intime"", ""subject_id""::text)",,66
+mimiciv_icu.icustays,outtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""outtime"", ""subject_id""::text)",,66
+mimiciv_icu.icustays,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,66
+mimiciv_icu.icustays,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.ingredientevents,amount,SALUD,queda (dato que se necesita para la utilidad),,,3787
+mimiciv_icu.ingredientevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,250
+mimiciv_icu.ingredientevents,endtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""endtime"", ""subject_id""::text)",,4195
+mimiciv_icu.ingredientevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.ingredientevents,originalamount,SALUD,queda (dato que se necesita para la utilidad),,,1
+mimiciv_icu.ingredientevents,originalrate,SALUD,queda (dato que se necesita para la utilidad),,,2482
+mimiciv_icu.ingredientevents,rate,SALUD,queda (dato que se necesita para la utilidad),,,3032
+mimiciv_icu.ingredientevents,starttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""starttime"", ""subject_id""::text)",,4066
+mimiciv_icu.ingredientevents,statusdescription,SALUD,queda (dato que se necesita para la utilidad),,,5
+mimiciv_icu.ingredientevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,65
+mimiciv_icu.ingredientevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,3249
+mimiciv_icu.ingredientevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.inputevents,amount,SALUD,queda (dato que se necesita para la utilidad),,,4171
+mimiciv_icu.inputevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,256
+mimiciv_icu.inputevents,endtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""endtime"", ""subject_id""::text)",,5323
+mimiciv_icu.inputevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.inputevents,ordercategoryname,SALUD,queda (dato que se necesita para la utilidad),,,15
+mimiciv_icu.inputevents,originalamount,SALUD,queda (dato que se necesita para la utilidad),,,2712
+mimiciv_icu.inputevents,originalrate,SALUD,queda (dato que se necesita para la utilidad),,,1993
+mimiciv_icu.inputevents,patientweight,SALUD,queda (dato que se necesita para la utilidad),,,53
+mimiciv_icu.inputevents,rate,SALUD,queda (dato que se necesita para la utilidad),,,3321
+mimiciv_icu.inputevents,secondaryordercategoryname,SALUD,queda (dato que se necesita para la utilidad),,,4
+mimiciv_icu.inputevents,starttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""starttime"", ""subject_id""::text)",,5129
+mimiciv_icu.inputevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,65
+mimiciv_icu.inputevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,4131
+mimiciv_icu.inputevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.inputevents,totalamount,SALUD,queda (dato que se necesita para la utilidad),,,106
+mimiciv_icu.outputevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,284
+mimiciv_icu.outputevents,charttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""charttime"", ""subject_id""::text)",,3571
+mimiciv_icu.outputevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.outputevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,65
+mimiciv_icu.outputevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,3229
+mimiciv_icu.outputevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47
+mimiciv_icu.outputevents,value,SALUD,queda (dato que se necesita para la utilidad),,,158
+mimiciv_icu.procedureevents,caregiver_id,PROFESIONAL,id,"flujo.id_perm(""caregiver_id"")",,172
+mimiciv_icu.procedureevents,endtime,DATE_TIME,fecha por paciente,"flujo.desplazar(""endtime"", ""subject_id""::text)",,604
+mimiciv_icu.procedureevents,hadm_id,ID_PERSONA,id,"flujo.id_perm(""hadm_id"")",,58
+mimiciv_icu.procedureevents,location,SALUD,queda (dato que se necesita para la utilidad),,,34
+mimiciv_icu.procedureevents,locationcategory,SALUD,queda (dato que se necesita para la utilidad),,,6
+mimiciv_icu.procedureevents,patientweight,SALUD,queda (dato que se necesita para la utilidad),,,54
+mimiciv_icu.procedureevents,starttime,DATE_TIME,fecha por paciente,"flujo.desplazar(""starttime"", ""subject_id""::text)",,568
+mimiciv_icu.procedureevents,stay_id,ID_PERSONA,id,"flujo.id_perm(""stay_id"")",,64
+mimiciv_icu.procedureevents,storetime,DATE_TIME,fecha por paciente,"flujo.desplazar(""storetime"", ""subject_id""::text)",,548
+mimiciv_icu.procedureevents,subject_id,ID_PERSONA,id,"flujo.id_perm(""subject_id"")",,47

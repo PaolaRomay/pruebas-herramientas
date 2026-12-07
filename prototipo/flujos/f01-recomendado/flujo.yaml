@@ -1,0 +1,28 @@
+# f01 · Flujo recomendado: entender el esquema → detectar → revisar → extraer → anonimizar → validar.
+# Cada paso es un módulo de prototipo/pasos/ con la misma interfaz: ejecutar(contexto, parámetros) -> métricas.
+# Para armar una variante se copia esta carpeta y se cambia un paso o sus parámetros.
+nombre: f01-recomendado
+descripcion: >
+  Metanome (filtros inglés + español) → LLM local con la política del país + Presidio (cascada) → GLiNER2 en el
+  texto libre → revisión humana simulada (acepta todo) → subconjunto con el script propio → PostgreSQL Anonymizer con
+  reglas generadas desde el catálogo aprobado → validación con bloqueo (E3 + F1).
+
+pasos:
+  - paso: esquema
+  - paso: relaciones
+    parametros: {filtros: [ampliado, espanol]}
+  - paso: deteccion
+    parametros: {llm: {modelo: "gemma4:12b-it-qat"}}
+  - paso: texto_libre
+    parametros: {largo_minimo: 30, muestra: 50, fraccion_minima: 0.2, score_minimo: 0.5}
+  - paso: revision
+    parametros: {modo: aceptar_todo}
+  - paso: subconjunto
+  - paso: anonimizar
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}   # los mismos que E3u / E3e y E3m / E3s
+      umbrales:
+        integridad_max: 0      # claves foráneas sin padre + claves primarias repetidas
+        utilidad_min: 0.8      # fracción de consultas de negocio que se conservan
+        riesgo_max: 0.5        # riesgo de Anonymeter (cada uno de los tres ataques)

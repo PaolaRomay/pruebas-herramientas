@@ -1,0 +1,50 @@
+{
+  "base_destino": "f01_clinica_uy_anon",
+  "enmascarado": "ok",
+  "columnas_aprobadas": 46,
+  "columnas_con_regla": 35,
+  "por_clase": {
+    "teléfono": 4,
+    "id": 12,
+    "fecha por paciente": 5,
+    "queda (dato que se necesita para la utilidad)": 11,
+    "texto libre (paso aparte)": 1,
+    "documento": 4,
+    "nombre": 6,
+    "código postal a 2 dígitos": 1,
+    "correo": 1,
+    "queda (ubicación gruesa: 18 valores, 9 filas por valor)": 1,
+    "dirección": 1,
+    "generalizada a departamento": 1
+  },
+  "reglas_propagadas_por_relaciones": 2,
+  "tablas_con_camino_al_paciente": 6,
+  "tablas_por_tabla_de_mapeo": {
+    "public.diagnostico": 686,
+    "public.receta": 686,
+    "public.resultado_lab": 686
+  },
+  "texto_libre": {
+    "columnas": [
+      "public.consulta.observaciones"
+    ],
+    "fragmentos_reemplazados": 808,
+    "por_tipo": {
+      "FECHA": 132,
+      "LUGAR": 30,
+      "TELEFONO": 135,
+      "DOCUMENTO": 22,
+      "PERSONA": 322,
+      "ID": 60,
+      "CORREO": 59,
+      "DIRECCION": 48
+    }
+  },
+  "fk_validas": 5,
+  "segundos": {
+    "copia": 4.9,
+    "texto_libre": 24.2,
+    "enmascarar": 4.8,
+    "total": 35.2
+  }
+}

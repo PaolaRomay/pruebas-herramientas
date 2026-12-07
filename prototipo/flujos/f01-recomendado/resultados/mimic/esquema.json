@@ -1,0 +1,2327 @@
+{
+  "tablas": {
+    "mimiciv_hosp.admissions": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "admittime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "dischtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "deathtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "admission_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "admit_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "admission_location",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "discharge_location",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "insurance",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "language",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "marital_status",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "race",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "edregtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "edouttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "hospital_expire_flag",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [
+        "hadm_id"
+      ],
+      "filas": 275
+    },
+    "mimiciv_hosp.d_hcpcs": {
+      "columnas": [
+        {
+          "nombre": "code",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "category",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "long_description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "short_description",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "code"
+      ],
+      "filas": 89200
+    },
+    "mimiciv_hosp.d_icd_diagnoses": {
+      "columnas": [
+        {
+          "nombre": "icd_code",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "icd_version",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "long_title",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "icd_code",
+        "icd_version"
+      ],
+      "filas": 109775
+    },
+    "mimiciv_hosp.d_icd_procedures": {
+      "columnas": [
+        {
+          "nombre": "icd_code",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "icd_version",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "long_title",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "icd_code",
+        "icd_version"
+      ],
+      "filas": 85257
+    },
+    "mimiciv_hosp.d_labitems": {
+      "columnas": [
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "label",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "fluid",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "category",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "itemid"
+      ],
+      "filas": 1622
+    },
+    "mimiciv_hosp.diagnoses_icd": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "seq_num",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "icd_code",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "icd_version",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [
+        "hadm_id",
+        "seq_num",
+        "icd_code",
+        "icd_version"
+      ],
+      "filas": 4506
+    },
+    "mimiciv_hosp.drgcodes": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "drg_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "drg_code",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "description",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "drg_severity",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "drg_mortality",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [],
+      "filas": 454
+    },
+    "mimiciv_hosp.emar": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "emar_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "emar_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "pharmacy_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "enter_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "medication",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "event_txt",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "scheduletime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        }
+      ],
+      "pk": [
+        "emar_id"
+      ],
+      "filas": 35835
+    },
+    "mimiciv_hosp.emar_detail": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "emar_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "emar_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "parent_field_ordinal",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "administration_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "pharmacy_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "barcode_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "reason_for_no_barcode",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "complete_dose_not_given",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_due",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_due_unit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_given",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_given_unit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "will_remainder_of_dose_be_given",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "product_amount_given",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "product_unit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "product_code",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "product_description",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "product_description_other",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "prior_infusion_rate",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_rate",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_rate_adjustment",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_rate_adjustment_amount",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_rate_unit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "route",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_complete",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "completion_interval",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "new_iv_bag_hung",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "continued_infusion_in_other_location",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "restart_interval",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "side",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "site",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "non_formulary_visual_verification",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [],
+      "filas": 72018
+    },
+    "mimiciv_hosp.hcpcsevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "chartdate",
+          "tipo": "date",
+          "udt": "date"
+        },
+        {
+          "nombre": "hcpcs_cd",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "seq_num",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "short_description",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "hadm_id",
+        "hcpcs_cd",
+        "seq_num"
+      ],
+      "filas": 61
+    },
+    "mimiciv_hosp.labevents": {
+      "columnas": [
+        {
+          "nombre": "labevent_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "specimen_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "order_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "value",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "valuenum",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "valueuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ref_range_lower",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "ref_range_upper",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "flag",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "priority",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "comments",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "labevent_id"
+      ],
+      "filas": 107727
+    },
+    "mimiciv_hosp.microbiologyevents": {
+      "columnas": [
+        {
+          "nombre": "microevent_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "micro_specimen_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "order_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "chartdate",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "spec_itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "spec_type_desc",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "test_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "storedate",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "test_itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "test_name",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "org_itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "org_name",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "isolate_num",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "quantity",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ab_itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "ab_name",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dilution_text",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dilution_comparison",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dilution_value",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "interpretation",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "comments",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "microevent_id"
+      ],
+      "filas": 2899
+    },
+    "mimiciv_hosp.omr": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "chartdate",
+          "tipo": "date",
+          "udt": "date"
+        },
+        {
+          "nombre": "seq_num",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "result_name",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "result_value",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 2964
+    },
+    "mimiciv_hosp.patients": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "gender",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "anchor_age",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "anchor_year",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "anchor_year_group",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dod",
+          "tipo": "date",
+          "udt": "date"
+        }
+      ],
+      "pk": [
+        "subject_id"
+      ],
+      "filas": 100
+    },
+    "mimiciv_hosp.pharmacy": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "pharmacy_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "starttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "stoptime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "medication",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "proc_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "status",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "entertime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "verifiedtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "route",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "frequency",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "disp_sched",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "infusion_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "sliding_scale",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "lockout_interval",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "basal_rate",
+          "tipo": "real",
+          "udt": "float4"
+        },
+        {
+          "nombre": "one_hr_max",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "doses_per_24_hrs",
+          "tipo": "real",
+          "udt": "float4"
+        },
+        {
+          "nombre": "duration",
+          "tipo": "real",
+          "udt": "float4"
+        },
+        {
+          "nombre": "duration_interval",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "expiration_value",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "expiration_unit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "expirationdate",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "dispensation",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "fill_quantity",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "pharmacy_id"
+      ],
+      "filas": 15306
+    },
+    "mimiciv_hosp.poe": {
+      "columnas": [
+        {
+          "nombre": "poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "poe_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "ordertime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "order_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "order_subtype",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "transaction_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "discontinue_of_poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "discontinued_by_poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "order_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "order_status",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "poe_id"
+      ],
+      "filas": 45154
+    },
+    "mimiciv_hosp.poe_detail": {
+      "columnas": [
+        {
+          "nombre": "poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "poe_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "field_name",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "field_value",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "poe_id",
+        "field_name"
+      ],
+      "filas": 3795
+    },
+    "mimiciv_hosp.prescriptions": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "pharmacy_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "poe_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "poe_seq",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "order_provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "starttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "stoptime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "drug_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "drug",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "formulary_drug_cd",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "gsn",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ndc",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "prod_strength",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "form_rx",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_val_rx",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "dose_unit_rx",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "form_val_disp",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "form_unit_disp",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "doses_per_24_hrs",
+          "tipo": "real",
+          "udt": "float4"
+        },
+        {
+          "nombre": "route",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "pharmacy_id",
+        "drug_type",
+        "drug"
+      ],
+      "filas": 18087
+    },
+    "mimiciv_hosp.procedures_icd": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "seq_num",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "chartdate",
+          "tipo": "date",
+          "udt": "date"
+        },
+        {
+          "nombre": "icd_code",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "icd_version",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [
+        "hadm_id",
+        "seq_num",
+        "icd_code",
+        "icd_version"
+      ],
+      "filas": 722
+    },
+    "mimiciv_hosp.provider": {
+      "columnas": [
+        {
+          "nombre": "provider_id",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [],
+      "filas": 40508
+    },
+    "mimiciv_hosp.services": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "transfertime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "prev_service",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "curr_service",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "hadm_id",
+        "transfertime",
+        "curr_service"
+      ],
+      "filas": 319
+    },
+    "mimiciv_hosp.transfers": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "transfer_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "eventtype",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "careunit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "intime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "outtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        }
+      ],
+      "pk": [
+        "transfer_id"
+      ],
+      "filas": 1190
+    },
+    "mimiciv_icu.caregiver": {
+      "columnas": [
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        }
+      ],
+      "pk": [],
+      "filas": 15468
+    },
+    "mimiciv_icu.chartevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "value",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "valuenum",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "valueuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "warning",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [],
+      "filas": 668862
+    },
+    "mimiciv_icu.d_items": {
+      "columnas": [
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "label",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "abbreviation",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "linksto",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "category",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "unitname",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "param_type",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "lownormalvalue",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "highnormalvalue",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [
+        "itemid"
+      ],
+      "filas": 4014
+    },
+    "mimiciv_icu.datetimeevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "value",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "valueuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "warning",
+          "tipo": "smallint",
+          "udt": "int2"
+        }
+      ],
+      "pk": [
+        "stay_id",
+        "itemid",
+        "charttime"
+      ],
+      "filas": 15280
+    },
+    "mimiciv_icu.icustays": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "first_careunit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "last_careunit",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "intime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "outtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "los",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [
+        "stay_id"
+      ],
+      "filas": 140
+    },
+    "mimiciv_icu.ingredientevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "starttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "endtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "amount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "amountuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "rate",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "rateuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "orderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "linkorderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "statusdescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "originalamount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "originalrate",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [],
+      "filas": 25728
+    },
+    "mimiciv_icu.inputevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "starttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "endtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "amount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "amountuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "rate",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "rateuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "orderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "linkorderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "ordercategoryname",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "secondaryordercategoryname",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ordercomponenttypedescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ordercategorydescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "patientweight",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "totalamount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "totalamountuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "isopenbag",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "continueinnextdept",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "statusdescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "originalamount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "originalrate",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [
+        "orderid",
+        "itemid"
+      ],
+      "filas": 20404
+    },
+    "mimiciv_icu.outputevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "charttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "value",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "valueuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        }
+      ],
+      "pk": [
+        "stay_id",
+        "charttime",
+        "itemid"
+      ],
+      "filas": 9362
+    },
+    "mimiciv_icu.procedureevents": {
+      "columnas": [
+        {
+          "nombre": "subject_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "hadm_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "stay_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "caregiver_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "starttime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "endtime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "storetime",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "itemid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "value",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "valueuom",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "location",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "locationcategory",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "orderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "linkorderid",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "ordercategoryname",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "ordercategorydescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "patientweight",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "isopenbag",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "continueinnextdept",
+          "tipo": "smallint",
+          "udt": "int2"
+        },
+        {
+          "nombre": "statusdescription",
+          "tipo": "character varying",
+          "udt": "varchar"
+        },
+        {
+          "nombre": "originalamount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "originalrate",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [
+        "orderid"
+      ],
+      "filas": 1468
+    }
+  },
+  "fks_declaradas": [
+    {
+      "hijo": "mimiciv_hosp.admissions",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.diagnoses_icd",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.diagnoses_icd",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.drgcodes",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.drgcodes",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.emar",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.emar",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.emar_detail",
+      "columna": "emar_id",
+      "padre": "mimiciv_hosp.emar",
+      "referencia": "emar_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.emar_detail",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.hcpcsevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.hcpcsevents",
+      "columna": "hcpcs_cd",
+      "padre": "mimiciv_hosp.d_hcpcs",
+      "referencia": "code",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.hcpcsevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.labevents",
+      "columna": "itemid",
+      "padre": "mimiciv_hosp.d_labitems",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.labevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.microbiologyevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.microbiologyevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.pharmacy",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.pharmacy",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.poe",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.poe",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.poe_detail",
+      "columna": "poe_id",
+      "padre": "mimiciv_hosp.poe",
+      "referencia": "poe_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.poe_detail",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.prescriptions",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.prescriptions",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.procedures_icd",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.procedures_icd",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.services",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.services",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_hosp.transfers",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.chartevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.chartevents",
+      "columna": "itemid",
+      "padre": "mimiciv_icu.d_items",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.chartevents",
+      "columna": "stay_id",
+      "padre": "mimiciv_icu.icustays",
+      "referencia": "stay_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.chartevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.datetimeevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.datetimeevents",
+      "columna": "itemid",
+      "padre": "mimiciv_icu.d_items",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.datetimeevents",
+      "columna": "stay_id",
+      "padre": "mimiciv_icu.icustays",
+      "referencia": "stay_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.datetimeevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.icustays",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.icustays",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.inputevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.inputevents",
+      "columna": "itemid",
+      "padre": "mimiciv_icu.d_items",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.inputevents",
+      "columna": "stay_id",
+      "padre": "mimiciv_icu.icustays",
+      "referencia": "stay_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.inputevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.outputevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.outputevents",
+      "columna": "itemid",
+      "padre": "mimiciv_icu.d_items",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.outputevents",
+      "columna": "stay_id",
+      "padre": "mimiciv_icu.icustays",
+      "referencia": "stay_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.outputevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.procedureevents",
+      "columna": "hadm_id",
+      "padre": "mimiciv_hosp.admissions",
+      "referencia": "hadm_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.procedureevents",
+      "columna": "itemid",
+      "padre": "mimiciv_icu.d_items",
+      "referencia": "itemid",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.procedureevents",
+      "columna": "stay_id",
+      "padre": "mimiciv_icu.icustays",
+      "referencia": "stay_id",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "mimiciv_icu.procedureevents",
+      "columna": "subject_id",
+      "padre": "mimiciv_hosp.patients",
+      "referencia": "subject_id",
+      "columnas_en_la_fk": 1
+    }
+  ]
+}

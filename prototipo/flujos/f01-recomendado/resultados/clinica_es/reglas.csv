@@ -1,0 +1,52 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+public.centro,telefono,PHONE_NUMBER,teléfono,"masc_es.telefono(""telefono"")",,30
+public.consulta,cod_profesional,PROFESIONAL,id,"flujo.id_perm(""cod_profesional"")",,120
+public.consulta,fecha_hora,DATE_TIME,fecha por paciente,"flujo.desplazar(""fecha_hora"", ""paciente_id""::text)",,745
+public.consulta,id_consulta,,id,"flujo.id_perm(""id_consulta"")",public.diagnostico.consulta_id,
+public.consulta,motivo,SALUD,queda (dato que se necesita para la utilidad),,,20
+public.consulta,observaciones,OTRO,texto libre (paso aparte),,,590
+public.consulta,paciente_id,ID_PERSONA,id,"flujo.id_perm(""paciente_id"")",,162
+public.contacto_emergencia,documento,DOCUMENTO_IDENTIDAD,documento,"masc_es.dni_nie(""documento"")",,54
+public.contacto_emergencia,nombre_completo,PERSON,nombre,"masc_es.nombres('es', ""nombre_completo"")",,114
+public.contacto_emergencia,paciente_id,ID_PERSONA,id,"flujo.id_perm(""paciente_id"")",,114
+public.contacto_emergencia,parentesco,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,15
+public.contacto_emergencia,telefono,PHONE_NUMBER,teléfono,"masc_es.telefono(""telefono"")",,114
+public.diagnostico,codigo_cie10,SALUD,queda (dato que se necesita para la utilidad),,,48
+public.diagnostico,consulta_id,PHONE_NUMBER,id,"flujo.id_perm(""consulta_id"")",,750
+public.paciente,cip,SEGURIDAD_SOCIAL,documento,"masc_es.alnum(""cip"")",,101
+public.paciente,cod_prestador,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,7
+public.paciente,codigo_postal,LOCATION,código postal a 2 dígitos,"masc_es.cp(""codigo_postal"")",,161
+public.paciente,comunidad_autonoma,LOCATION,"queda (ubicación gruesa: 12 valores, 13 filas por valor)",,,12
+public.paciente,correo,EMAIL_ADDRESS,correo,"masc_es.correo('es', ""correo"")",,119
+public.paciente,direccion,LOCATION,dirección,"masc_es.direccion('es', ""direccion"")",,162
+public.paciente,dni_nie,DOCUMENTO_IDENTIDAD,documento,"masc_es.dni_nie(""dni_nie"")",,162
+public.paciente,estado_civil,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,5
+public.paciente,fecha_nacimiento,DATE_TIME,fecha por paciente,"flujo.desplazar(""fecha_nacimiento"", ""id_paciente""::text)",,162
+public.paciente,id_paciente,ID_PERSONA,id,"flujo.id_perm(""id_paciente"")",,162
+public.paciente,localidad,LOCATION,generalizada a provincia,"masc_es.igual(""provincia"")",,42
+public.paciente,nacionalidad,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,6
+public.paciente,nombre,PERSON,nombre,"masc_es.nombres('es', ""nombre"")",,153
+public.paciente,nss,SEGURIDAD_SOCIAL,documento,"masc_es.nss(""nss"")",,137
+public.paciente,primer_apellido,PERSON,nombre,"masc_es.nombres('es', ""primer_apellido"")",,154
+public.paciente,provincia,LOCATION,"queda (ubicación gruesa: 15 valores, 10 filas por valor)",,,15
+public.paciente,segundo_apellido,PERSON,nombre,"masc_es.nombres('es', ""segundo_apellido"")",,146
+public.paciente,sexo,DEMOGRAFICO,queda (dato que se necesita para la utilidad),,,2
+public.paciente,telefono,PHONE_NUMBER,teléfono,"masc_es.telefono(""telefono"")",,155
+public.paciente,tipo_documento,DOCUMENTO_IDENTIDAD,queda (categoría: 2 valores distintos),,,2
+public.profesional,apellidos,PERSON,nombre,"masc_es.nombres('es', ""apellidos"")",,120
+public.profesional,id_profesional,,id,"flujo.id_perm(""id_profesional"")",public.consulta.cod_profesional,
+public.profesional,nombre,PERSON,nombre,"masc_es.nombres('es', ""nombre"")",,112
+public.profesional,nro_colegiado,PROFESIONAL,id,"masc_es.alnum(""nro_colegiado"")",,120
+public.profesional,telefono,PHONE_NUMBER,teléfono,"masc_es.telefono(""telefono"")",,120
+public.receta,dosis,SALUD,queda (dato que se necesita para la utilidad),,,4
+public.receta,fecha_fin,DATE_TIME,fecha por paciente,"flujo.desplazar(""fecha_fin"", flujo.paciente('public.receta', ""id_consulta""::text))",,378
+public.receta,fecha_inicio,DATE_TIME,fecha por paciente,"flujo.desplazar(""fecha_inicio"", flujo.paciente('public.receta', ""id_consulta""::text))",,371
+public.receta,frecuencia,SALUD,queda (dato que se necesita para la utilidad),,,10
+public.receta,id_consulta,,id,"flujo.id_perm(""id_consulta"")",public.diagnostico.consulta_id,
+public.receta,id_receta,PHONE_NUMBER,id,"flujo.id_perm(""id_receta"")",,437
+public.receta,medicamento,SALUD,queda (dato que se necesita para la utilidad),,,24
+public.resultado_lab,consulta,PHONE_NUMBER,id,"flujo.id_perm(""consulta"")",,336
+public.resultado_lab,fecha,DATE_TIME,fecha por paciente,"flujo.desplazar(""fecha"", flujo.paciente('public.resultado_lab', ""consulta""::text))",,601
+public.resultado_lab,id_resultado,PHONE_NUMBER,id,"flujo.id_perm(""id_resultado"")",,874
+public.resultado_lab,prueba,SALUD,queda (dato que se necesita para la utilidad),,,10
+public.resultado_lab,valor,SALUD,queda (dato que se necesita para la utilidad),,,741

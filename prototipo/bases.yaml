@@ -1,0 +1,52 @@
+# Perfiles de base: lo que el usuario le diría al sistema (qué base, qué ley aplica, cuál es la entidad principal y
+# qué muestra quiere), más dónde está la verdad para MEDIR el flujo (el flujo no la mira).
+# Las muestras y los pacientes de control son los mismos que en las pruebas por herramienta (C1, B1, E3, F1), para
+# poder comparar «herramienta sola» con «herramienta dentro del flujo».
+
+clinica_uy:
+  db: clinica_uy
+  esquemas: [public]
+  pais: uy                     # ley y formatos: política del LLM, Presidio y datos falsos
+  ancla: {tabla: public.paciente, clave: id_paciente}
+  muestra: "hashtext('c1' || id_paciente::text) % 10 = 0"
+  control: "hashtext('control' || id_paciente::text) % 5 = 0"
+  evaluacion: clinica          # definiciones de E3 / F1 (registro «paciente», consultas de negocio)
+  verdad:
+    columnas: pruebas/espanol/_bases/verdad/uy/verdad_columnas.csv
+    relaciones: pruebas/espanol/_bases/verdad/uy/verdad_relaciones.csv
+
+clinica_es:
+  db: clinica_es
+  esquemas: [public]
+  pais: es
+  ancla: {tabla: public.paciente, clave: id_paciente}
+  muestra: "hashtext('c1' || id_paciente::text) % 10 = 0"
+  control: "hashtext('control' || id_paciente::text) % 5 = 0"
+  evaluacion: clinica
+  verdad:
+    columnas: pruebas/espanol/_bases/verdad/es/verdad_columnas.csv
+    relaciones: pruebas/espanol/_bases/verdad/es/verdad_relaciones.csv
+
+mimic:
+  db: mimic_demo
+  esquemas: [mimiciv_hosp, mimiciv_icu]
+  pais: en
+  ancla: {tabla: mimiciv_hosp.patients, clave: subject_id}
+  muestra: "hashtext('c1' || subject_id::text) % 2 = 0"
+  control: "hashtext('control' || subject_id::text) % 5 = 0"
+  evaluacion: mimic
+  verdad:
+    columnas: data/columnas_sensibles_mimic.csv
+    relaciones: pruebas/_bases/evidencia/mimic-demo/relaciones.csv
+
+synthea:
+  db: synthea_sin_fk           # Synthea sin ninguna FK declarada: las relaciones las tiene que encontrar Metanome
+  esquemas: [synthea]
+  pais: en
+  ancla: {tabla: synthea.patients, clave: id}
+  muestra: "hashtext('c1' || id::text) % 10 = 0"
+  control: "hashtext('control' || id::text) % 5 = 0"
+  evaluacion: synthea
+  verdad:
+    columnas: data/columnas_sensibles_synthea.csv
+    relaciones: fk:synthea_p1000  # las FK que declara el cargador en la base original

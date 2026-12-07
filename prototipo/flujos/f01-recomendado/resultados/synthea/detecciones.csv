@@ -1,0 +1,257 @@
+tabla,columna,tipo,marcada_llm,entidad_llm,entidad_presidio,agregada_por_presidio,marcada,entidad
+synthea.allergies,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.allergies,stop,double precision,False,,,False,False,
+synthea.allergies,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.allergies,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.allergies,code,bigint,False,,US_DRIVER_LICENSE,False,False,
+synthea.allergies,system,text,False,,,False,False,
+synthea.allergies,description,text,True,SALUD,PERSON,False,True,SALUD
+synthea.allergies,type,text,True,SALUD,,False,True,SALUD
+synthea.allergies,category,text,True,SALUD,,False,True,SALUD
+synthea.allergies,reaction1,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+synthea.allergies,description1,text,True,SALUD,PERSON,False,True,SALUD
+synthea.allergies,severity1,text,True,SALUD,,False,True,SALUD
+synthea.allergies,reaction2,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+synthea.allergies,description2,text,True,SALUD,PERSON,False,True,SALUD
+synthea.allergies,severity2,text,True,SALUD,,False,True,SALUD
+synthea.careplans,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.careplans,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.careplans,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.careplans,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.careplans,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.careplans,code,bigint,False,,US_BANK_NUMBER,False,False,
+synthea.careplans,description,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.careplans,reasoncode,double precision,False,,US_BANK_NUMBER,False,False,
+synthea.careplans,reasondescription,text,True,SALUD,,False,True,SALUD
+synthea.claims,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.claims,patientid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims,providerid,text,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+synthea.claims,primarypatientinsuranceid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims,secondarypatientinsuranceid,text,True,ID_PERSONA,PERSON,False,True,ID_PERSONA
+synthea.claims,departmentid,bigint,False,,,False,False,
+synthea.claims,patientdepartmentid,bigint,False,,,False,False,
+synthea.claims,diagnosis1,text,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+synthea.claims,diagnosis2,text,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+synthea.claims,diagnosis3,text,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+synthea.claims,diagnosis4,double precision,True,SALUD,,False,True,SALUD
+synthea.claims,diagnosis5,double precision,True,SALUD,,False,True,SALUD
+synthea.claims,diagnosis6,double precision,True,SALUD,,False,True,SALUD
+synthea.claims,diagnosis7,double precision,True,SALUD,,False,True,SALUD
+synthea.claims,diagnosis8,double precision,True,SALUD,,False,True,SALUD
+synthea.claims,referringproviderid,double precision,True,PROFESIONAL,,False,True,PROFESIONAL
+synthea.claims,appointmentid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims,currentillnessdate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims,servicedate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims,supervisingproviderid,text,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+synthea.claims,status1,text,False,,,False,False,
+synthea.claims,status2,text,False,,,False,False,
+synthea.claims,statusp,text,False,,,False,False,
+synthea.claims,outstanding1,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims,outstanding2,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims,outstandingp,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims,lastbilleddate1,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims,lastbilleddate2,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims,lastbilleddatep,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims,healthcareclaimtypeid1,bigint,False,,,False,False,
+synthea.claims,healthcareclaimtypeid2,bigint,False,,,False,False,
+synthea.claims_transactions,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.claims_transactions,claimid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims_transactions,chargeid,bigint,False,,US_DRIVER_LICENSE,False,False,
+synthea.claims_transactions,patientid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims_transactions,type,text,False,,,False,False,
+synthea.claims_transactions,amount,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,method,text,False,,PERSON,False,False,
+synthea.claims_transactions,fromdate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims_transactions,todate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.claims_transactions,placeofservice,text,True,LOCATION,US_DRIVER_LICENSE,False,True,LOCATION
+synthea.claims_transactions,procedurecode,text,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+synthea.claims_transactions,modifier1,double precision,False,,,False,False,
+synthea.claims_transactions,modifier2,double precision,False,,,False,False,
+synthea.claims_transactions,diagnosisref1,bigint,True,SALUD,,False,True,SALUD
+synthea.claims_transactions,diagnosisref2,double precision,True,SALUD,,False,True,SALUD
+synthea.claims_transactions,diagnosisref3,double precision,True,SALUD,,False,True,SALUD
+synthea.claims_transactions,diagnosisref4,double precision,True,SALUD,,False,True,SALUD
+synthea.claims_transactions,units,bigint,False,,,False,False,
+synthea.claims_transactions,departmentid,bigint,False,,,False,False,
+synthea.claims_transactions,notes,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.claims_transactions,unitamount,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,transferoutid,double precision,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims_transactions,transfertype,text,False,,,False,False,
+synthea.claims_transactions,payments,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,adjustments,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,transfers,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,outstanding,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.claims_transactions,appointmentid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims_transactions,linenote,double precision,False,,,False,False,
+synthea.claims_transactions,patientinsuranceid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.claims_transactions,feescheduleid,bigint,False,,,False,False,
+synthea.claims_transactions,providerid,text,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+synthea.claims_transactions,supervisingproviderid,text,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+synthea.conditions,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.conditions,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.conditions,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.conditions,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.conditions,system,text,False,,,False,False,
+synthea.conditions,code,text,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+synthea.conditions,description,text,True,SALUD,LOCATION,False,True,SALUD
+synthea.devices,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.devices,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.devices,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.devices,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.devices,code,bigint,False,,US_BANK_NUMBER,False,False,
+synthea.devices,description,text,True,SALUD,,False,True,SALUD
+synthea.devices,udi,text,True,OTRO,US_DRIVER_LICENSE,False,True,OTRO
+synthea.encounters,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.encounters,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.encounters,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.encounters,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.encounters,organization,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.encounters,provider,text,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+synthea.encounters,payer,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.encounters,encounterclass,text,True,SALUD,,False,True,SALUD
+synthea.encounters,code,bigint,False,,US_BANK_NUMBER,False,False,
+synthea.encounters,description,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.encounters,base_encounter_cost,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.encounters,total_claim_cost,double precision,True,ECONOMICO,PHONE_NUMBER,False,True,ECONOMICO
+synthea.encounters,payer_coverage,double precision,True,ECONOMICO,PHONE_NUMBER,False,True,ECONOMICO
+synthea.encounters,reasoncode,double precision,False,,US_DRIVER_LICENSE,False,False,
+synthea.encounters,reasondescription,text,True,SALUD,,False,True,SALUD
+synthea.imaging_studies,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.imaging_studies,date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.imaging_studies,patient,text,True,ID_PERSONA,LOCATION,False,True,ID_PERSONA
+synthea.imaging_studies,encounter,text,True,ID_PERSONA,DATE_TIME,False,True,ID_PERSONA
+synthea.imaging_studies,series_uid,text,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+synthea.imaging_studies,bodysite_code,bigint,False,,DATE_TIME,False,False,
+synthea.imaging_studies,bodysite_description,text,True,SALUD,,False,True,SALUD
+synthea.imaging_studies,modality_code,text,False,,,False,False,
+synthea.imaging_studies,modality_description,text,False,,,False,False,
+synthea.imaging_studies,instance_uid,text,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+synthea.imaging_studies,sop_code,text,False,,IP_ADDRESS,True,True,IP_ADDRESS
+synthea.imaging_studies,sop_description,text,False,,,False,False,
+synthea.imaging_studies,procedure_code,bigint,False,,US_BANK_NUMBER,False,False,
+synthea.immunizations,date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.immunizations,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.immunizations,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.immunizations,code,bigint,False,,,False,False,
+synthea.immunizations,description,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.immunizations,base_cost,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.medications,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.medications,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.medications,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.medications,payer,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.medications,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.medications,code,bigint,False,,US_DRIVER_LICENSE,False,False,
+synthea.medications,description,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.medications,base_cost,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.medications,payer_coverage,double precision,True,ECONOMICO,PHONE_NUMBER,False,True,ECONOMICO
+synthea.medications,dispenses,bigint,False,,,False,False,
+synthea.medications,totalcost,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.medications,reasoncode,double precision,False,,US_BANK_NUMBER,False,False,
+synthea.medications,reasondescription,text,True,SALUD,,False,True,SALUD
+synthea.observations,date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.observations,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.observations,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.observations,category,text,True,SALUD,,False,True,SALUD
+synthea.observations,code,text,False,,DATE_TIME,False,False,
+synthea.observations,description,text,True,SALUD,DATE_TIME,False,True,SALUD
+synthea.observations,value,text,True,OTRO,PERSON,False,True,OTRO
+synthea.observations,units,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.observations,type,text,False,,,False,False,
+synthea.organizations,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.organizations,name,text,False,,PERSON,False,False,
+synthea.organizations,address,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.organizations,city,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.organizations,state,text,False,,,False,False,
+synthea.organizations,zip,bigint,True,LOCATION,US_BANK_NUMBER,False,True,LOCATION
+synthea.organizations,lat,double precision,True,LOCATION,US_DRIVER_LICENSE,False,True,LOCATION
+synthea.organizations,lon,double precision,True,LOCATION,US_DRIVER_LICENSE,False,True,LOCATION
+synthea.organizations,phone,text,True,PHONE_EMAIL,PHONE_NUMBER,False,True,PHONE_EMAIL
+synthea.organizations,revenue,double precision,False,,,False,False,
+synthea.organizations,utilization,bigint,False,,DATE_TIME,False,False,
+synthea.patients,id,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.patients,birthdate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.patients,deathdate,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.patients,ssn,text,True,US_SSN,US_SSN,False,True,US_SSN
+synthea.patients,drivers,text,True,US_DRIVER_LICENSE,US_DRIVER_LICENSE,False,True,US_DRIVER_LICENSE
+synthea.patients,passport,text,True,US_PASSPORT,,False,True,US_PASSPORT
+synthea.patients,prefix,text,True,PERSON,,False,True,PERSON
+synthea.patients,first,text,True,PERSON,PERSON,False,True,PERSON
+synthea.patients,middle,text,True,PERSON,PERSON,False,True,PERSON
+synthea.patients,last,text,True,PERSON,PERSON,False,True,PERSON
+synthea.patients,suffix,text,True,PERSON,PERSON,False,True,PERSON
+synthea.patients,maiden,text,True,PERSON,PERSON,False,True,PERSON
+synthea.patients,marital,text,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+synthea.patients,race,text,True,SALUD,NRP,False,True,SALUD
+synthea.patients,ethnicity,text,True,SALUD,LOCATION,False,True,SALUD
+synthea.patients,gender,text,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+synthea.patients,birthplace,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.patients,address,text,True,LOCATION,PERSON,False,True,LOCATION
+synthea.patients,city,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.patients,state,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.patients,county,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.patients,fips,double precision,True,LOCATION,DATE_TIME,False,True,LOCATION
+synthea.patients,zip,bigint,True,LOCATION,DATE_TIME,False,True,LOCATION
+synthea.patients,lat,double precision,True,LOCATION,US_BANK_NUMBER,False,True,LOCATION
+synthea.patients,lon,double precision,True,LOCATION,US_BANK_NUMBER,False,True,LOCATION
+synthea.patients,healthcare_expenses,double precision,True,ECONOMICO,US_DRIVER_LICENSE,False,True,ECONOMICO
+synthea.patients,healthcare_coverage,double precision,True,ECONOMICO,US_DRIVER_LICENSE,False,True,ECONOMICO
+synthea.patients,income,bigint,True,ECONOMICO,DATE_TIME,False,True,ECONOMICO
+synthea.payer_transitions,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.payer_transitions,memberid,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.payer_transitions,start_date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.payer_transitions,end_date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.payer_transitions,payer,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.payer_transitions,secondary_payer,text,False,,PERSON,False,False,
+synthea.payer_transitions,plan_ownership,text,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+synthea.payer_transitions,owner_name,text,True,PERSON,PERSON,False,True,PERSON
+synthea.payers,id,text,False,,PERSON,False,False,
+synthea.payers,name,text,False,,PERSON,False,False,
+synthea.payers,ownership,text,False,,,False,False,
+synthea.payers,address,double precision,False,,,False,False,
+synthea.payers,city,double precision,False,,,False,False,
+synthea.payers,state_headquartered,double precision,False,,,False,False,
+synthea.payers,zip,double precision,False,,,False,False,
+synthea.payers,phone,double precision,False,,,False,False,
+synthea.payers,amount_covered,double precision,False,,US_BANK_NUMBER,False,False,
+synthea.payers,amount_uncovered,double precision,False,,US_DRIVER_LICENSE,False,False,
+synthea.payers,revenue,double precision,False,,US_DRIVER_LICENSE,False,False,
+synthea.payers,covered_encounters,bigint,False,,DATE_TIME,False,False,
+synthea.payers,uncovered_encounters,bigint,False,,DATE_TIME,False,False,
+synthea.payers,covered_medications,bigint,False,,DATE_TIME,False,False,
+synthea.payers,uncovered_medications,bigint,False,,DATE_TIME,False,False,
+synthea.payers,covered_procedures,bigint,False,,DATE_TIME,False,False,
+synthea.payers,uncovered_procedures,bigint,False,,DATE_TIME,False,False,
+synthea.payers,covered_immunizations,bigint,False,,DATE_TIME,False,False,
+synthea.payers,uncovered_immunizations,bigint,False,,DATE_TIME,False,False,
+synthea.payers,unique_customers,bigint,False,,,False,False,
+synthea.payers,qols_avg,double precision,False,,US_BANK_NUMBER,False,False,
+synthea.payers,member_months,bigint,False,,DATE_TIME,False,False,
+synthea.procedures,start,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.procedures,stop,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.procedures,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.procedures,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.procedures,system,text,False,,DATE_TIME,False,False,
+synthea.procedures,code,text,False,,US_BANK_NUMBER,False,False,
+synthea.procedures,description,text,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+synthea.procedures,base_cost,double precision,True,ECONOMICO,,False,True,ECONOMICO
+synthea.procedures,reasoncode,double precision,False,,US_BANK_NUMBER,False,False,
+synthea.procedures,reasondescription,text,True,SALUD,,False,True,SALUD
+synthea.providers,id,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.providers,organization,text,False,,US_DRIVER_LICENSE,False,False,
+synthea.providers,name,text,True,PERSON,PERSON,False,True,PERSON
+synthea.providers,gender,text,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+synthea.providers,speciality,text,False,,,False,False,
+synthea.providers,address,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.providers,city,text,True,LOCATION,LOCATION,False,True,LOCATION
+synthea.providers,state,text,False,,,False,False,
+synthea.providers,zip,bigint,True,LOCATION,US_BANK_NUMBER,False,True,LOCATION
+synthea.providers,lat,double precision,True,LOCATION,US_DRIVER_LICENSE,False,True,LOCATION
+synthea.providers,lon,double precision,True,LOCATION,US_DRIVER_LICENSE,False,True,LOCATION
+synthea.providers,encounters,bigint,False,,DATE_TIME,False,False,
+synthea.providers,procedures,bigint,False,,,False,False,
+synthea.supplies,date,text,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+synthea.supplies,patient,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.supplies,encounter,text,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+synthea.supplies,code,bigint,False,,US_DRIVER_LICENSE,False,False,
+synthea.supplies,description,text,False,,,False,False,
+synthea.supplies,quantity,bigint,False,,,False,False,

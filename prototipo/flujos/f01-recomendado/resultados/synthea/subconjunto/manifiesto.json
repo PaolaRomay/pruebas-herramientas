@@ -1,0 +1,427 @@
+{
+  "prueba": "f01-recomendado synthea",
+  "fecha": "2026-12-07T10:37:00",
+  "configuracion": {
+    "prueba": "f01-recomendado synthea",
+    "origen": "synthea_sin_fk",
+    "destino": "f01_synthea_sub",
+    "salida": "subconjunto",
+    "ancla": {
+      "tabla": "synthea.patients",
+      "filtro": "(hashtext('c1' || id::text) % 10 = 0) and not (hashtext('control' || id::text) % 5 = 0)"
+    },
+    "control": "hashtext('control' || id::text) % 5 = 0",
+    "copiar_enteras": [],
+    "relaciones_csv": "prototipo/flujos/f01-recomendado/resultados/synthea/relaciones_aprobadas.csv"
+  },
+  "configuracion_sha256": "3ac840e9f087f6940c96e29ccfbb712ff0b36526fd752754a4801a9ee9989e8c",
+  "esquema_origen_sha256": "b3267a1653e5e3b3f6cbe8815ee0286987dda1e0b05c042b07c3d46ff225cb14",
+  "entorno": {
+    "postgresql": "16.4 (Debian 16.4-1.pgdg120+2)",
+    "python": "3.11.16",
+    "psycopg2": "2.9.13",
+    "equipo": "arm64",
+    "commit_repo": "21b7e62"
+  },
+  "tablas_sin_pk": [
+    "synthea.allergies",
+    "synthea.conditions",
+    "synthea.devices",
+    "synthea.imaging_studies",
+    "synthea.immunizations",
+    "synthea.medications",
+    "synthea.observations",
+    "synthea.payer_transitions",
+    "synthea.procedures",
+    "synthea.supplies"
+  ],
+  "relaciones": {
+    "catalogo": 0,
+    "extra": 42
+  },
+  "ancla": {
+    "filas": 1151,
+    "control": 226,
+    "cumplen_filtro": 85,
+    "semilla": 85,
+    "fuera_del_filtro": 0,
+    "control_en_subconjunto": 0
+  },
+  "rondas_cierre": [
+    {
+      "ronda": 1,
+      "filas_nucleo_nuevas": 102041,
+      "filas_referenciadas_nuevas": 432,
+      "segundos": 5.61
+    },
+    {
+      "ronda": 2,
+      "filas_nucleo_nuevas": 0,
+      "filas_referenciadas_nuevas": 0,
+      "segundos": 1.68
+    }
+  ],
+  "conteos": [
+    {
+      "tabla": "synthea.allergies",
+      "origen": 1002,
+      "subconjunto": 58,
+      "nucleo": 58,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.careplans",
+      "origen": 3853,
+      "subconjunto": 250,
+      "nucleo": 250,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.claims",
+      "origen": 123301,
+      "subconjunto": 4648,
+      "nucleo": 4648,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.claims_transactions",
+      "origen": 942067,
+      "subconjunto": 41891,
+      "nucleo": 41891,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.conditions",
+      "origen": 40398,
+      "subconjunto": 2445,
+      "nucleo": 2445,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.devices",
+      "origen": 1945,
+      "subconjunto": 98,
+      "nucleo": 98,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.encounters",
+      "origen": 69350,
+      "subconjunto": 3214,
+      "nucleo": 3214,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.imaging_studies",
+      "origen": 109996,
+      "subconjunto": 111,
+      "nucleo": 111,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.immunizations",
+      "origen": 16527,
+      "subconjunto": 1172,
+      "nucleo": 1172,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.medications",
+      "origen": 53951,
+      "subconjunto": 1434,
+      "nucleo": 1434,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.observations",
+      "origen": 871564,
+      "subconjunto": 35816,
+      "nucleo": 35816,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.organizations",
+      "origen": 836,
+      "subconjunto": 211,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.patients",
+      "origen": 1151,
+      "subconjunto": 85,
+      "nucleo": 85,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.payer_transitions",
+      "origen": 43371,
+      "subconjunto": 3186,
+      "nucleo": 3186,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.payers",
+      "origen": 10,
+      "subconjunto": 10,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.procedures",
+      "origen": 149180,
+      "subconjunto": 7177,
+      "nucleo": 7177,
+      "clave": "ctid"
+    },
+    {
+      "tabla": "synthea.providers",
+      "origen": 836,
+      "subconjunto": 211,
+      "nucleo": 0,
+      "clave": "pk"
+    },
+    {
+      "tabla": "synthea.supplies",
+      "origen": 12122,
+      "subconjunto": 541,
+      "nucleo": 541,
+      "clave": "ctid"
+    }
+  ],
+  "filas": {
+    "origen": 2441460,
+    "subconjunto": 102558,
+    "porcentaje": 4.2
+  },
+  "integridad": {
+    "fk_catalogo_recreadas_en_destino": 0,
+    "relaciones_no_declaradas": [
+      {
+        "relacion": "synthea.allergies.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.allergies.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.careplans.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.careplans.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.appointmentid -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.patientid -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.primarypatientinsuranceid -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.providerid -> synthea.providers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.secondarypatientinsuranceid -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims.supervisingproviderid -> synthea.providers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims_transactions.appointmentid -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims_transactions.claimid -> synthea.claims.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims_transactions.patientid -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims_transactions.providerid -> synthea.providers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.claims_transactions.supervisingproviderid -> synthea.providers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.conditions.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.conditions.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.devices.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.devices.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.encounters.organization -> synthea.organizations.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.encounters.organization -> synthea.providers.organization",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.encounters.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.encounters.payer -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.encounters.provider -> synthea.providers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.imaging_studies.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.imaging_studies.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.immunizations.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.immunizations.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.medications.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.medications.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.medications.payer -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.observations.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.observations.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.organizations.revenue -> synthea.payers.revenue",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.payer_transitions.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.payer_transitions.payer -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.payer_transitions.secondary_payer -> synthea.payers.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.procedures.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.procedures.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.providers.organization -> synthea.organizations.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.supplies.encounter -> synthea.encounters.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      },
+      {
+        "relacion": "synthea.supplies.patient -> synthea.patients.id",
+        "huerfanas_origen": 0,
+        "huerfanas_destino": 0
+      }
+    ]
+  },
+  "secuencias_ajustadas": [],
+  "escala": {
+    "memoria_max_proceso_mb": 64.2,
+    "tablas_trabajo_mb": "21.8",
+    "temp_bytes_postgres_mb": 0.0,
+    "mayor_tabla_copiada_mb": 18.4,
+    "base_destino_mb": 50.0
+  },
+  "segundos": {
+    "seleccion": 7.29,
+    "esquema_pre": 0.44,
+    "copia_datos": 0.7,
+    "esquema_post": 0.14,
+    "total": 9.44
+  }
+}

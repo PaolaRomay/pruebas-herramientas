@@ -1,0 +1,52 @@
+{
+  "base_destino": "f01_clinica_es_anon",
+  "enmascarado": "ok",
+  "columnas_aprobadas": 48,
+  "columnas_con_regla": 35,
+  "por_clase": {
+    "teléfono": 4,
+    "id": 12,
+    "fecha por paciente": 5,
+    "queda (dato que se necesita para la utilidad)": 12,
+    "texto libre (paso aparte)": 1,
+    "documento": 4,
+    "nombre": 6,
+    "código postal a 2 dígitos": 1,
+    "queda (ubicación gruesa: 12 valores, 13 filas por valor)": 1,
+    "correo": 1,
+    "dirección": 1,
+    "generalizada a provincia": 1,
+    "queda (ubicación gruesa: 15 valores, 10 filas por valor)": 1,
+    "queda (categoría: 2 valores distintos)": 1
+  },
+  "reglas_propagadas_por_relaciones": 3,
+  "tablas_con_camino_al_paciente": 6,
+  "tablas_por_tabla_de_mapeo": {
+    "public.diagnostico": 750,
+    "public.receta": 750,
+    "public.resultado_lab": 750
+  },
+  "texto_libre": {
+    "columnas": [
+      "public.consulta.observaciones"
+    ],
+    "fragmentos_reemplazados": 872,
+    "por_tipo": {
+      "DOCUMENTO": 87,
+      "PERSONA": 395,
+      "FECHA": 140,
+      "TELEFONO": 137,
+      "CORREO": 63,
+      "DIRECCION": 19,
+      "LUGAR": 29,
+      "ID": 2
+    }
+  },
+  "fk_validas": 5,
+  "segundos": {
+    "copia": 5.6,
+    "texto_libre": 45.8,
+    "enmascarar": 29.2,
+    "total": 82.3
+  }
+}

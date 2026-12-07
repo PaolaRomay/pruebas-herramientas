@@ -86,6 +86,7 @@ Sufijo **u** = Uruguay, **e** = España, **t** = texto. Resumen y tabla «inglé
 | D2u / D2e, D3u / D3e | MOSTLY AI y SDV (con y sin restricción) entrenados con datos en español | Sintetizar | Hecha (2026-12-07) | [ficha](espanol/D-sintesis/ficha.md) |
 | E3u / E3e, F1u / F1e | Evaluador propio y consultas de negocio sobre las salidas de B1 y D2 / D3 | Validar / Utilidad | Hecha (2026-12-07) | [ficha](espanol/E3-F1-evaluacion/ficha.md) |
 | G1u / G1e | Pedidos en lenguaje natural en español rioplatense y peninsular | Orquestar | Hecha (2026-12-07) | [ficha](espanol/G1-orquestacion/ficha.md) |
+| Prototipo f01 | Flujo de punta a punta (Metanome → LLM + Presidio + GLiNER2 → revisión → subconjunto → PostgreSQL Anonymizer → E3 + F1) sobre las 4 bases | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f01-recomendado/ficha.md) |
 
 ## Pendientes de decisión que traban pruebas
 

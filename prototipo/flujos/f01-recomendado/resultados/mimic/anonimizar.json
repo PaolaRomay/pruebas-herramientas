@@ -1,0 +1,29 @@
+{
+  "base_destino": "f01_mimic_anon",
+  "enmascarado": "ok",
+  "columnas_aprobadas": 222,
+  "columnas_con_regla": 124,
+  "por_clase": {
+    "queda (ubicación gruesa: 9 valores, 12 filas por valor)": 1,
+    "queda (dato que se necesita para la utilidad)": 93,
+    "id": 76,
+    "fecha por paciente": 47,
+    "queda (ubicación gruesa: 7 valores, 14 filas por valor)": 1,
+    "queda (económico no numérico)": 1,
+    "queda (fecha numérica o sin formato de fecha)": 2,
+    "teléfono": 1
+  },
+  "reglas_propagadas_por_relaciones": 3,
+  "tablas_con_camino_al_paciente": 24,
+  "tablas_por_tabla_de_mapeo": {},
+  "texto_libre": {
+    "columnas": []
+  },
+  "fk_validas": 52,
+  "segundos": {
+    "copia": 50.4,
+    "texto_libre": 0.0,
+    "enmascarar": 656.1,
+    "total": 727.1
+  }
+}
