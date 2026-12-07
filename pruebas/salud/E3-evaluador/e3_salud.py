@@ -46,11 +46,15 @@ ENTRENAMIENTOS = {
     "mimic_47": dict(origen="mimic_demo", candidatas={
         "B1 anonimizada (PostgreSQL Anonymizer)": ("pg", 55434, "b1m_consistentes"),
         "D2 sintética (MOSTLY AI)": ("parquet", SALUD / "D2-mostlyai/salidas_grandes/mimic_47/sintetico_47"),
-        "D3 sintética (SDV HMA, 5 tablas)": ("parquet", SALUD / "D3-sdv/salidas_grandes/mimic_47_5t")}),
+        "D3 sintética (SDV HMA, 5 tablas)": ("parquet", SALUD / "D3-sdv/salidas_grandes/mimic_47_5t"),
+        "D3 sintética (SDV HMA, 5 tablas, con restricciones)": ("parquet",
+                                                                 SALUD / "D3-sdv/salidas_grandes/mimic_47_5t_restr")}),
     "synthea_85": dict(origen="synthea_p1000", candidatas={
         "B1 anonimizada (PostgreSQL Anonymizer)": ("pg", 55434, "b1s_consistentes"),
         "D2 sintética (MOSTLY AI)": ("parquet", SALUD / "D2-mostlyai/salidas_grandes/synthea_85/sintetico_85"),
-        "D3 sintética (SDV HMA, 4 tablas)": ("parquet", SALUD / "D3-sdv/salidas_grandes/synthea_85_4t")}),
+        "D3 sintética (SDV HMA, 4 tablas)": ("parquet", SALUD / "D3-sdv/salidas_grandes/synthea_85_4t"),
+        "D3 sintética (SDV HMA, 4 tablas, con restricciones)": ("parquet",
+                                                                 SALUD / "D3-sdv/salidas_grandes/synthea_85_4t_restr")}),
     "synthea_925": dict(origen="synthea_p1000", candidatas={
         "D2 sintética (MOSTLY AI)": ("parquet", SALUD / "D2-mostlyai/salidas_grandes/synthea_925/sintetico_925")}),
 }

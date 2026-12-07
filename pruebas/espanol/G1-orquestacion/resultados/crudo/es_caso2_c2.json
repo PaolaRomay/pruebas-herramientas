@@ -1,0 +1,30 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "sin_cambios",
+        "texto_libre": "sin_cambios"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que 'DNI' se refiere a la columna 'dni_nie' de la tabla 'public.paciente'.",
+    "Asumo que 'nombres' se refiere a las columnas 'nombre', 'primer_apellido' y 'segundo_apellido' de la tabla 'public.paciente', así como 'nombre_completo' en 'public.contacto_emergencia'.",
+    "Asumo que la coherencia de fechas (ej. receta no termina antes de empezar) se garantiza mediante el parámetro 'desplazar_por_paciente', ya que este aplica un desplazamiento constante a todas las fechas asociadas a un mismo paciente.",
+    "Asumo que la base debe mantener la integridad referencial (cargar sin errores) aplicando 'seudonimizar' en lugar de 'eliminar' para los identificadores."
+  ],
+  "preguntas": [
+    "¿Deseas que los nombres y apellidos de los contactos de emergencia también sean seudonimizados, o solo los de los pacientes?",
+    "¿El desplazamiento de las fechas debe ser aleatorio para cada paciente o prefieres un desplazamiento fijo para toda la base de datos?",
+    "¿Deseas que el campo 'documento' en la tabla 'contacto_emergencia' también sea tratado como un identificador sensible?"
+  ]
+}

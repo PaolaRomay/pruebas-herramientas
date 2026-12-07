@@ -1,0 +1,39 @@
+{
+  "columnas": [
+    {
+      "columna": "id_resultado",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "consulta",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "prueba",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "codigo_prueba",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "valor",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "unidad",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "fecha",
+      "sensible": true,
+      "entidad": "DATE_TIME"
+    }
+  ]
+}

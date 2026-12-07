@@ -1,0 +1,19 @@
+{
+  "columnas": [
+    {
+      "columna": "cod_prestador",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "nombre",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "tipo",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    }
+  ]
+}

@@ -104,7 +104,10 @@ etapa 2.
 otra) y SchemaSpy (LGPL-3.0, documentación de esquemas: propone relaciones implícitas por nombre de columna).
 Metanome con dos filtros simples encontró las 20 relaciones no declaradas que se cumplen en la demo de MIMIC;
 SchemaSpy encuentra las que tienen filas huérfanas, que Metanome no ve. Detalle en
-[F2m con herramientas](../pruebas/salud/F2-relaciones-herramientas/ficha.md).
+[F2m con herramientas](../pruebas/salud/F2-relaciones-herramientas/ficha.md). Segunda ronda (2026-11-17): en
+Synthea, Metanome recupera las 40 FK (con un filtro de nombre ampliado; el de MIMIC solo encontraba 11) y SchemaSpy
+ninguna; y el flujo completo, con Metanome proponiendo las relaciones y el script propio extrayendo, da el mismo
+subconjunto que el mapa hecho a mano ([C1-flujo](../pruebas/salud/C1-flujo-metanome/ficha.md)).
 
 **Flujo principal:** F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 (+F9) → F10 → F11 → entrega.
 Si el gate rechaza, se ajusta la configuración o el catálogo y se vuelve a F8 o a F4; si un componente generativo

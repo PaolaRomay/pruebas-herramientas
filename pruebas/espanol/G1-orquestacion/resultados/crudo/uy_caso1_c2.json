@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que, aunque el usuario pide 'listar con el tipo de dato', la herramienta 'detectar' es la adecuada para identificar la sensibilidad de los datos basándose en las políticas de privacidad de la organización.",
+    "Asumo que el usuario desea identificar primero qué columnas son sensibles antes de proceder con cualquier proceso de anonimización o síntesis."
+  ],
+  "preguntas": [
+    "La herramienta 'detectar' identifica las columnas sensibles, pero no devuelve explícitamente los tipos de datos técnicos de PostgreSQL (ej. VARCHAR, INT). ¿Necesitás que yo consulte el esquema manualmente para añadir los tipos de datos a la lista de resultados?",
+    "¿Deseás que una vez detectadas las columnas sensibles, procedamos con algún plan de anonimización o generación de datos sintéticos?"
+  ]
+}

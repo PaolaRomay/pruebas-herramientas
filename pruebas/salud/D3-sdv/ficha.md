@@ -20,6 +20,11 @@ jerárquicos) sobre los mismos datos, con la misma evaluación.
 - **Peor calidad global y peor utilidad que MOSTLY** con los mismos datos: SDMetrics 0,69 contra 0,70 (MIMIC) y
   0,68 contra 0,77 (Synthea); consultas de referencia que se conservan: 7 de 17 y 10 de 14.
 - **Hubo que esquivar un error de la librería:** RDT 1.19.0 falla con categóricas que tienen nulos.
+- **Con restricciones (2026-11-17), las reglas dentro de una tabla se cumplen al 100 %:** con `Inequality` de SDV,
+  las altas antes del ingreso pasan de 48 a 0 (MIMIC) y los encuentros que terminan antes de empezar de 1 530 a 0
+  (Synthea). Como efecto lateral, la duración mediana queda cerca de la real (5,15 días contra 5,6; 0,50 h contra
+  0,52). **Las reglas entre tablas no cambian** (UCI dentro de su internación: 66 de 66). Utilidad: 9 de 17 consultas
+  en MIMIC (antes 7) y 10 de 14 en Synthea (igual).
 
 ## Entorno
 
@@ -86,6 +91,64 @@ jerárquicos) sobre los mismos datos, con la misma evaluación.
 Filas idénticas a una real (sin ids): 2 pacientes y 217 diagnósticos en MIMIC 5 tablas (con 3 columnas, `seq_num`,
 código y versión, coincidir es fácil); 0 en Synthea 4 tablas.
 
+## Con restricciones (2026-11-17)
+
+La prueba que había quedado pendiente: ¿las restricciones (*constraints*) de SDV arreglan las reglas temporales?
+
+- SDV 1.32.1 trae restricciones predefinidas en `sdv.cag` (D): `Inequality` (una columna mayor o igual que otra),
+  `Range`, `FixedCombinations`, `FixedIncrements`, `OneHotEncoding`, y una programable. `Inequality` acepta
+  `table_name`, así que sirve en HMA, pero **solo entre dos columnas de la misma tabla**.
+- Se agregaron (`--restricciones`):
+  - MIMIC: `admissions.dischtime >= admittime` e `icustays.outtime >= intime`;
+  - Synthea: `encounters.stop >= start` y `conditions.stop >= start` (`stop` tiene nulos y no hubo problema).
+- Base completa de cada conjunto (5 tablas MIMIC, 4 Synthea), mismos Parquet y misma evaluación. Una corrida.
+
+```bash
+.venv/bin/python pruebas/salud/D3-sdv/d3_sdv_salud.py --conjunto mimic_47 --tablas 5 --restricciones
+.venv/bin/python pruebas/salud/D3-sdv/d3_sdv_salud.py --conjunto synthea_85 --tablas 4 --restricciones
+```
+
+| Regla (violaciones) | MIMIC real | SDV 5 tablas | **SDV 5 tablas + restricciones** |
+|---|---|---|---|
+| Alta >= ingreso | 0 | 48 de 115 | **0** |
+| UCI: salida >= entrada | 0 | 19 de 66 | **0** |
+| UCI dentro de la internación | 0 | 63 de 66 | 66 de 66 |
+| Muerte dentro de la internación | 0 | 4 | 4 |
+| `hospital_expire_flag` coherente | 0 | 10 | 15 |
+| Emergencia: salida >= registro | 0 | 13 | 20 |
+| Edad en la internación >= 18 | 0 | 14 | 17 |
+| Estadía UCI: `los` = salida − entrada | 0 | 66 | 61 |
+
+| Regla (violaciones) | Synthea real | SDV 4 tablas | **SDV 4 tablas + restricciones** |
+|---|---|---|---|
+| Encuentro: fin >= inicio | 0 | 1 530 de 3 214 | **0** |
+| Condición: fin >= inicio | 0 | 517 | **0** |
+| Encuentro después del nacimiento | 0 | 184 | 181 |
+| Encuentro antes de la muerte (+1 día) | 8 | 472 | 408 |
+| Observación dentro de su encuentro | 28 | 31 283 de 33 371 | 33 354 |
+
+| | SDV | SDV + restricciones |
+|---|---|---|
+| MIMIC: entrenar / generar / memoria | 5,9 s / 8,7 s / 0,6 GB | 11,0 s / 8,5 s / 0,4 GB |
+| MIMIC: duración mediana de la internación (real 5,6 días) | 13,9 días | **5,15 días** |
+| Synthea: entrenar / generar / memoria | 32,8 s / 76,8 s / 0,5 GB | 30,6 s / 71,9 s / 0,8 GB |
+| Synthea: duración mediana del encuentro (real 0,52 h) | 0,31 h | **0,50 h** |
+| Integridad (claves repetidas, filas sin padre) | 0 | 0 |
+| F1: consultas que se conservan, MIMIC | 7 de 17 | 9 de 17 |
+| F1: consultas que se conservan, Synthea | 10 de 14 | 10 de 14 |
+
+- **Lo que se le pide, lo cumple exacto:** la restricción se aplica por construcción (SDV modela la diferencia entre
+  las dos columnas), no por rechazo de filas: no descarta filas y el tiempo cambia poco.
+- **La duración mejora además de la regla:** al modelar la diferencia en vez de las dos fechas por separado, la
+  distribución de la duración queda parecida a la real. En F1, «duración mediana de la internación» pasa de 147 % de
+  error a 8 %, y la del encuentro de 40 % a 5 %.
+- **Las reglas entre tablas siguen rotas** (una estadía en UCI fuera de su internación, una observación fuera de su
+  encuentro). `Inequality` no las puede expresar. Habría que escribir una restricción programable
+  (`ProgrammableConstraint`) o corregir después de generar: **queda como siguiente paso**.
+- Los demás cambios en F1 (algunas consultas mejoran y otras empeoran, por ejemplo la edad mediana de Synthea) son
+  del mismo tamaño que la variación entre corridas de SDV, que no fija semilla: con una corrida no se pueden atribuir
+  a las restricciones.
+
 ## Hallazgos
 
 - **HMA conserva la estructura (conteos de hijos) y elige valores reales de las categóricas:** por eso todos los
@@ -101,8 +164,8 @@ código y versión, coincidir es fácil); 0 en Synthea 4 tablas.
 
 - Una corrida por variante; SDV no fija semilla por defecto. Las salidas `synthea_85_3t` se regeneraron una vez
   (la segunda corrida es la que está en los resultados).
-- No se probaron otros sintetizadores de SDV (el multitabla gratuito es HMA) ni restricciones (*constraints*) de
-  SDV, que podrían imponer `alta >= ingreso` dentro de una tabla. **Queda como prueba pendiente.**
+- No se probaron otros sintetizadores de SDV (el multitabla gratuito es HMA). Las restricciones se probaron
+  (sección «Con restricciones»), pero solo las de una tabla.
 - Las corridas de `mimic_47` (3 y 5 tablas) y `synthea_85` (4 tablas) compartieron la máquina con la prueba F2 del
   LLM, que usa la GPU y unos 9 GB de memoria. Sus tiempos pueden estar algo inflados. La de `synthea_85` con 3
   tablas se repitió sola.
@@ -110,4 +173,5 @@ código y versión, coincidir es fácil); 0 en Synthea 4 tablas.
 ## Evidencia
 
 - `resultados/<conjunto>_<n>t.json`: entorno, tiempos, filas, integridad, reglas, estadísticas y copias.
+- `resultados/mimic_47_5t_restr.json` y `synthea_85_4t_restr.json`: lo mismo, con las restricciones usadas.
 - Calidad, privacidad, utilidad y fidelidad multitabla: E3m / E3s, F1m / F1s, E4m / E4s.

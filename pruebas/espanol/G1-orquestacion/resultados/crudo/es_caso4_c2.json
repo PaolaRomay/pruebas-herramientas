@@ -1,0 +1,49 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que para generar datos sintéticos coherentes, primero es necesario extraer una muestra real de la base de producción para que el modelo de síntesis aprenda las distribuciones y relaciones entre pacientes, consultas, diagnósticos y recetas.",
+    "Asumo que el proceso de anonimización debe aplicarse sobre la muestra real antes de la síntesis para asegurar que ningún dato sensible de producción se filtre en el modelo de entrenamiento.",
+    "Asumo que el objetivo es mantener la integridad referencial (ej. que cada receta pertenezca a una consulta válida y cada consulta a un paciente)."
+  ],
+  "preguntas": [
+    "¿Deseas que la síntesis se base en el comportamiento real de los datos actuales de producción o prefieres una generación puramente aleatoria basada solo en el esquema?",
+    "¿Existe algún criterio específico para el filtro de los pacientes reales que se usarán para entrenar el modelo (ej. pacientes de una especialidad médica en particular)?",
+    "¿Debo incluir las tablas de maestros (centro, cie10, prestador, profesional) en la síntesis o quieres mantener los datos reales de estas tablas?"
+  ]
+}

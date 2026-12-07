@@ -1,0 +1,30 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "sin_cambios",
+        "texto_libre": "sin_cambios"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que por 'nombres' te referís a las columnas 'nombre', 'primer_apellido' y 'segundo_apellido' de la tabla 'public.paciente', así como 'nombre_completo' en 'public.contacto_emergencia'.",
+    "Asumo que por 'DNI' te referís a la columna 'dni_nie' en la tabla 'public.paciente' y 'documento' en 'public.contacto_emergencia'.",
+    "Para garantizar que las fechas sean coherentes (ej. que la receta no termine antes de empezar), utilizo 'desplazar_por_paciente' en la herramienta 'anonimizar', ya que esto aplica un desplazamiento temporal constante para cada paciente en todas las tablas relacionadas, manteniendo la cronología relativa.",
+    "Asumo que la base de datos debe mantener su integridad referencial completa, por lo que no eliminaré registros, solo transformaré sus valores."
+  ],
+  "preguntas": [
+    "¿Deseas anonimizar también los teléfonos y correos electrónicos de los pacientes y sus contactos de emergencia, o solo los campos mencionados?",
+    "¿Es necesario que los nombres se 'enmascaren' (reemplazo aleatorio) o que se 'eliminen' por completo?",
+    "¿Deseas que se aplique el desplazamiento de fechas a las tablas de 'consulta', 'receta' y 'resultado_lab' también, o solo a los datos demográficos del paciente?"
+  ]
+}

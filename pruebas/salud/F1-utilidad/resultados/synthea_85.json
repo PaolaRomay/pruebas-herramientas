@@ -291,6 +291,96 @@
       },
       "se_conservan": 10,
       "de": 14
+    },
+    "D3 sintética (SDV HMA, 4 tablas, con restricciones)": {
+      "por_consulta": {
+        "Pacientes por condición (top 10)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 8,
+          "se_conserva": true
+        },
+        "Condiciones más frecuentes (top 10 códigos)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 8,
+          "se_conserva": true
+        },
+        "Duración mediana del encuentro (horas)": {
+          "tipo": "escalar",
+          "real": 0.524,
+          "candidata": 0.499,
+          "error_relativo": 0.048,
+          "se_conserva": true
+        },
+        "Encuentros por paciente (media)": {
+          "tipo": "escalar",
+          "real": 37.812,
+          "candidata": 37.812,
+          "error_relativo": 0.0,
+          "se_conserva": true
+        },
+        "% de pacientes fallecidos": {
+          "tipo": "escalar",
+          "real": 10.588,
+          "candidata": 15.294,
+          "error_relativo": 0.444,
+          "se_conserva": false
+        },
+        "Edad mediana": {
+          "tipo": "escalar",
+          "real": 45.424,
+          "candidata": 34.292,
+          "error_relativo": 0.245,
+          "se_conserva": false
+        },
+        "Encuentros por clase": {
+          "tipo": "distribucion",
+          "variacion_total": 0.11,
+          "se_conserva": true
+        },
+        "Pacientes por sexo": {
+          "tipo": "distribucion",
+          "variacion_total": 0.071,
+          "se_conserva": true
+        },
+        "Pacientes por raza": {
+          "tipo": "distribucion",
+          "variacion_total": 0.012,
+          "se_conserva": true
+        },
+        "Costo medio del encuentro": {
+          "tipo": "escalar",
+          "real": 118.275,
+          "candidata": 117.212,
+          "error_relativo": 0.009,
+          "se_conserva": true
+        },
+        "Observaciones más frecuentes (top 10)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 2,
+          "se_conserva": false
+        },
+        "Observaciones por encuentro (media)": {
+          "tipo": "escalar",
+          "real": 10.383,
+          "candidata": 10.383,
+          "error_relativo": 0.0,
+          "se_conserva": true
+        },
+        "Encuentros por año": {
+          "tipo": "distribucion",
+          "variacion_total": 0.493,
+          "se_conserva": false
+        },
+        "% de condiciones resueltas (con fin)": {
+          "tipo": "escalar",
+          "real": 70.061,
+          "candidata": 80.695,
+          "error_relativo": 0.152,
+          "se_conserva": true
+        }
+      },
+      "se_conservan": 10,
+      "de": 14
     }
   }
 }

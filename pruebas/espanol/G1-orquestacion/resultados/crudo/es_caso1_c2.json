@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el usuario desea una lista completa de todas las columnas identificadas como sensibles en todas las tablas del esquema proporcionado.",
+    "Asumo que la herramienta 'detectar' devuelve internamente el tipo de dato de las columnas además de la clasificación de sensibilidad."
+  ],
+  "preguntas": [
+    "¿Deseas que el plan de acción incluya también la anonimización de estas columnas una vez detectadas?",
+    "¿Necesitas que el reporte de datos sensibles se filtre por algún tipo de dato específico (ej. solo datos de salud) o quieres el listado completo?"
+  ]
+}

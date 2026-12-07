@@ -1,0 +1,28 @@
+{
+  "base": "clinica_uy",
+  "esquemas": [
+    "public"
+  ],
+  "tablas": 10,
+  "csv_mb": 2.8,
+  "segundos": {
+    "exportar": 1.2,
+    "binder_con_docker": 4.4,
+    "perfilar_y_filtrar": 0.1
+  },
+  "fk_declaradas": 4,
+  "propuestas": {
+    "todas": 104,
+    "clave": 72,
+    "nombre": 3,
+    "nombre_tabla": 3,
+    "ampliado": 3
+  },
+  "declaradas_encontradas": {
+    "todas": 4,
+    "clave": 4,
+    "nombre": 2,
+    "nombre_tabla": 2,
+    "ampliado": 2
+  }
+}

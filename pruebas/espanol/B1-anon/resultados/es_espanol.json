@@ -1,0 +1,210 @@
+{
+  "prueba": "B1e",
+  "variante": "espanol",
+  "origen": "clinica_es_c1_espanol",
+  "destino": "b1e_espanol",
+  "fecha": "2026-12-07T00:34:10",
+  "segundos_copia": 0.9,
+  "fk_declaradas": 5,
+  "texto_libre": {
+    "consultas": 750,
+    "fragmentos_reemplazados": 872,
+    "por_tipo": {
+      "DOCUMENTO": 87,
+      "PERSONA": 395,
+      "FECHA": 140,
+      "TELEFONO": 137,
+      "CORREO": 63,
+      "DIRECCION": 19,
+      "LUGAR": 29,
+      "ID": 2
+    },
+    "segundos_deteccion": 20.5
+  },
+  "reglas": [
+    {
+      "columna": "profesional.nombre",
+      "categoria": "ident_profesional",
+      "regla": "masc_es.nombres('es', nombre)"
+    },
+    {
+      "columna": "profesional.apellidos",
+      "categoria": "ident_profesional",
+      "regla": "masc_es.nombres('es', apellidos)"
+    },
+    {
+      "columna": "profesional.nro_colegiado",
+      "categoria": "ident_profesional",
+      "regla": "masc_es.alnum(nro_colegiado)"
+    },
+    {
+      "columna": "profesional.telefono",
+      "categoria": "ident_profesional",
+      "regla": "masc_es.telefono(telefono)"
+    },
+    {
+      "columna": "paciente.nombre",
+      "categoria": "ident_directo",
+      "regla": "masc_es.nombres('es', nombre)"
+    },
+    {
+      "columna": "paciente.primer_apellido",
+      "categoria": "ident_directo",
+      "regla": "masc_es.nombres('es', primer_apellido)"
+    },
+    {
+      "columna": "paciente.segundo_apellido",
+      "categoria": "ident_directo",
+      "regla": "masc_es.nombres('es', segundo_apellido)"
+    },
+    {
+      "columna": "paciente.fecha_nacimiento",
+      "categoria": "cuasi",
+      "regla": "masc.desplazar(fecha_nacimiento, id_paciente)"
+    },
+    {
+      "columna": "paciente.telefono",
+      "categoria": "ident_directo",
+      "regla": "masc_es.telefono(telefono)"
+    },
+    {
+      "columna": "paciente.correo",
+      "categoria": "ident_directo",
+      "regla": "masc_es.correo('es', correo)"
+    },
+    {
+      "columna": "paciente.direccion",
+      "categoria": "ident_directo",
+      "regla": "masc_es.direccion('es', direccion)"
+    },
+    {
+      "columna": "paciente.localidad",
+      "categoria": "cuasi",
+      "regla": "masc_es.igual(provincia)"
+    },
+    {
+      "columna": "paciente.codigo_postal",
+      "categoria": "cuasi",
+      "regla": "masc_es.cp(codigo_postal)"
+    },
+    {
+      "columna": "contacto_emergencia.nombre_completo",
+      "categoria": "ident_directo",
+      "regla": "masc_es.nombres('es', nombre_completo)"
+    },
+    {
+      "columna": "contacto_emergencia.telefono",
+      "categoria": "ident_directo",
+      "regla": "masc_es.telefono(telefono)"
+    },
+    {
+      "columna": "contacto_emergencia.documento",
+      "categoria": "ident_directo",
+      "regla": "masc_es.dni_nie(documento)"
+    },
+    {
+      "columna": "consulta.fecha_hora",
+      "categoria": "cuasi",
+      "regla": "masc.desplazar(fecha_hora, paciente_id)"
+    },
+    {
+      "columna": "receta.fecha_inicio",
+      "categoria": "cuasi",
+      "regla": "masc.desplazar(fecha_inicio, masc_es.paciente_consulta(id_consulta))"
+    },
+    {
+      "columna": "receta.fecha_fin",
+      "categoria": "cuasi",
+      "regla": "masc.desplazar(fecha_fin, masc_es.paciente_consulta(id_consulta))"
+    },
+    {
+      "columna": "resultado_lab.fecha",
+      "categoria": "cuasi",
+      "regla": "masc.desplazar(fecha, masc_es.paciente_consulta(consulta))"
+    },
+    {
+      "columna": "paciente.dni_nie",
+      "categoria": "ident_directo",
+      "regla": "masc_es.dni_nie(dni_nie)"
+    },
+    {
+      "columna": "paciente.nss",
+      "categoria": "ident_directo",
+      "regla": "masc_es.nss(nss)"
+    },
+    {
+      "columna": "paciente.cip",
+      "categoria": "ident_registro",
+      "regla": "masc_es.alnum(cip)"
+    }
+  ],
+  "columnas_enmascaradas": 23,
+  "enmascarado": "ok",
+  "segundos_enmascarar": 3.0,
+  "coherencia": {
+    "receta: fin >= inicio": {
+      "antes": 0,
+      "despues": 0
+    },
+    "consulta después del nacimiento": {
+      "antes": 18,
+      "despues": 18
+    },
+    "receta desde la consulta": {
+      "antes": 0,
+      "despues": 0
+    },
+    "resultado desde la consulta": {
+      "antes": 0,
+      "despues": 0
+    }
+  },
+  "fk_validas": 5,
+  "directos": {
+    "pacientes": 162,
+    "nombre_igual": 0,
+    "apellido_igual": 0,
+    "telefonos": 155,
+    "documento_igual": 0,
+    "telefono_igual": 0,
+    "correo_igual": 0,
+    "documento_valido": 162,
+    "documento_valido_origen": 162,
+    "documentos_distintos": 162,
+    "telefono_formato_del_pais": 155,
+    "telefono_formato_origen": 155,
+    "nombre_en_espanol": 162,
+    "nombre_coherente_con_sexo": 162,
+    "correo_coherente_con_nombre": 119,
+    "correos": 119,
+    "nss_valido": "137 de 137",
+    "nss_igual": 0
+  },
+  "fechas_por_paciente": {
+    "pacientes": 162,
+    "con_un_solo_desplazamiento": 162
+  },
+  "texto": {
+    "fragmentos_verdad": 923,
+    "quedan_originales": 43,
+    "quedan_por_tipo": {
+      "CORREO": "0 de 63",
+      "DIRECCION": "29 de 50",
+      "DOCUMENTO": "0 de 87",
+      "FECHA": "0 de 71",
+      "FECHA_NACIMIENTO": "0 de 69",
+      "LOCALIDAD": "13 de 50",
+      "NOMBRE_PACIENTE": "1 de 217",
+      "NOMBRE_PROFESIONAL": "0 de 71",
+      "NOMBRE_TERCERO": "0 de 108",
+      "TELEFONO": "0 de 137"
+    },
+    "nombres_con_alguna_palabra_original": {
+      "NOMBRE_PACIENTE": "10 de 217",
+      "NOMBRE_PROFESIONAL": "4 de 71",
+      "NOMBRE_TERCERO": "2 de 108"
+    },
+    "nombre_del_paciente_igual_que_en_la_columna": "207 de 217",
+    "documento_igual_que_en_la_columna": "67 de 67"
+  }
+}

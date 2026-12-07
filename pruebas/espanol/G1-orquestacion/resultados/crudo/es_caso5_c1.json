@@ -1,0 +1,39 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el equipo de pruebas necesita una muestra representativa de la totalidad de la base de datos (100% del subconjunto), ya que no se especificó un tamaño de muestra.",
+    "Asumo que los datos deben ser anonimizados pero mantener la coherencia relacional para que las pruebas sean funcionales (por eso uso 'seudonimizar' en lugar de 'eliminar').",
+    "Asumo que las fechas deben mantener su orden relativo pero no revelar el momento exacto (desplazamiento por paciente).",
+    "Asumo que el campo 'edad' debe ser generalizado por décadas para proteger la privacidad.",
+    "Asumo que los campos de texto libre (como 'motivo' o 'observaciones' en la tabla consulta) deben ser enmascarados."
+  ],
+  "preguntas": [
+    "¿Necesitás que la base de datos de prueba contenga la totalidad de los registros o preferís un subconjunto específico (por ejemplo, solo pacientes de una provincia o de un rango de fechas)?",
+    "¿El equipo de pruebas necesita datos sintéticos (generados por IA) o preferís datos reales anonimizados (basados en la producción actual)?",
+    "¿Hay alguna regla de negocio específica sobre qué columnas no deben ser tocadas (ej. códigos de diagnóstico o medicamentos que deben permanecer intactos)?"
+  ]
+}

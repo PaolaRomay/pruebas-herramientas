@@ -1,0 +1,37 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "EXISTS (SELECT 1 FROM public.consulta c JOIN public.diagnostico d ON c.id_consulta = d.consulta_id JOIN public.cie10 c10 ON d.codigo_cie10 = c10.codigo WHERE c.paciente_id = public.paciente.id_paciente AND c10.descripcion LIKE '%diabetes%')",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que la identificación de pacientes con diabetes debe hacerse mediante una búsqueda por descripción en la tabla `cie10` relacionada con los `diagnostico` de los pacientes.",
+    "Asumo que el objetivo final es una base de datos de prueba segura, por lo que aplico `anonimizar` automáticamente tras la extracción, ya que el pedido original no especificaba el tratamiento de datos sensibles.",
+    "Asumo que el filtro de `subconjunto` debe incluir el 100% de los pacientes que cumplan la condición de diabetes."
+  ],
+  "preguntas": [
+    "¿Deseas que los datos de los pacientes con diabetes sean totalmente anonimizados o prefieres mantener ciertos campos (como el número de afiliado) intactos para pruebas de integración?",
+    "¿La búsqueda de 'diabetes' debe ser por una descripción exacta o un patrón de texto (ej. cualquier descripción que contenga la palabra 'diabetes')?",
+    "¿Necesitas que la cantidad de pacientes sea un porcentaje menor al 100% para reducir el tamaño de la base de prueba?"
+  ]
+}

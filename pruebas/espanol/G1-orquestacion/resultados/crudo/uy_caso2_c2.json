@@ -1,0 +1,28 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "sin_cambios",
+        "texto_libre": "sin_cambios"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que 'anonimizar las cédulas y nombres' se refiere a la tabla 'public.paciente', ya que es la entidad principal de identidad.",
+    "Asumo que el método 'desplazar_por_paciente' es el adecuado para las fechas, ya que permite mantener la coherencia cronológica relativa (la diferencia entre fechas de consulta, recetas y nacimiento se mantiene constante para cada paciente individual), cumpliendo con tu requisito de que una receta no termine antes de empezar.",
+    "Asumo que la base debe 'cargar sin errores' significa que las llaves foráneas (FK) deben preservarse, por lo cual no utilizaré 'eliminar' en los identificadores, sino 'seudonimizar' para mantener la integridad referencial."
+  ],
+  "preguntas": [
+    "¿Deseas que la anonimización de nombres y cédulas se aplique solo a la tabla 'public.paciente' o también a tablas relacionadas como 'public.contacto_emergencia'?",
+    "¿Hay alguna restricción específica sobre el desplazamiento de fechas (por ejemplo, un rango de tiempo máximo permitido para el desplazamiento)?"
+  ]
+}

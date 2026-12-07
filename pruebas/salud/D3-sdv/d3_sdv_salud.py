@@ -8,8 +8,12 @@ Variantes por cantidad de tablas:
   mimic_47:   3 tablas (patients, admissions, diagnoses_icd) y 5 (+ icustays, labevents)
   synthea_85: 3 tablas (patients, encounters, conditions) y 4 (+ observations)
 
-Uso:  .venv/bin/python pruebas/salud/D3-sdv/d3_sdv_salud.py --conjunto mimic_47 --tablas 3
-Salida: resultados/<conjunto>_<n>t.json; sintéticos en salidas_grandes/ (fuera del repo).
+Restricciones (--restricciones): agrega las desigualdades de SDV (sdv.cag.Inequality) dentro de cada tabla, para
+las reglas «fin >= inicio» de RESTRICCIONES. Las reglas entre tablas (UCI dentro de su internación, encuentro después
+del nacimiento) no se pueden expresar con Inequality; se miden igual para ver si cambian.
+
+Uso:  .venv/bin/python pruebas/salud/D3-sdv/d3_sdv_salud.py --conjunto mimic_47 --tablas 3 [--restricciones]
+Salida: resultados/<conjunto>_<n>t[_restr].json; sintéticos en salidas_grandes/ (fuera del repo).
 """
 import argparse
 import datetime
@@ -29,6 +33,8 @@ import d2_mostly_salud as d2  # noqa: E402
 
 ORDEN = {"mimic_47": ["patients", "admissions", "diagnoses_icd", "icustays", "labevents"],
          "synthea_85": ["patients", "encounters", "conditions", "observations"]}
+RESTRICCIONES = {"mimic_47": [("admissions", "admittime", "dischtime"), ("icustays", "intime", "outtime")],
+                 "synthea_85": [("encounters", "start", "stop"), ("conditions", "start", "stop")]}
 FECHAS = {"admittime", "dischtime", "deathtime", "edregtime", "edouttime", "intime", "outtime", "charttime", "dod",
           "birthdate", "deathdate", "start", "stop", "date"}
 
@@ -82,6 +88,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--conjunto", choices=ORDEN, required=True)
     ap.add_argument("--tablas", type=int, required=True)
+    ap.add_argument("--restricciones", action="store_true")
     a = ap.parse_args()
     import pandas as pd
     from sdv.multi_table import HMASynthesizer
@@ -110,6 +117,12 @@ def main():
            "fecha": datetime.datetime.now().isoformat(timespec="seconds")}
     with Medidor() as m:
         s = HMASynthesizer(md)
+        if a.restricciones:
+            from sdv.cag import Inequality
+            usadas = [r for r in RESTRICCIONES[a.conjunto] if r[0] in tablas]
+            s.add_constraints([Inequality(low_column_name=lo, high_column_name=hi, table_name=t)
+                               for t, lo, hi in usadas])
+            res["restricciones"] = [f"{t}: {hi} >= {lo}" for t, lo, hi in usadas]
         s.fit(entrenamiento)
     res["entrenar"] = m.dict()
     print("[entrenar]", res["entrenar"], flush=True)
@@ -121,7 +134,8 @@ def main():
                 df[c] = df[c].where(df[c] != NULO, None)
     res["generar"] = m.dict()
     print("[generar]", res["generar"], flush=True)
-    dest = AQUI / "salidas_grandes" / f"{a.conjunto}_{a.tablas}t"
+    sufijo = f"{a.conjunto}_{a.tablas}t" + ("_restr" if a.restricciones else "")
+    dest = AQUI / "salidas_grandes" / sufijo
     dest.mkdir(parents=True, exist_ok=True)
     for t, df in sint.items():
         df.to_parquet(dest / f"{t}.parquet", index=False)
@@ -136,7 +150,7 @@ def main():
     res["copias_exactas"] = d2.copias({"tablas": sub}, real, sint)
     out = AQUI / "resultados"
     out.mkdir(exist_ok=True)
-    (out / f"{a.conjunto}_{a.tablas}t.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str),
+    (out / f"{sufijo}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str),
                                                          encoding="utf-8")
     print(json.dumps({k: v for k, v in res.items() if k not in ("entorno",)}, indent=1, ensure_ascii=False,
                      default=str))

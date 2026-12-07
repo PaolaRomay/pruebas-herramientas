@@ -37,6 +37,8 @@
 - **No ve** relaciones hacia tablas sin clave primaria (`caregiver`, `provider`), entre esquemas (procesa un esquema
   por vez) ni con nombres distintos (`order_provider_id → provider_id`) (P).
 - Propone relaciones falsas por coincidencia de sufijo (`spec_itemid → d_labitems.itemid`) (P).
+- **Synthea con las 40 FK borradas (F2s, 2026-11-17): 0 de 40.** Todas las PK se llaman `id` y las hijas `patient`,
+  `encounter`…: la regla «mismo nombre que la PK» no aplica nunca (P).
 
 ## Alternativa relevada, no probada
 

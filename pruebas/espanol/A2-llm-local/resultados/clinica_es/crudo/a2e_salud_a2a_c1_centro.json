@@ -1,0 +1,34 @@
+{
+  "columnas": [
+    {
+      "columna": "id_centro",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "nombre",
+      "sensible": true,
+      "entidad": "OTRO"
+    },
+    {
+      "columna": "direccion",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "localidad",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "provincia",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "telefono",
+      "sensible": true,
+      "entidad": "PHONE_EMAIL"
+    }
+  ]
+}

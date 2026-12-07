@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el usuario desea un inventario completo de todas las tablas del esquema para identificar qué campos requieren protección antes de iniciar cualquier proceso de anonimización o síntesis.",
+    "Asumo que, al pedir 'datos personales o de salud', el usuario busca identificar PII (Personally Identifiable Information) yPHI (Protected Health Information)."
+  ],
+  "preguntas": [
+    "¿Deseas que el sistema clasifique las columnas solo como 'sensibles' o necesitas que también identifique específicamente cuáles son de salud y cuáles son de identidad personal?",
+    "¿Necesitás que el plan incluya una acción posterior de anonimización para las columnas que el paso 'detectar' identifique como sensibles?"
+  ]
+}

@@ -1,0 +1,14 @@
+tabla,columna,apunta_a,declarada,filas,nulos,distintos,huerfanas,se_cumple
+synthea.claims,appointmentid,synthea.encounters.id,no,123301,0,69350,0,sí
+synthea.claims,patientid,synthea.patients.id,no,123301,0,1151,0,sí
+synthea.claims,primarypatientinsuranceid,synthea.payers.id,no,123301,10792,10,0,sí
+synthea.claims,providerid,synthea.providers.id,no,123301,0,764,0,sí
+synthea.claims,secondarypatientinsuranceid,synthea.payers.id,no,123301,85567,1,0,sí
+synthea.claims,supervisingproviderid,synthea.providers.id,no,123301,0,764,0,sí
+synthea.claims_transactions,appointmentid,synthea.encounters.id,no,942067,0,69350,0,sí
+synthea.claims_transactions,claimid,synthea.claims.id,no,942067,0,123301,0,sí
+synthea.claims_transactions,patientid,synthea.patients.id,no,942067,0,1151,0,sí
+synthea.claims_transactions,providerid,synthea.providers.id,no,942067,0,764,0,sí
+synthea.claims_transactions,supervisingproviderid,synthea.providers.id,no,942067,0,764,0,sí
+synthea.encounters,organization,synthea.providers.organization,no,69350,0,764,0,sí
+synthea.organizations,revenue,synthea.payers.revenue,no,836,0,1,0,sí

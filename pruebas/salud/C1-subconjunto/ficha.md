@@ -129,7 +129,9 @@ idéntica. El orden físico de las filas puede cambiar; el contenido, no.
 - **El enfoque de Pagila escala a esquemas reales con un cambio chico.** La falta de PK es común en tablas de
   eventos (las más grandes); `ctid` dentro de una instantánea lo resuelve sin tocar el origen.
 - **Las relaciones no declaradas son imprescindibles:** sin el CSV de la etapa 1, los proveedores y cuidadores no
-  entrarían al subconjunto y quedarían 20 relaciones rotas. El sistema necesita proponerlas (F2) antes de extraer.
+  entrarían al subconjunto. Medido después (C1-flujo, 2026-11-17): con solo el catálogo se rompen 11 relaciones
+  (proveedores y cuidadores), 63 000 filas con el 10 % y 334 000 con el 50 %. El sistema necesita proponerlas (F2)
+  antes de extraer; con Metanome se obtiene el mismo subconjunto ([C1-flujo](../C1-flujo-metanome/ficha.md)).
 - **Las huérfanas del origen no las arregla nadie:** el subconjunto las hereda. Conviene informarlas en el
   manifiesto, como se hace acá, para que no parezcan un error de la extracción.
 - **Proporción de filas ≠ proporción de pacientes:** depende de la historia de cada paciente. Si el objetivo es un

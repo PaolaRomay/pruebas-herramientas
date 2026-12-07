@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el usuario desea una lista exhaustiva de todas las columnas que el sistema de detección considere sensibles (datos personales o de salud) en todas las tablas del esquema proporcionado.",
+    "Asumo que, aunque el usuario pide el 'tipo de dato', la herramienta 'detectar' es la encargada de identificar la sensibilidad; si la herramienta no devuelve explícitamente el tipo de dato de PostgreSQL (ej. VARCHAR, INT), el plan se ejecutará para identificar la sensibilidad y luego el usuario deberá verificar los tipos en el esquema."
+  ],
+  "preguntas": [
+    "¿Deseas que además de la lista de columnas sensibles, proceda con algún plan de anonimización o síntesis sobre estas tablas?",
+    "¿Necesitas que el reporte incluya una clasificación específica (ej. 'Datos de Salud' vs 'Datos Personales') o te basta con la clasificación general de sensibilidad?"
+  ]
+}

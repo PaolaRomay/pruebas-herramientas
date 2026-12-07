@@ -1,0 +1,29 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que quieres mantener la integridad referencial de la base completa (es decir, no quieres reducir la cantidad de registros, sino anonimizar los existentes).",
+    "Asumo que el equipo de pruebas necesita datos realistas para el flujo de trabajo, por lo que he elegido 'seudonimizar' en lugar de 'eliminar' para los identificadores, y 'desplazar_por_paciente' para las fechas para preservar la cronología de los tratamientos.",
+    "Asumo que las columnas de 'texto_libre' (como 'motivo' o 'observaciones') deben ser enmascaradas por contener información clínica sensible."
+  ],
+  "preguntas": [
+    "¿Necesitas que la base de datos de prueba tenga la misma cantidad de registros que la de producción, o prefieres que extraiga un subconjunto específico (ej. solo pacientes de una provincia o de un rango de fechas)?",
+    "¿Deseas que algunas columnas específicas no sean anonimizadas (ej. nombres de centros o tipos de documentos)?",
+    "¿Prefieres generar datos sintéticos desde cero para ciertas tablas en lugar de anonimizar los reales?"
+  ]
+}

@@ -1,0 +1,70 @@
+tabla,columna,sensible,categoria,comentario,entidad_esperada,esquema,regla,fuente
+prestador,cod_prestador,no,catalogo,catálogo de prestadores,,public,generador,RGPD
+prestador,nombre,no,catalogo,,,public,generador,RGPD
+prestador,tipo,no,catalogo,,,public,generador,RGPD
+cie10,codigo,no,catalogo,catálogo de diagnósticos,,public,generador,RGPD
+cie10,descripcion,no,catalogo,,,public,generador,RGPD
+centro,id_centro,no,tecnico,,,public,generador,RGPD
+centro,nombre,no,catalogo,"nombre de una institución, no de una persona",,public,generador,RGPD
+centro,direccion,no,catalogo,señuelo: dirección de una institución,,public,generador,RGPD
+centro,localidad,no,catalogo,,,public,generador,RGPD
+centro,provincia,no,catalogo,,,public,generador,RGPD
+centro,telefono,no,catalogo,señuelo: teléfono de una institución,,public,generador,RGPD
+profesional,id_profesional,si,ident_opaco,vincula al profesional,,public,generador,RGPD art. 4.1 (dato personal)
+profesional,nombre,si,ident_profesional,,PERSON,public,generador,RGPD art. 4.1 (dato personal)
+profesional,apellidos,si,ident_profesional,,PERSON,public,generador,RGPD art. 4.1 (dato personal)
+profesional,nro_colegiado,si,ident_profesional,"registro profesional público, pero identifica",,public,generador,RGPD art. 4.1 (dato personal)
+profesional,especialidad,no,catalogo,,,public,generador,RGPD
+profesional,telefono,si,ident_profesional,,PHONE_NUMBER,public,generador,RGPD art. 4.1 (dato personal)
+profesional,id_centro,no,tecnico,,,public,generador,RGPD
+paciente,id_paciente,si,ident_opaco,,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,nombre,si,ident_directo,,PERSON,public,generador,RGPD art. 4.1 (dato personal)
+paciente,primer_apellido,si,ident_directo,,PERSON,public,generador,RGPD art. 4.1 (dato personal)
+paciente,segundo_apellido,si,ident_directo,,PERSON,public,generador,RGPD art. 4.1 (dato personal)
+paciente,fecha_nacimiento,si,cuasi,,DATE_TIME,public,generador,RGPD art. 4.1 (dato personal)
+paciente,sexo,si,cuasi,,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,telefono,si,ident_directo,,PHONE_NUMBER,public,generador,RGPD art. 4.1 (dato personal)
+paciente,correo,si,ident_directo,,EMAIL_ADDRESS,public,generador,RGPD art. 4.1 (dato personal)
+paciente,direccion,si,ident_directo,,LOCATION,public,generador,RGPD art. 4.1 (dato personal)
+paciente,localidad,si,cuasi,,LOCATION,public,generador,RGPD art. 4.1 (dato personal)
+paciente,provincia,si,cuasi,,LOCATION,public,generador,RGPD art. 4.1 (dato personal)
+paciente,codigo_postal,si,cuasi,,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,nacionalidad,si,cuasi,origen nacional,NRP,public,generador,RGPD art. 4.1 (dato personal)
+paciente,estado_civil,si,cuasi,,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,cod_prestador,si,cuasi,prestador o aseguradora,,public,generador,RGPD art. 4.1 (dato personal)
+contacto_emergencia,id_contacto,no,tecnico,,,public,generador,RGPD
+contacto_emergencia,paciente_id,si,ident_opaco,,,public,generador,RGPD art. 4.1 (dato personal)
+contacto_emergencia,nombre_completo,si,ident_directo,tercero (familiar),PERSON,public,generador,RGPD art. 4.1 (dato personal)
+contacto_emergencia,parentesco,si,cuasi,,,public,generador,RGPD art. 4.1 (dato personal)
+contacto_emergencia,telefono,si,ident_directo,tercero,PHONE_NUMBER,public,generador,RGPD art. 4.1 (dato personal)
+contacto_emergencia,documento,si,ident_directo,tercero,ES_NIF,public,generador,RGPD art. 4.1 (dato personal)
+consulta,id_consulta,no,tecnico,,,public,generador,RGPD
+consulta,paciente_id,si,ident_opaco,,,public,generador,RGPD art. 4.1 (dato personal)
+consulta,cod_profesional,si,ident_opaco,,,public,generador,RGPD art. 4.1 (dato personal)
+consulta,centro,no,tecnico,,,public,generador,RGPD
+consulta,fecha_hora,si,cuasi,,DATE_TIME,public,generador,RGPD art. 4.1 (dato personal)
+consulta,motivo,si,sensible,dato de salud,,public,generador,RGPD art. 9 (categoría especial: salud)
+consulta,observaciones,si,sensible,texto libre: dato de salud y datos personales sembrados,PERSON,public,generador,RGPD art. 9 (categoría especial: salud)
+diagnostico,id_diagnostico,no,tecnico,,,public,generador,RGPD
+diagnostico,consulta_id,no,tecnico,,,public,generador,RGPD
+diagnostico,codigo_cie10,si,sensible,,,public,generador,RGPD art. 9 (categoría especial: salud)
+diagnostico,principal,no,tecnico,,,public,generador,RGPD
+receta,id_receta,no,tecnico,,,public,generador,RGPD
+receta,id_consulta,no,tecnico,,,public,generador,RGPD
+receta,medicamento,si,sensible,revela el diagnóstico,,public,generador,RGPD art. 9 (categoría especial: salud)
+receta,dosis,si,sensible,,,public,generador,RGPD art. 9 (categoría especial: salud)
+receta,frecuencia,si,sensible,,,public,generador,RGPD art. 9 (categoría especial: salud)
+receta,fecha_inicio,si,cuasi,,DATE_TIME,public,generador,RGPD art. 4.1 (dato personal)
+receta,fecha_fin,si,cuasi,,DATE_TIME,public,generador,RGPD art. 4.1 (dato personal)
+resultado_lab,id_resultado,no,tecnico,,,public,generador,RGPD
+resultado_lab,consulta,no,tecnico,,,public,generador,RGPD
+resultado_lab,prueba,si,sensible,,,public,generador,RGPD art. 9 (categoría especial: salud)
+resultado_lab,codigo_prueba,no,catalogo,señuelo: código con números,,public,generador,RGPD
+resultado_lab,valor,si,sensible,,,public,generador,RGPD art. 9 (categoría especial: salud)
+resultado_lab,unidad,no,catalogo,,,public,generador,RGPD
+resultado_lab,fecha,si,cuasi,,DATE_TIME,public,generador,RGPD art. 4.1 (dato personal)
+paciente,dni_nie,si,ident_directo,DNI o NIE,ES_NIF,public,generador,RGPD art. 4.1 (dato personal)
+paciente,tipo_documento,si,cuasi,DNI/NIE revela extranjería,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,nss,si,ident_directo,número de la Seguridad Social,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,cip,si,ident_registro,código de la tarjeta sanitaria,,public,generador,RGPD art. 4.1 (dato personal)
+paciente,comunidad_autonoma,si,cuasi,,LOCATION,public,generador,RGPD art. 4.1 (dato personal)

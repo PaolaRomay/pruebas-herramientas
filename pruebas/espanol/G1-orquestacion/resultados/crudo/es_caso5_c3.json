@@ -1,0 +1,38 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "TRUE",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el equipo de pruebas necesita una copia completa de la base de datos (100% de los datos), ya que no especificaste un volumen o filtro particular.",
+    "Asumo que 'sin ver datos reales' implica que los identificadores deben conservarse funcionalmente (seudonimización) para mantener la integridad de las relaciones, pero que la información sensible (nombres, documentos, direcciones, etc.) debe ser enmascarada.",
+    "Asumo que las fechas deben mantenerse coherentes entre sí (desplazar por paciente) para no romper la lógica de historias clínicas.",
+    "Asumo que la edad debe ser generalizada a décadas para proteger la privacidad pero mantener la utilidad estadística."
+  ],
+  "preguntas": [
+    "¿Necesitás que la base de datos de pruebas sea de tamaño completo o preferís extraer un subconjunto específico (ej. solo pacientes de una provincia o de un rango de fechas)?",
+    "¿Deseás que algunos campos de texto libre (como 'observaciones' en consultas) se mantengan intactos para casos de prueba específicos?",
+    "¿Hay alguna política de retención de datos que obligue a eliminar ciertos registros en lugar de anonimizarlos?"
+  ]
+}

@@ -1,0 +1,11 @@
+tabla,columna,apunta_a,declarada,filas,nulos,distintos,huerfanas,se_cumple
+public.profesional,id_centro,public.centro.id_centro,sí,,,,0,sí
+public.contacto_emergencia,paciente_id,public.paciente.id_paciente,sí,,,,0,sí
+public.diagnostico,consulta_id,public.consulta.id_consulta,sí,,,,0,sí
+public.receta,id_consulta,public.consulta.id_consulta,sí,,,,0,sí
+public.paciente,cod_prestador,public.prestador.cod_prestador,no,,,,0,sí
+public.consulta,paciente_id,public.paciente.id_paciente,no,,,,0,sí
+public.consulta,cod_profesional,public.profesional.id_profesional,no,,,,0,sí
+public.consulta,centro,public.centro.id_centro,no,,,,0,sí
+public.diagnostico,codigo_cie10,public.cie10.codigo,no,,,,0,sí
+public.resultado_lab,consulta,public.consulta.id_consulta,no,,,,0,sí

@@ -1,0 +1,34 @@
+{
+  "columnas": [
+    {
+      "columna": "id_contacto",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "paciente_id",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "nombre_completo",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "parentesco",
+      "sensible": true,
+      "entidad": "DEMOGRAFICO"
+    },
+    {
+      "columna": "telefono",
+      "sensible": true,
+      "entidad": "PHONE_EMAIL"
+    },
+    {
+      "columna": "documento",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    }
+  ]
+}

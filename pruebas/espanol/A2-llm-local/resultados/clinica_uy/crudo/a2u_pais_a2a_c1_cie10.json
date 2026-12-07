@@ -1,0 +1,14 @@
+{
+  "columnas": [
+    {
+      "columna": "codigo",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "descripcion",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    }
+  ]
+}

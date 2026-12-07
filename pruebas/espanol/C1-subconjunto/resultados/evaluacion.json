@@ -1,0 +1,745 @@
+{
+  "clinica_uy": {
+    "verdad": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 3167,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {},
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 0.04,
+        "esquema_pre": 0.18,
+        "copia_datos": 0.02,
+        "esquema_post": 0.07,
+        "total": 0.45
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "catalogo": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 273,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 1,
+      "filas_rotas": 162,
+      "filas_de_mas_vs_verdad": {
+        "public.centro": -27,
+        "public.cie10": -48,
+        "public.consulta": -686,
+        "public.diagnostico": -895,
+        "public.prestador": -10,
+        "public.profesional": -120,
+        "public.receta": -379,
+        "public.resultado_lab": -729
+      },
+      "filas_de_menos_vs_verdad": 2894,
+      "segundos": {
+        "seleccion": 0.01,
+        "esquema_pre": 0.27,
+        "copia_datos": 0.02,
+        "esquema_post": 0.1,
+        "total": 0.82
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 162
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "ampliado": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 283,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {
+        "public.centro": -27,
+        "public.cie10": -48,
+        "public.consulta": -686,
+        "public.diagnostico": -895,
+        "public.profesional": -120,
+        "public.receta": -379,
+        "public.resultado_lab": -729
+      },
+      "filas_de_menos_vs_verdad": 2884,
+      "segundos": {
+        "seleccion": 0.01,
+        "esquema_pre": 0.19,
+        "copia_datos": 0.01,
+        "esquema_post": 0.11,
+        "total": 0.49
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "espanol": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 3167,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {},
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 0.05,
+        "esquema_pre": 0.22,
+        "copia_datos": 0.02,
+        "esquema_post": 0.1,
+        "total": 0.57
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "padre_unico": {
+      "pacientes": 2000,
+      "control_en_subconjunto": 410,
+      "filas": 37686,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {
+        "public.centro": 3,
+        "public.consulta": 7795,
+        "public.contacto_emergencia": 1292,
+        "public.diagnostico": 10161,
+        "public.paciente": 1838,
+        "public.receta": 4614,
+        "public.resultado_lab": 8816
+      },
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 1.42,
+        "esquema_pre": 0.21,
+        "copia_datos": 0.08,
+        "esquema_post": 0.1,
+        "total": 2.04
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    }
+  },
+  "clinica_es": {
+    "verdad": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 3499,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {},
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 0.05,
+        "esquema_pre": 0.17,
+        "copia_datos": 0.02,
+        "esquema_post": 0.06,
+        "total": 0.42
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "catalogo": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 276,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 1,
+      "filas_rotas": 162,
+      "filas_de_mas_vs_verdad": {
+        "public.centro": -30,
+        "public.cie10": -48,
+        "public.consulta": -750,
+        "public.diagnostico": -957,
+        "public.prestador": -7,
+        "public.profesional": -120,
+        "public.receta": -437,
+        "public.resultado_lab": -874
+      },
+      "filas_de_menos_vs_verdad": 3223,
+      "segundos": {
+        "seleccion": 0.01,
+        "esquema_pre": 0.21,
+        "copia_datos": 0.01,
+        "esquema_post": 0.07,
+        "total": 0.49
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 162
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "ampliado": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 283,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {
+        "public.centro": -30,
+        "public.cie10": -48,
+        "public.consulta": -750,
+        "public.diagnostico": -957,
+        "public.profesional": -120,
+        "public.receta": -437,
+        "public.resultado_lab": -874
+      },
+      "filas_de_menos_vs_verdad": 3216,
+      "segundos": {
+        "seleccion": 0.01,
+        "esquema_pre": 0.18,
+        "copia_datos": 0.01,
+        "esquema_post": 0.06,
+        "total": 0.4
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "espanol": {
+      "pacientes": 162,
+      "control_en_subconjunto": 0,
+      "filas": 3499,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {},
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 0.05,
+        "esquema_pre": 0.17,
+        "copia_datos": 0.02,
+        "esquema_post": 0.07,
+        "total": 0.46
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "padre_unico": {
+      "pacientes": 2000,
+      "control_en_subconjunto": 410,
+      "filas": 37963,
+      "fk_recreadas": 4,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "filas_de_mas_vs_verdad": {
+        "public.consulta": 7795,
+        "public.contacto_emergencia": 1312,
+        "public.diagnostico": 10243,
+        "public.paciente": 1838,
+        "public.receta": 4403,
+        "public.resultado_lab": 8873
+      },
+      "filas_de_menos_vs_verdad": 0,
+      "segundos": {
+        "seleccion": 1.4,
+        "esquema_pre": 0.2,
+        "copia_datos": 0.07,
+        "esquema_post": 0.11,
+        "total": 2.01
+      },
+      "detalle": [
+        {
+          "relacion": "profesional.id_centro -> centro.id_centro",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "contacto_emergencia.paciente_id -> paciente.id_paciente",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.consulta_id -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "receta.id_consulta -> consulta.id_consulta",
+          "declarada": true,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "paciente.cod_prestador -> prestador.cod_prestador",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.paciente_id -> paciente.id_paciente",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.cod_profesional -> profesional.id_profesional",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "consulta.centro -> centro.id_centro",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "diagnostico.codigo_cie10 -> cie10.codigo",
+          "declarada": false,
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "resultado_lab.consulta -> consulta.id_consulta",
+          "declarada": false,
+          "filas_rotas": 0
+        }
+      ]
+    }
+  }
+}

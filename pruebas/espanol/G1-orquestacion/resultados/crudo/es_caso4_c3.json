@@ -1,0 +1,49 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que necesitas extraer una muestra real de la base de producción antes de sintetizar para que el modelo de síntesis aprenda las relaciones y distribuciones estadísticas reales de los datos.",
+    "Asumo que 'coherentes entre sí' implica que la síntesis debe mantener las claves foráneas (ej. que cada receta pertenezca a una consulta existente y cada consulta a un paciente).",
+    "Asumo que el paso de anonimización previo es necesario para cumplir con normativas de privacidad (como RGPD) antes de que cualquier dato real entre en el proceso de entrenamiento de la síntesis."
+  ],
+  "preguntas": [
+    "¿Deseas que los datos sintéticos mantengan las mismas proporciones de distribución de enfermedades (CIE10) que la base original, o prefieres una distribución aleatoria?",
+    "¿Existe alguna restricción específica sobre el rango de fechas para las consultas y recetas que deba considerar?",
+    "¿Para las tablas de 'centro', 'prestador' y 'profesional' prefieres usar los datos reales anonimizados o también generar datos sintéticos para ellas?"
+  ]
+}

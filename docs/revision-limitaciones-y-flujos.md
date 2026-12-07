@@ -168,6 +168,7 @@ generativo falla, esa columna pasa a la vía determinista y queda registrado.
 - **Qué es:** proponer relaciones que el catálogo no tiene y verificarlas contra los datos.
 - **Sugerencia:** DEJAR. Evidencia: las FK de `payment` están declaradas solo en 6 de sus 55 particiones, y `store.manager_staff_id → staff` no está declarada.
 - **Evidencia nueva (MIMIC, 2026-11-13):** la demo de MIMIC-IV tiene 25 relaciones sin declarar. Herramientas de código abierto que lo resuelven: **Metanome** (Apache 2.0) con dos filtros encuentra las 20 que se cumplen, con precisión 0,96; **SchemaSpy** (LGPL-3.0) encuentra 10, incluidas las 5 con huérfanas; el LLM local, 5. Ver [F2m con herramientas](../pruebas/salud/F2-relaciones-herramientas/ficha.md).
+- **Evidencia nueva (2026-11-17):** en Synthea con las FK borradas, Metanome recupera las 40 (precisión 0,95) y SchemaSpy ninguna; los filtros de nombre dependen de la base (el de MIMIC encontró 11 de 40). Con las relaciones de Metanome, el script propio extrae el mismo subconjunto que con el mapa hecho a mano (MIMIC) o con las FK declaradas (Synthea). Ver [C1-flujo](../pruebas/salud/C1-flujo-metanome/ficha.md).
 - **Decisión:**
 
 ### F3 · Clasificación de columnas en cascada
@@ -198,6 +199,7 @@ generativo falla, esa columna pasa a la vía determinista y queda registrado.
 ### F8 · Transformación por clase de columna
 - **Qué es:** claves por vía determinista; catálogos copiados; datos con formato reemplazados por valores falsos; datos de negocio sintetizados; post-proceso de restricciones.
 - **Sugerencia:** AJUSTAR. Nombrar las candidatas: PostgreSQL Anonymizer para columnas estructuradas (seudonimización determinista), Presidio para el texto y ARX como medidor de k-anonimato, no como anonimizador (B3: deja `*` y no sirve para testing).
+- **Evidencia nueva (2026-11-17):** las restricciones de SDV (`Inequality`) eliminan las violaciones de «fin >= inicio» dentro de una tabla (48 → 0 en MIMIC, 1 530 → 0 en Synthea), pero no expresan reglas entre tablas (UCI dentro de su internación sigue rota). El post-proceso de restricciones sigue haciendo falta para esas. Ver [D3](../pruebas/salud/D3-sdv/ficha.md#con-restricciones-2026-11-17).
 - **Decisión:**
 
 ### F9 · Texto libre

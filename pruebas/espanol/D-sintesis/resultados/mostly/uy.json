@@ -1,0 +1,63 @@
+{
+  "entrenar": {
+    "segundos": 73.3,
+    "memoria_max_mb": 6574,
+    "max_minutos_por_tabla": 5,
+    "accuracy_global": 0.750842825,
+    "metricas_por_tabla": {
+      "paciente": {
+        "accuracy": 0.6099017,
+        "coherencia": null,
+        "dcr_share": 0.8,
+        "discriminador_auc": 1.0
+      },
+      "consulta": {
+        "accuracy": 0.674487,
+        "coherencia": 0.8189356,
+        "dcr_share": 0.555,
+        "discriminador_auc": 0.512
+      },
+      "diagnostico": {
+        "accuracy": 0.9330344,
+        "coherencia": 0.95909,
+        "dcr_share": 0.512,
+        "discriminador_auc": 0.54
+      },
+      "receta": {
+        "accuracy": 0.7859482,
+        "coherencia": 0.925782,
+        "dcr_share": 0.557,
+        "discriminador_auc": 0.528
+      }
+    },
+    "filas_entrada": {
+      "paciente": 162,
+      "consulta": 686,
+      "diagnostico": 895,
+      "receta": 379
+    },
+    "entorno": {
+      "equipo": "arm64, macOS 26.6.2",
+      "python": "3.12.0",
+      "paquetes": {
+        "mostlyai": "6.1.4",
+        "mostlyai-engine": "2.7.0",
+        "torch": "2.13.0",
+        "pandas": "3.0.6",
+        "numpy": "2.5.3"
+      }
+    },
+    "registrado": "2026-12-07 01:19:15"
+  },
+  "generar_162": {
+    "segundos": 13.1,
+    "memoria_max_mb": 3647,
+    "filas": {
+      "paciente": 162,
+      "consulta": 718,
+      "receta": 370,
+      "diagnostico": 907
+    },
+    "registrado": "2026-12-07 01:19:28"
+  }
+}

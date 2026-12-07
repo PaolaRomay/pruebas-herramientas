@@ -123,6 +123,9 @@ De 2 a 14 s por candidata en total: calidad 0,6 a 9 s; Anonymeter y DCR 0,1 a 2,
 
 ## Limitaciones
 
+- **SDV con restricciones (2026-11-17)** está en la lista de candidatas de `e3_salud.py` (F1 la usa), pero E3 **no
+  se volvió a correr**: los resultados de esta ficha no la incluyen. Volver a correr E3 cambiaría por azar las cifras
+  de Anonymeter ya documentadas de las demás candidatas.
 - Anonymeter es aleatorio (linkability e inference no fijan semilla): de una corrida a otra los riesgos cambian
   algunos centésimos (por ejemplo, inference de B1 en MIMIC dio 0,63, 0,69, 0,57 y 0,75 en cuatro corridas). Se
   informa la última.

@@ -1,0 +1,24 @@
+{
+  "columnas": [
+    {
+      "columna": "id_diagnostico",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "consulta_id",
+      "sensible": false,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "codigo_cie10",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "principal",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    }
+  ]
+}

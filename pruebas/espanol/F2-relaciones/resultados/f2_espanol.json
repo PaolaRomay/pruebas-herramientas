@@ -1,0 +1,228 @@
+{
+  "clinica_uy": {
+    "schemaspy_declaradas_leidas": 4,
+    "tiempos": {
+      "exportar": 1.2,
+      "binder_con_docker": 4.4,
+      "perfilar_y_filtrar": 0.1
+    },
+    "variantes": [
+      {
+        "variante": "SchemaSpy (implícitas)",
+        "propuestas": 1,
+        "declaradas": "0 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave",
+        "propuestas": 72,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 62,
+        "ejemplos_fuera": [
+          "centro.id_centro -> consulta.id_consulta",
+          "centro.id_centro -> contacto_emergencia.id_contacto",
+          "centro.id_centro -> diagnostico.id_diagnostico",
+          "centro.id_centro -> paciente.id_paciente",
+          "centro.id_centro -> profesional.id_profesional",
+          "centro.id_centro -> receta.id_receta",
+          "centro.id_centro -> resultado_lab.id_resultado",
+          "consulta.centro -> consulta.id_consulta"
+        ],
+        "precision": 0.14
+      },
+      {
+        "variante": "Metanome + nombre",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + nombre_tabla",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + ampliado",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave + espanol",
+        "propuestas": 10,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave + (ampliado o espanol)",
+        "propuestas": 10,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      }
+    ]
+  },
+  "clinica_es": {
+    "schemaspy_declaradas_leidas": 4,
+    "tiempos": {
+      "exportar": 2.0,
+      "binder_con_docker": 3.5,
+      "perfilar_y_filtrar": 0.1
+    },
+    "variantes": [
+      {
+        "variante": "SchemaSpy (implícitas)",
+        "propuestas": 1,
+        "declaradas": "0 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave",
+        "propuestas": 72,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 62,
+        "ejemplos_fuera": [
+          "centro.id_centro -> consulta.id_consulta",
+          "centro.id_centro -> contacto_emergencia.id_contacto",
+          "centro.id_centro -> diagnostico.id_diagnostico",
+          "centro.id_centro -> paciente.id_paciente",
+          "centro.id_centro -> profesional.id_profesional",
+          "centro.id_centro -> receta.id_receta",
+          "centro.id_centro -> resultado_lab.id_resultado",
+          "consulta.centro -> consulta.id_consulta"
+        ],
+        "precision": 0.14
+      },
+      {
+        "variante": "Metanome + nombre",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + nombre_tabla",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + ampliado",
+        "propuestas": 3,
+        "declaradas": "2 de 4",
+        "no_declaradas": "1 de 6",
+        "no_declaradas_faltan": [
+          "consulta.centro -> centro.id_centro",
+          "consulta.cod_profesional -> profesional.id_profesional",
+          "consulta.paciente_id -> paciente.id_paciente",
+          "diagnostico.codigo_cie10 -> cie10.codigo",
+          "resultado_lab.consulta -> consulta.id_consulta"
+        ],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave + espanol",
+        "propuestas": 10,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      },
+      {
+        "variante": "Metanome + clave + (ampliado o espanol)",
+        "propuestas": 10,
+        "declaradas": "4 de 4",
+        "no_declaradas": "6 de 6",
+        "no_declaradas_faltan": [],
+        "fuera_de_la_verdad": 0,
+        "ejemplos_fuera": [],
+        "precision": 1.0
+      }
+    ]
+  }
+}

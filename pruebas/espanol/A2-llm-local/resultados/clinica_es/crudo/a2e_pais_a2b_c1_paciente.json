@@ -1,0 +1,104 @@
+{
+  "columnas": [
+    {
+      "columna": "id_paciente",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "nombre",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "primer_apellido",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "segundo_apellido",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "fecha_nacimiento",
+      "sensible": true,
+      "entidad": "DATE_TIME"
+    },
+    {
+      "columna": "sexo",
+      "sensible": true,
+      "entidad": "DEMOGRAFICO"
+    },
+    {
+      "columna": "telefono",
+      "sensible": true,
+      "entidad": "PHONE_NUMBER"
+    },
+    {
+      "columna": "correo",
+      "sensible": true,
+      "entidad": "EMAIL_ADDRESS"
+    },
+    {
+      "columna": "direccion",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "localidad",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "provincia",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "codigo_postal",
+      "sensible": true,
+      "entidad": "LOCATION"
+    },
+    {
+      "columna": "nacionalidad",
+      "sensible": true,
+      "entidad": "DEMOGRAFICO"
+    },
+    {
+      "columna": "estado_civil",
+      "sensible": true,
+      "entidad": "DEMOGRAFICO"
+    },
+    {
+      "columna": "cod_prestador",
+      "sensible": true,
+      "entidad": "DEMOGRAFICO"
+    },
+    {
+      "columna": "dni_nie",
+      "sensible": true,
+      "entidad": "DOCUMENTO_IDENTIDAD"
+    },
+    {
+      "columna": "tipo_documento",
+      "sensible": true,
+      "entidad": "DOCUMENTO_IDENTIDAD"
+    },
+    {
+      "columna": "nss",
+      "sensible": true,
+      "entidad": "SEGURIDAD_SOCIAL"
+    },
+    {
+      "columna": "cip",
+      "sensible": true,
+      "entidad": "SEGURIDAD_SOCIAL"
+    },
+    {
+      "columna": "comunidad_autonoma",
+      "sensible": true,
+      "entidad": "LOCATION"
+    }
+  ]
+}

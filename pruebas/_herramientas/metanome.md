@@ -39,6 +39,17 @@
   que se cumplen, 50 de 51 FK declaradas, precisión 0,96**, y 2 relaciones reales que no estaban mapeadas (P).
 - No ve las 5 relaciones con filas huérfanas: busca inclusiones exactas (P).
 
+## Lo que mostró la segunda ronda (2026-11-17: Synthea y flujo completo)
+
+- **Synthea (F2s):** 3 111 IND en 13 s; con «padre único» pasan las 40 de 40 FK. El filtro de nombre de MIMIC solo
+  deja 11 de 40 (las FK de Synthea se llaman `patient → patients.id`); con un filtro ampliado (la hija nombra a la
+  tabla padre) **40 de 40, precisión 0,95**. Encontró además una relación real no declarada
+  (`placeofservice → organizations.id`) (P).
+- **Flujo completo (C1-flujo):** las relaciones de Metanome, pasadas al script propio de subconjuntos, dan
+  **exactamente el mismo subconjunto** que el mapa hecho a mano (MIMIC) y que las FK declaradas (Synthea sin FK), con
+  0 relaciones rotas. Descubrir lleva 14 s (MIMIC) y 30 s (Synthea), contando exportar y perfilar (P).
+- Script general reutilizable: `pruebas/salud/F2-relaciones-herramientas/metanome_relaciones.py`.
+
 ## Cómo se corre (y problemas)
 
 ```bash

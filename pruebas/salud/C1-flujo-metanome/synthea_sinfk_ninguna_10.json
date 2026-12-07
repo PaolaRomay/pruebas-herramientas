@@ -1,0 +1,10 @@
+{
+  "prueba": "C1s-flujo (ninguna)",
+  "origen": "synthea_sin_fk",
+  "destino": "synthea_flujo_ninguna_10",
+  "salida": "resultados/synthea_sinfk_ninguna_10",
+  "ancla": { "tabla": "synthea.patients", "filtro": "hashtext('c1' || id::text) % 10 = 0 and not (hashtext('control' || id::text) % 5 = 0)" },
+  "control": "hashtext('control' || id::text) % 5 = 0",
+  "copiar_enteras": [],
+  "relaciones_csv": null
+}

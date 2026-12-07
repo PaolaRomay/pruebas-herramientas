@@ -1,0 +1,38 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "id_paciente IN (SELECT p.id_paciente FROM public.paciente p JOIN public.diagnostico d ON d.consulta_id IN (SELECT c.id_consulta FROM public.consulta c WHERE c.paciente_id = p.id_paciente) JOIN public.cie10 ci ON ci.codigo = d.codigo_cie10 WHERE ci.descripcion LIKE '%diabetes%')",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que la relación entre pacientes y diagnósticos es indirecta a través de la tabla 'consulta', por lo que el filtro SQL debe navegar por 'paciente' -> 'consulta' -> 'diagnostico' -> 'cie10'.",
+    "Asumo que quieres extraer el 100% de los pacientes que cumplen la condición de diabetes.",
+    "Asumo que, al ser una base de datos de producción para pruebas, es necesario aplicar anonimización sobre los datos sensibles detectados antes de entregar la base.",
+    "Asumo que la búsqueda de diabetes en la tabla 'cie10' debe hacerse por el campo 'descripcion' usando un patrón de búsqueda ('%diabetes%')."
+  ],
+  "preguntas": [
+    "¿Deseas que los datos de los pacientes que tienen diabetes se anonimicen completamente o prefieres mantener algunos datos reales para validación?",
+    "¿El filtro de diabetes debe incluir solo diagnósticos 'principales' o todos los diagnósticos asociados a las consultas?",
+    "¿Hay algún rango de fechas específico en el que quieras que se encuentren estas consultas de diabetes?"
+  ]
+}

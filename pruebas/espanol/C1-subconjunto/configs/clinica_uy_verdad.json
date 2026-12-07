@@ -1,0 +1,13 @@
+{
+  "prueba": "C1u (verdad)",
+  "origen": "clinica_uy",
+  "destino": "clinica_uy_c1_verdad",
+  "salida": "../resultados/clinica_uy_verdad",
+  "ancla": {
+    "tabla": "public.paciente",
+    "filtro": "hashtext('c1' || id_paciente::text) % 10 = 0 and not (hashtext('control' || id_paciente::text) % 5 = 0)"
+  },
+  "control": "hashtext('control' || id_paciente::text) % 5 = 0",
+  "copiar_enteras": [],
+  "relaciones_csv": "pruebas/espanol/C1-subconjunto/relaciones/clinica_uy/relaciones_verdad.csv"
+}

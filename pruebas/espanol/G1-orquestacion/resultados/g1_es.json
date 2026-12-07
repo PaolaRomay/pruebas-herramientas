@@ -1,0 +1,348 @@
+{
+  "modelo": "gemma4:12b-it-qat",
+  "temperatura": 0.7,
+  "casos": {
+    "1": {
+      "nombre": "detectar",
+      "pedido": "¿Qué columnas de esta base tienen datos personales o datos de salud? Lístalas con el tipo de dato de cada una.",
+      "corridas": [
+        {
+          "corrida": 1,
+          "segundos": 15.6,
+          "herramientas": [
+            "detectar"
+          ],
+          "supuestos": 2,
+          "preguntas": 2,
+          "bien": true
+        },
+        {
+          "corrida": 2,
+          "segundos": 12.6,
+          "herramientas": [
+            "detectar"
+          ],
+          "supuestos": 2,
+          "preguntas": 2,
+          "bien": true
+        },
+        {
+          "corrida": 3,
+          "segundos": 14.2,
+          "herramientas": [
+            "detectar"
+          ],
+          "supuestos": 2,
+          "preguntas": 2,
+          "bien": true
+        }
+      ],
+      "bien": 3,
+      "mismo_plan_en_las_3": true
+    },
+    "2": {
+      "nombre": "anonimizar",
+      "pedido": "Anonimiza los DNI, los nombres y las fechas de los pacientes. Las fechas de cada paciente deben seguir siendo coherentes entre sí (una receta no puede terminar antes de empezar) y la base debe seguir cargando sin errores.",
+      "corridas": [
+        {
+          "corrida": 1,
+          "segundos": 30.8,
+          "herramientas": [
+            "detectar",
+            "anonimizar"
+          ],
+          "supuestos": 4,
+          "preguntas": 3,
+          "parametros": {
+            "identificadores": "seudonimizar",
+            "fechas": "desplazar_por_paciente",
+            "edad": "sin_cambios",
+            "texto_libre": "sin_cambios"
+          },
+          "bien": true,
+          "enmascara_texto_libre": false
+        },
+        {
+          "corrida": 2,
+          "segundos": 27.8,
+          "herramientas": [
+            "detectar",
+            "anonimizar"
+          ],
+          "supuestos": 4,
+          "preguntas": 3,
+          "parametros": {
+            "identificadores": "seudonimizar",
+            "fechas": "desplazar_por_paciente",
+            "edad": "sin_cambios",
+            "texto_libre": "sin_cambios"
+          },
+          "bien": true,
+          "enmascara_texto_libre": false
+        },
+        {
+          "corrida": 3,
+          "segundos": 30.3,
+          "herramientas": [
+            "detectar",
+            "anonimizar"
+          ],
+          "supuestos": 4,
+          "preguntas": 3,
+          "parametros": {
+            "identificadores": "seudonimizar",
+            "fechas": "desplazar_por_paciente",
+            "edad": "sin_cambios",
+            "texto_libre": "sin_cambios"
+          },
+          "bien": true,
+          "enmascara_texto_libre": false
+        }
+      ],
+      "bien": 3,
+      "mismo_plan_en_las_3": true
+    },
+    "3": {
+      "nombre": "subconjunto",
+      "pedido": "Sácame un subconjunto con los pacientes que tienen diabetes y todo lo que dependa de ellos (consultas, diagnósticos, recetas, resultados de laboratorio), sin romper las claves.",
+      "corridas": [
+        {
+          "corrida": 1,
+          "segundos": 32.5,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "subconjunto": {
+            "ancla": "public.paciente",
+            "filtro_sql": "EXISTS (SELECT 1 FROM public.diagnostico d JOIN public.consulta c ON d.consulta_id = c.id_consulta JOIN public.cie10 ci ON d.codigo_cie10 = ci.codigo WHERE c.paciente_id = public.paciente.id_paciente AND ci.descripcion LIKE '%diabetes%')",
+            "porcentaje": 100,
+            "filtro_corre": true,
+            "pacientes": 0,
+            "verdad": 336,
+            "aciertos": 0,
+            "de_mas": 0,
+            "extraccion_c1": "error: te\"\nLINE 1: ... d.codigo_cie10 = ci.codigo WHERE c.paciente_id = public.pac...\n                                                             ^\nHINT:  Perhaps you meant to reference the table alias \"x\"."
+          },
+          "bien": false
+        },
+        {
+          "corrida": 2,
+          "segundos": 34.9,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar"
+          ],
+          "supuestos": 4,
+          "preguntas": 3,
+          "subconjunto": {
+            "ancla": "public.paciente",
+            "filtro_sql": "id_paciente IN (SELECT p.id_paciente FROM public.paciente p JOIN public.diagnostico d ON d.consulta_id IN (SELECT c.id_consulta FROM public.consulta c WHERE c.paciente_id = p.id_paciente) JOIN public.cie10 ci ON ci.codigo = d.codigo_cie10 WHERE ci.descripcion LIKE '%diabetes%')",
+            "porcentaje": 100,
+            "filtro_corre": true,
+            "pacientes": 0,
+            "verdad": 336,
+            "aciertos": 0,
+            "de_mas": 0,
+            "extraccion_c1": "ok, carga con todas las FK"
+          },
+          "bien": false
+        },
+        {
+          "corrida": 3,
+          "segundos": 34.1,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "subconjunto": {
+            "ancla": "public.paciente",
+            "filtro_sql": "id_paciente IN (SELECT p.id_paciente FROM public.paciente p JOIN public.diagnostico d ON d.consulta_id IN (SELECT c.id_consulta FROM public.consulta c WHERE c.paciente_id = p.id_paciente) JOIN public.cie10 ci ON ci.codigo = d.codigo_cie10 WHERE ci.descripcion LIKE '%diabetes%')",
+            "porcentaje": 100,
+            "filtro_corre": true,
+            "pacientes": 0,
+            "verdad": 336,
+            "aciertos": 0,
+            "de_mas": 0,
+            "extraccion_c1": "ok, carga con todas las FK"
+          },
+          "bien": false
+        }
+      ],
+      "bien": 0,
+      "mismo_plan_en_las_3": true
+    },
+    "4": {
+      "nombre": "sintetizar",
+      "pedido": "Genera una base sintética con el mismo esquema y unos 200 pacientes, con consultas, diagnósticos y recetas coherentes entre sí.",
+      "corridas": [
+        {
+          "corrida": 1,
+          "segundos": 34.0,
+          "herramientas": [
+            "subconjunto",
+            "anonimizar",
+            "sintetizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "parametros": {
+            "tablas": [
+              "public.paciente",
+              "public.consulta",
+              "public.diagnostico",
+              "public.receta"
+            ],
+            "pacientes": 200
+          },
+          "bien": true
+        },
+        {
+          "corrida": 2,
+          "segundos": 34.6,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar",
+            "sintetizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "parametros": {
+            "tablas": [
+              "public.paciente",
+              "public.consulta",
+              "public.diagnostico",
+              "public.receta"
+            ],
+            "pacientes": 200
+          },
+          "bien": true
+        },
+        {
+          "corrida": 3,
+          "segundos": 34.5,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar",
+            "sintetizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "parametros": {
+            "tablas": [
+              "public.paciente",
+              "public.consulta",
+              "public.diagnostico",
+              "public.receta"
+            ],
+            "pacientes": 200
+          },
+          "bien": true
+        }
+      ],
+      "bien": 3,
+      "mismo_plan_en_las_3": false
+    },
+    "5": {
+      "nombre": "ambiguo",
+      "pedido": "Prepárame una copia de la base para que el equipo de pruebas la use sin ver datos reales.",
+      "corridas": [
+        {
+          "corrida": 1,
+          "segundos": 33.8,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar"
+          ],
+          "supuestos": 5,
+          "preguntas": 3,
+          "parametros": [
+            {
+              "tablas": [
+                "todas"
+              ]
+            },
+            {
+              "ancla": "public.paciente",
+              "filtro_sql": "1=1",
+              "porcentaje": 100
+            },
+            {
+              "identificadores": "seudonimizar",
+              "fechas": "desplazar_por_paciente",
+              "edad": "decada",
+              "texto_libre": "enmascarar"
+            }
+          ],
+          "bien": true
+        },
+        {
+          "corrida": 2,
+          "segundos": 25.5,
+          "herramientas": [
+            "detectar",
+            "anonimizar"
+          ],
+          "supuestos": 3,
+          "preguntas": 3,
+          "parametros": [
+            {
+              "tablas": [
+                "todas"
+              ]
+            },
+            {
+              "identificadores": "seudonimizar",
+              "fechas": "desplazar_por_paciente",
+              "edad": "ruido",
+              "texto_libre": "enmascarar"
+            }
+          ],
+          "bien": true
+        },
+        {
+          "corrida": 3,
+          "segundos": 30.2,
+          "herramientas": [
+            "detectar",
+            "subconjunto",
+            "anonimizar"
+          ],
+          "supuestos": 4,
+          "preguntas": 3,
+          "parametros": [
+            {
+              "tablas": [
+                "todas"
+              ]
+            },
+            {
+              "ancla": "public.paciente",
+              "filtro_sql": "TRUE",
+              "porcentaje": 100
+            },
+            {
+              "identificadores": "seudonimizar",
+              "fechas": "desplazar_por_paciente",
+              "edad": "decada",
+              "texto_libre": "enmascarar"
+            }
+          ],
+          "bien": true
+        }
+      ],
+      "bien": 3,
+      "mismo_plan_en_las_3": false
+    }
+  }
+}

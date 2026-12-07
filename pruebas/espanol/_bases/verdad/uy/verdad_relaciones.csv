@@ -1,0 +1,11 @@
+tabla,columna,apunta_a,declarada
+profesional,id_centro,centro.id_centro,si
+contacto_emergencia,paciente_id,paciente.id_paciente,si
+diagnostico,consulta_id,consulta.id_consulta,si
+receta,id_consulta,consulta.id_consulta,si
+paciente,cod_prestador,prestador.cod_prestador,no
+consulta,paciente_id,paciente.id_paciente,no
+consulta,cod_profesional,profesional.id_profesional,no
+consulta,centro,centro.id_centro,no
+diagnostico,codigo_cie10,cie10.codigo,no
+resultado_lab,consulta,consulta.id_consulta,no

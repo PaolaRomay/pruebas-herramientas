@@ -1,0 +1,37 @@
+-- Diccionario en español para anon.detect('es_ES'): traducción, entrada por entrada, del diccionario en_US de
+-- PostgreSQL Anonymizer (78 nombres en 32 categorías), con las formas habituales en español. No se agregaron
+-- categorías que el diccionario en inglés no tiene (por ejemplo, documento nacional de identidad).
+delete from anon.identifier where lang = 'es_ES';
+insert into anon.identifier (lang, attname, fk_identifiers_category) values
+ ('es_ES','cuenta','account_id'),('es_ES','codigo_cliente','account_id'),('es_ES','id_cliente','account_id'),
+ ('es_ES','cliente_id','account_id'),('es_ES','identificador','account_id'),('es_ES','usuario','account_id'),
+ ('es_ES','nombre_usuario','account_id'),('es_ES','codigo_proveedor','account_id'),
+ ('es_ES','edad','age'),
+ ('es_ES','nacimiento','birth_date'),('es_ES','fecha_nacimiento','birth_date'),('es_ES','cumpleanos','birth_date'),
+ ('es_ES','ciudad','city'),('es_ES','localidad','city'),
+ ('es_ES','tratamiento','civility'),
+ ('es_ES','empresa','company_name'),
+ ('es_ES','pais','country'),
+ ('es_ES','tarjeta','creditcard'),('es_ES','tarjeta_credito','creditcard'),
+ ('es_ES','correo','email'),('es_ES','email','email'),('es_ES','correo_electronico','email'),
+ ('es_ES','fax','fax_number'),
+ ('es_ES','nombre','firstname'),('es_ES','primer_nombre','firstname'),('es_ES','nombre_pila','firstname'),
+ ('es_ES','genero','gender'),('es_ES','sexo','gender'),
+ ('es_ES','seguro','health_plan_id'),('es_ES','id_seguro','health_plan_id'),
+ ('es_ES','iban','iban'),
+ ('es_ES','direccion_ip','ip_address'),('es_ES','ip','ip_address'),
+ ('es_ES','profesion','job'),('es_ES','ocupacion','job'),
+ ('es_ES','idioma','lang'),('es_ES','lengua','lang'),
+ ('es_ES','matricula','licence_plate'),
+ ('es_ES','direccion_mac','mac_address'),
+ ('es_ES','historia_clinica','medical_record_id'),('es_ES','id_paciente','medical_record_id'),
+ ('es_ES','paciente_id','medical_record_id'),
+ ('es_ES','apellido','name'),('es_ES','apellidos','name'),('es_ES','nombre_completo','name'),
+ ('es_ES','contrasena','password'),('es_ES','clave','password'),
+ ('es_ES','telefono','phone_number'),('es_ES','movil','phone_number'),('es_ES','celular','phone_number'),
+ ('es_ES','telefono_movil','phone_number'),('es_ES','telefono_personal','phone_number'),
+ ('es_ES','seguridad_social','social_security_id'),('es_ES','nss','social_security_id'),
+ ('es_ES','direccion','street_address'),('es_ES','domicilio','street_address'),
+ ('es_ES','url','url'),
+ ('es_ES','nif','vat'),('es_ES','cif','vat'),
+ ('es_ES','codigo_postal','zipcode'),('es_ES','cp','zipcode');

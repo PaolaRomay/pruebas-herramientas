@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el usuario desea un inventario completo de todas las tablas del esquema 'public' para identificar cualquier columna que pueda contener información sensible (PII - Personally Identifiable Information) o datos clínicos.",
+    "Asumo que, aunque el usuario pide el 'tipo de dato', la herramienta 'detectar' es la encargada de la clasificación lógica; la descripción técnica del tipo de dato (ej. VARCHAR, INT) se extraerá del esquema del sistema durante este proceso."
+  ],
+  "preguntas": [
+    "¿Deseas que el plan incluya también la clasificación de las columnas por nivel de criticidad (ej. Alta para datos de salud, Media para datos personales)?",
+    "¿Necesitas que el resultado se exporte a algún formato específico o que se aplique alguna acción de anonimización inmediatamente después de la detección?"
+  ]
+}

@@ -52,16 +52,40 @@ pruebas de «F2» corresponden a la funcionalidad F2 del sistema (relaciones no 
 | A5m / A5s | `anon.detect` (PostgreSQL Anonymizer) | Detectar | Hecha (2026-11-09) | [ficha](salud/A5-anon-detect/ficha.md) |
 | A6m / A6s | LLM local + Presidio combinados | Detectar | Hecha (2026-11-08) | [ficha](salud/A6-llm-presidio/ficha.md) |
 | C1m / C1s | Script propio de subconjuntos (tablas sin PK, relaciones no declaradas, pacientes de control) | Extraer subconjuntos | Hecha (2026-11-09) | [ficha](salud/C1-subconjunto/ficha.md) |
+| C1m / C1s-flujo | Flujo completo: **Metanome** propone las relaciones y el script propio extrae (MIMIC y Synthea sin FK) | Entender el esquema + Extraer subconjuntos | Hecha (2026-11-17) | [ficha](salud/C1-flujo-metanome/ficha.md) |
 | B1m / B1s | PostgreSQL Anonymizer (funciones nativas y propias) | Anonimizar | Hecha (2026-11-09) | [ficha](salud/B1-anon/ficha.md) |
 | B3m / B3s | ARX como medidor de riesgo del registro «paciente» | Anonimizar | Hecha (2026-11-09) | [ficha](salud/B3-arx/ficha.md) |
 | D2m / D2s | MOSTLY AI (escalones de 47 a 10 000 pacientes) | Sintetizar | Hecha (2026-11-12) | [ficha](salud/D2-mostlyai/ficha.md) |
-| D3m / D3s | SDV (HMA) con 3, 4 y 5 tablas | Sintetizar | Hecha (2026-11-12) | [ficha](salud/D3-sdv/ficha.md) |
+| D3m / D3s | SDV (HMA) con 3, 4 y 5 tablas; con restricciones `fin >= inicio` (2026-11-17) | Sintetizar | Hecha (2026-11-12 y 2026-11-17) | [ficha](salud/D3-sdv/ficha.md) |
 | E3m / E3s | Evaluador propio adaptado a salud | Validar | Hecha (2026-11-12) | [ficha](salud/E3-evaluador/ficha.md) |
 | E4m / E4s | SyntheRela | Validar | Hecha (2026-11-12) | [ficha](salud/E4-syntherela/ficha.md) |
 | F1m / F1s | Consultas de referencia (utilidad) | Utilidad | Hecha (2026-11-12) | [ficha](salud/F1-utilidad/ficha.md) |
 | F2m / F2s | LLM local propone relaciones | Entender el esquema | Hecha (2026-11-12) | [ficha](salud/F2-relaciones-llm/ficha.md) |
-| F2m | **SchemaSpy** y **Metanome** (BINDER, SPIDER) descubren relaciones no declaradas | Entender el esquema | Hecha (2026-11-13) | [ficha](salud/F2-relaciones-herramientas/ficha.md) |
+| F2m / F2s | **SchemaSpy** y **Metanome** (BINDER, SPIDER) descubren relaciones no declaradas (MIMIC; Synthea el 2026-11-17) | Entender el esquema | Hecha (2026-11-13 y 2026-11-17) | [ficha](salud/F2-relaciones-herramientas/ficha.md) |
 | G1m | Orquestación con el LLM local | Orquestar | Hecha (2026-11-12) | [ficha](salud/G1-orquestacion/ficha.md) |
+
+## Pruebas con datos en español (Uruguay y España)
+
+Sobre dos bases de una clínica generadas por nosotros, con formatos y normativa de cada país (`clinica_uy`,
+`clinica_es`; 2 000 pacientes cada una) y el corpus MEDDOCAN para texto libre ([bases](espanol/_bases/clinica.md)).
+Sufijo **u** = Uruguay, **e** = España, **t** = texto. Resumen y tabla «inglés contra español» en
+[espanol/README.md](espanol/README.md).
+
+| ID | Herramienta | Función | Estado | Ficha |
+|---|---|---|---|---|
+| Etapa 0 | Bases `clinica_uy`, `clinica_es` y MEDDOCAN, con verdad congelada | — | Hecha (2026-12-05) | [ficha](espanol/_bases/clinica.md) |
+| A1u / A1e | Presidio en español, con reconocedor de cédula y teléfonos UY / ES | Detectar | Hecha (2026-12-05) | [ficha](espanol/A1-presidio/ficha.md) |
+| A2u / A2e | LLM local con política genérica y con la ley del país | Detectar | Hecha (2026-12-05) | [ficha](espanol/A2-llm-local/ficha.md) |
+| A4u / A4e | GLiNER2 con etiquetas en inglés y en español | Detectar | Hecha (2026-12-05) | [ficha](espanol/A4-gliner2/ficha.md) |
+| A5u / A5e | `anon.detect` con diccionario propio en español | Detectar | Hecha (2026-12-05) | [ficha](espanol/A5-anon-detect/ficha.md) |
+| A6u / A6e | LLM + Presidio combinados | Detectar | Hecha (2026-12-05) | [ficha](espanol/A6-llm-presidio/ficha.md) |
+| A1t / A4t / A2t | Presidio, GLiNER2 y LLM en texto libre (MEDDOCAN y observaciones) | Detectar | Hecha (2026-12-06) | [ficha](espanol/AT-texto-libre/ficha.md) |
+| F2u / F2e | Metanome y SchemaSpy: relaciones no declaradas con nombres en español | Entender el esquema | Hecha (2026-12-06) | [ficha](espanol/F2-relaciones/ficha.md) |
+| C1u / C1e | Flujo Metanome → filtro → subconjunto con nombres en español | Extraer un subconjunto | Hecha (2026-12-06) | [ficha](espanol/C1-subconjunto/ficha.md) |
+| B1u / B1e | PostgreSQL Anonymizer con funciones nativas y propias en español (columnas y texto libre) | Anonimizar | Hecha (2026-12-07) | [ficha](espanol/B1-anon/ficha.md) |
+| D2u / D2e, D3u / D3e | MOSTLY AI y SDV (con y sin restricción) entrenados con datos en español | Sintetizar | Hecha (2026-12-07) | [ficha](espanol/D-sintesis/ficha.md) |
+| E3u / E3e, F1u / F1e | Evaluador propio y consultas de negocio sobre las salidas de B1 y D2 / D3 | Validar / Utilidad | Hecha (2026-12-07) | [ficha](espanol/E3-F1-evaluacion/ficha.md) |
+| G1u / G1e | Pedidos en lenguaje natural en español rioplatense y peninsular | Orquestar | Hecha (2026-12-07) | [ficha](espanol/G1-orquestacion/ficha.md) |
 
 ## Pendientes de decisión que traban pruebas
 

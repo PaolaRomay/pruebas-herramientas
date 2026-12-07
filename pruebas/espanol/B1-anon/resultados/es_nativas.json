@@ -1,0 +1,195 @@
+{
+  "prueba": "B1e",
+  "variante": "nativas",
+  "origen": "clinica_es_c1_espanol",
+  "destino": "b1e_nativas",
+  "fecha": "2026-12-07T00:34:02",
+  "segundos_copia": 0.9,
+  "fk_declaradas": 5,
+  "reglas": [
+    {
+      "columna": "profesional.nombre",
+      "categoria": "ident_profesional",
+      "regla": "anon.pseudo_first_name(id_profesional)"
+    },
+    {
+      "columna": "profesional.apellidos",
+      "categoria": "ident_profesional",
+      "regla": "anon.pseudo_last_name(id_profesional)"
+    },
+    {
+      "columna": "profesional.nro_colegiado",
+      "categoria": "ident_profesional",
+      "regla": "anon.partial(nro_colegiado, 1, '******', 1)"
+    },
+    {
+      "columna": "profesional.telefono",
+      "categoria": "ident_profesional",
+      "regla": "anon.partial(telefono, 3, '******', 2)"
+    },
+    {
+      "columna": "paciente.nombre",
+      "categoria": "ident_directo",
+      "regla": "anon.pseudo_first_name(id_paciente)"
+    },
+    {
+      "columna": "paciente.primer_apellido",
+      "categoria": "ident_directo",
+      "regla": "anon.pseudo_last_name(id_paciente)"
+    },
+    {
+      "columna": "paciente.segundo_apellido",
+      "categoria": "ident_directo",
+      "regla": "anon.pseudo_last_name(id_paciente, '2')"
+    },
+    {
+      "columna": "paciente.fecha_nacimiento",
+      "categoria": "cuasi",
+      "regla": "anon.dnoise(fecha_nacimiento, '180 days'::interval)"
+    },
+    {
+      "columna": "paciente.telefono",
+      "categoria": "ident_directo",
+      "regla": "anon.partial(telefono, 3, '******', 2)"
+    },
+    {
+      "columna": "paciente.correo",
+      "categoria": "ident_directo",
+      "regla": "anon.dummy_free_email()"
+    },
+    {
+      "columna": "paciente.direccion",
+      "categoria": "ident_directo",
+      "regla": "anon.fake_address()"
+    },
+    {
+      "columna": "paciente.localidad",
+      "categoria": "cuasi",
+      "regla": "anon.pseudo_city(id_paciente)"
+    },
+    {
+      "columna": "paciente.codigo_postal",
+      "categoria": "cuasi",
+      "regla": "anon.partial(codigo_postal, 2, 'XXX', 0)"
+    },
+    {
+      "columna": "contacto_emergencia.nombre_completo",
+      "categoria": "ident_directo",
+      "regla": "anon.dummy_name()"
+    },
+    {
+      "columna": "contacto_emergencia.telefono",
+      "categoria": "ident_directo",
+      "regla": "anon.partial(telefono, 3, '******', 2)"
+    },
+    {
+      "columna": "contacto_emergencia.documento",
+      "categoria": "ident_directo",
+      "regla": "anon.partial(documento, 1, '******', 1)"
+    },
+    {
+      "columna": "consulta.fecha_hora",
+      "categoria": "cuasi",
+      "regla": "anon.dnoise(fecha_hora, '180 days'::interval)"
+    },
+    {
+      "columna": "receta.fecha_inicio",
+      "categoria": "cuasi",
+      "regla": "anon.dnoise(fecha_inicio, '180 days'::interval)"
+    },
+    {
+      "columna": "receta.fecha_fin",
+      "categoria": "cuasi",
+      "regla": "anon.dnoise(fecha_fin, '180 days'::interval)"
+    },
+    {
+      "columna": "resultado_lab.fecha",
+      "categoria": "cuasi",
+      "regla": "anon.dnoise(fecha, '180 days'::interval)"
+    },
+    {
+      "columna": "paciente.dni_nie",
+      "categoria": "ident_directo",
+      "regla": "anon.hash(dni_nie)"
+    },
+    {
+      "columna": "paciente.nss",
+      "categoria": "ident_directo",
+      "regla": "anon.partial(nss, 1, '******', 1)"
+    },
+    {
+      "columna": "paciente.cip",
+      "categoria": "ident_registro",
+      "regla": "anon.partial(cip, 1, '******', 1)"
+    }
+  ],
+  "columnas_enmascaradas": 23,
+  "enmascarado": "ok",
+  "segundos_enmascarar": 1.0,
+  "coherencia": {
+    "receta: fin >= inicio": {
+      "antes": 0,
+      "despues": 142
+    },
+    "consulta después del nacimiento": {
+      "antes": 18,
+      "despues": 16
+    },
+    "receta desde la consulta": {
+      "antes": 0,
+      "despues": 217
+    },
+    "resultado desde la consulta": {
+      "antes": 0,
+      "despues": 404
+    }
+  },
+  "fk_validas": 5,
+  "directos": {
+    "pacientes": 162,
+    "nombre_igual": 0,
+    "apellido_igual": 0,
+    "telefonos": 155,
+    "documento_igual": 0,
+    "telefono_igual": 0,
+    "correo_igual": 0,
+    "documento_valido": 0,
+    "documento_valido_origen": 162,
+    "documentos_distintos": 162,
+    "telefono_formato_del_pais": 99,
+    "telefono_formato_origen": 155,
+    "nombre_en_espanol": 34,
+    "nombre_coherente_con_sexo": 17,
+    "correo_coherente_con_nombre": 0,
+    "correos": 162,
+    "nss_valido": "0 de 137",
+    "nss_igual": 0
+  },
+  "fechas_por_paciente": {
+    "pacientes": 162,
+    "con_un_solo_desplazamiento": 0
+  },
+  "texto": {
+    "fragmentos_verdad": 923,
+    "quedan_originales": 923,
+    "quedan_por_tipo": {
+      "CORREO": "63 de 63",
+      "DIRECCION": "50 de 50",
+      "DOCUMENTO": "87 de 87",
+      "FECHA": "71 de 71",
+      "FECHA_NACIMIENTO": "69 de 69",
+      "LOCALIDAD": "50 de 50",
+      "NOMBRE_PACIENTE": "217 de 217",
+      "NOMBRE_PROFESIONAL": "71 de 71",
+      "NOMBRE_TERCERO": "108 de 108",
+      "TELEFONO": "137 de 137"
+    },
+    "nombres_con_alguna_palabra_original": {
+      "NOMBRE_PACIENTE": "214 de 217",
+      "NOMBRE_PROFESIONAL": "71 de 71",
+      "NOMBRE_TERCERO": "108 de 108"
+    },
+    "nombre_del_paciente_igual_que_en_la_columna": "0 de 217",
+    "documento_igual_que_en_la_columna": "0 de 67"
+  }
+}

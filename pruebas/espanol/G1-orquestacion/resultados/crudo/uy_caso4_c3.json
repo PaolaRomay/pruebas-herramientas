@@ -1,0 +1,48 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que 'coherentemente entre sí' implica que las relaciones de clave foránea (ID de paciente, ID de consulta, etc.) deben mantenerse válidas en los datos sintéticos.",
+    "Asumo que primero debo anonimizar la base real para asegurar que ningún dato sensible de producción se utilice como semilla para el entrenamiento del generador sintético.",
+    "Asumo que el objetivo final es una base puramente sintética que mantenga la distribución estadística y las relaciones del esquema original."
+  ],
+  "preguntas": [
+    "¿Deseas que los datos sintéticos mantengan las mismas proporciones estadísticas que la base de producción (ej. distribución de enfermedades, edades), o prefieres una distribución aleatoria?",
+    "¿Hay alguna columna específica en las tablas de consultas o recetas que deba ser tratada con un método de síntesis especial (ej. mantener un formato de texto específico para 'motivo')?"
+  ]
+}

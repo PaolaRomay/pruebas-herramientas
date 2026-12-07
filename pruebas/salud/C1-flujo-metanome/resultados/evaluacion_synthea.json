@@ -1,0 +1,701 @@
+{
+  "relaciones_evaluadas": 41,
+  "subconjuntos": {
+    "ninguna": {
+      "base": "synthea_flujo_ninguna_10",
+      "pacientes": 85,
+      "filas": 85,
+      "fk_en_destino": 0,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "detalle": [
+        {
+          "relacion": "synthea.allergies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.allergies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.primarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.secondarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.claimid -> synthea.claims.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.provider -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.secondary_payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.providers.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.placeofservice -> synthea.organizations.id",
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "nombre": {
+      "base": "synthea_flujo_nombre_10",
+      "pacientes": 85,
+      "filas": 50058,
+      "fk_en_destino": 0,
+      "relaciones_rotas": 4,
+      "filas_rotas": 45612,
+      "detalle": [
+        {
+          "relacion": "synthea.allergies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.allergies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.primarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.secondarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.claimid -> synthea.claims.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.organization -> synthea.organizations.id",
+          "filas_rotas": 3214
+        },
+        {
+          "relacion": "synthea.encounters.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.payer -> synthea.payers.id",
+          "filas_rotas": 296
+        },
+        {
+          "relacion": "synthea.encounters.provider -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.secondary_payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.providers.organization -> synthea.organizations.id",
+          "filas_rotas": 211
+        },
+        {
+          "relacion": "synthea.supplies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.placeofservice -> synthea.organizations.id",
+          "filas_rotas": 41891
+        }
+      ]
+    },
+    "ampliado": {
+      "base": "synthea_flujo_ampliado_10",
+      "pacientes": 85,
+      "filas": 102558,
+      "fk_en_destino": 0,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "detalle": [
+        {
+          "relacion": "synthea.allergies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.allergies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.primarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.secondarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.claimid -> synthea.claims.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.provider -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.secondary_payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.providers.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.placeofservice -> synthea.organizations.id",
+          "filas_rotas": 0
+        }
+      ]
+    },
+    "referencia (FK declaradas)": {
+      "base": "synthea_c1_10",
+      "pacientes": 85,
+      "filas": 102558,
+      "fk_en_destino": 40,
+      "relaciones_rotas": 0,
+      "filas_rotas": 0,
+      "detalle": [
+        {
+          "relacion": "synthea.allergies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.allergies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.careplans.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.primarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.secondarypatientinsuranceid -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.appointmentid -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.claimid -> synthea.claims.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.patientid -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.providerid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.supervisingproviderid -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.conditions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.devices.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.encounters.provider -> synthea.providers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.imaging_studies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.immunizations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.medications.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.observations.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.payer_transitions.secondary_payer -> synthea.payers.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.procedures.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.providers.organization -> synthea.organizations.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.encounter -> synthea.encounters.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.supplies.patient -> synthea.patients.id",
+          "filas_rotas": 0
+        },
+        {
+          "relacion": "synthea.claims_transactions.placeofservice -> synthea.organizations.id",
+          "filas_rotas": 0
+        }
+      ]
+    }
+  }
+}

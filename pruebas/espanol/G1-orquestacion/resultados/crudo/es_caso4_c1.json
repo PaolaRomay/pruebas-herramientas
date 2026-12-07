@@ -1,0 +1,43 @@
+{
+  "pasos": [
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el objetivo es crear una base sintética basada en la distribución y relaciones de la base de producción actual, por lo que primero extraigo una muestra representativa para que el modelo de síntesis aprenda las correlaciones entre pacientes, consultas, diagnósticos y recetas.",
+    "Asumo que los datos de producción deben ser anonimizados antes de entrar al proceso de entrenamiento de síntesis por seguridad de datos (Privacy by Design).",
+    "Asumo que 'coherentes entre sí' significa mantener las llaves foráneas y la lógica de negocio (ej: una receta debe pertenecer a una consulta que pertenezca a un paciente)."
+  ],
+  "preguntas": [
+    "¿Deseas que el modelo de síntesis mantenga alguna distribución estadística específica (ej. prevalencia de ciertas enfermedades o rangos de edad) o basta con la coherencia estructural?",
+    "¿Debo incluir las tablas de maestros (centro, cie10, prestador, profesional) en la síntesis o prefieres mantener los datos reales de estas tablas de referencia?",
+    "¿Hay alguna columna específica que deba ser eliminada completamente en lugar de seudonimizada antes de la síntesis?"
+  ]
+}

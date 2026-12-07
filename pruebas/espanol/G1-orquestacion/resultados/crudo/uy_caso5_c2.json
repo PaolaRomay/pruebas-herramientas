@@ -1,0 +1,39 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "fecha_nacimiento > '1980-01-01'",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el equipo de testing necesita una cantidad significativa de datos, por lo que no apliqué un filtro de porcentaje pequeño en 'subconjunto'.",
+    "Asumo que el filtro de 'fecha_nacimiento' en el subconjunto es arbitrario para asegurar que haya datos; si el usuario desea un segmento específico (ej. pacientes activos), esto debería ajustarse.",
+    "Asumo que 'texto_libre' se refiere a las columnas 'observaciones' y 'motivo' en las tablas de consulta, y que deben ser enmascaradas por seguridad.",
+    "Asumo que el objetivo es mantener la integridad referencial (por eso uso 'subconjunto' para arrastrar dependencias como consultas, diagnósticos y recetas)."
+  ],
+  "preguntas": [
+    "¿Deseas incluir todos los registros de la base de producción o prefieres extraer un subconjunto específico (ej. solo pacientes de un centro o de un rango de fechas)?",
+    "¿Hay algún criterio de exclusión específico para los datos de prueba (ej. excluir pacientes con enfermedades crónicas o casos especiales)?",
+    "¿Para las fechas, prefieres que se mantenga la diferencia de tiempo entre eventos (desplazar_por_paciente) o que se añada ruido aleatorio?",
+    "¿Es necesario generar datos sintéticos adicionales para aumentar el volumen de la base, o con los datos reales anonimizados es suficiente?"
+  ]
+}

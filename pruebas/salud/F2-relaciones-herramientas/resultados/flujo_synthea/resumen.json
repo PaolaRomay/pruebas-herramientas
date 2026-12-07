@@ -1,0 +1,28 @@
+{
+  "base": "synthea_p1000",
+  "esquemas": [
+    "synthea"
+  ],
+  "tablas": 18,
+  "csv_mb": 707.7,
+  "segundos": {
+    "exportar": 6.2,
+    "binder_con_docker": 13.5,
+    "perfilar_y_filtrar": 17.4
+  },
+  "fk_declaradas": 40,
+  "propuestas": {
+    "todas": 3111,
+    "clave": 76,
+    "nombre": 13,
+    "nombre_tabla": 36,
+    "ampliado": 42
+  },
+  "declaradas_encontradas": {
+    "todas": 40,
+    "clave": 40,
+    "nombre": 11,
+    "nombre_tabla": 36,
+    "ampliado": 40
+  }
+}

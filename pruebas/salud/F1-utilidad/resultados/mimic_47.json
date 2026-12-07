@@ -345,6 +345,113 @@
       },
       "se_conservan": 7,
       "de": 17
+    },
+    "D3 sintética (SDV HMA, 5 tablas, con restricciones)": {
+      "por_consulta": {
+        "Pacientes por diagnóstico (top 10 códigos CIE)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 1,
+          "se_conserva": false
+        },
+        "Diagnóstico principal más frecuente (top 10, seq_num = 1)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 0,
+          "se_conserva": false
+        },
+        "Estadía media en UCI (días)": {
+          "tipo": "escalar",
+          "real": 3.345,
+          "candidata": 7.091,
+          "error_relativo": 1.12,
+          "se_conserva": false
+        },
+        "Estadía media en UCI calculada con las fechas (días)": {
+          "tipo": "escalar",
+          "real": 3.345,
+          "candidata": 9.32,
+          "error_relativo": 1.787,
+          "se_conserva": false
+        },
+        "Duración mediana de la internación (días)": {
+          "tipo": "escalar",
+          "real": 5.6,
+          "candidata": 5.152,
+          "error_relativo": 0.08,
+          "se_conserva": true
+        },
+        "Mortalidad hospitalaria (% de internaciones)": {
+          "tipo": "escalar",
+          "real": 6.087,
+          "candidata": 3.478,
+          "error_relativo": 0.429,
+          "se_conserva": false
+        },
+        "Mortalidad por grupo de edad": {
+          "tipo": "distribucion",
+          "variacion_total": 0.116,
+          "se_conserva": true
+        },
+        "Internaciones por tipo de admisión": {
+          "tipo": "distribucion",
+          "variacion_total": 0.191,
+          "se_conserva": true
+        },
+        "Internaciones por seguro": {
+          "tipo": "distribucion",
+          "variacion_total": 0.104,
+          "se_conserva": true
+        },
+        "Pacientes por sexo": {
+          "tipo": "distribucion",
+          "variacion_total": 0.043,
+          "se_conserva": true
+        },
+        "Pacientes por grupo de edad": {
+          "tipo": "distribucion",
+          "variacion_total": 0.106,
+          "se_conserva": true
+        },
+        "Internaciones por paciente (media)": {
+          "tipo": "escalar",
+          "real": 2.447,
+          "candidata": 2.447,
+          "error_relativo": 0.0,
+          "se_conserva": true
+        },
+        "% de internaciones con estadía en UCI": {
+          "tipo": "escalar",
+          "real": 50.435,
+          "candidata": 33.913,
+          "error_relativo": 0.328,
+          "se_conserva": false
+        },
+        "Reinternación a 30 días (% de internaciones)": {
+          "tipo": "escalar",
+          "real": 17.391,
+          "candidata": 8.696,
+          "error_relativo": 0.5,
+          "se_conserva": false
+        },
+        "Estudios de laboratorio más pedidos (top 10 itemid)": {
+          "tipo": "ranking",
+          "coinciden_del_top10": 6,
+          "se_conserva": true
+        },
+        "% de laboratorios anormales (flag)": {
+          "tipo": "escalar",
+          "real": 36.901,
+          "candidata": 31.502,
+          "error_relativo": 0.146,
+          "se_conserva": true
+        },
+        "Primera unidad de UCI": {
+          "tipo": "distribucion",
+          "variacion_total": 0.273,
+          "se_conserva": false
+        }
+      },
+      "se_conservan": 9,
+      "de": 17
     }
   }
 }

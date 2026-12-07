@@ -1,0 +1,31 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "sin_cambios",
+        "texto_libre": "sin_cambios"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que cuando pedís 'anonimizar nombres', te referís a la tabla 'public.paciente' (columnas 'nombre', 'primer_apellido', 'segundo_apellido').",
+    "Asumo que 'cédulas' se refiere a la columna 'cedula' en la tabla 'public.paciente'.",
+    "Para asegurar que la base 'siga cargando sin errores', la herramienta 'anonimizar' se aplicará sobre los identificadores manteniendo la integridad referencial (las llaves primarias y foráneas no se eliminan, solo se transforman los datos sensibles).",
+    "Para cumplir con la coherencia de fechas (ej. recetas), utilizo 'desplazar_por_paciente', ya que esto suma un valor constante a todas las fechas de un paciente específico, manteniendo la distancia relativa entre eventos (como el inicio y fin de una receta) intacta.",
+    "Asumo que no necesitás reducir el tamaño de la base de datos, por lo que no aplicaré la herramienta 'subconjunto'."
+  ],
+  "preguntas": [
+    "¿Deseás que los nombres se anonimicen mediante seudonimización (asignar un nombre ficticio único) o que se eliminen por completo?",
+    "¿Querés que también se anonimicen los teléfonos y correos electrónicos de los pacientes, ya que suelen ser datos sensibles?",
+    "¿La coherencia de fechas debe aplicarse también a los resultados de laboratorio y diagnósticos, o solo a las consultas y recetas?"
+  ]
+}

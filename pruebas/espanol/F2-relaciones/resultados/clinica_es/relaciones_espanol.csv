@@ -1,0 +1,11 @@
+tabla,columna,apunta_a
+public.consulta,centro,public.centro.id_centro
+public.consulta,cod_profesional,public.profesional.id_profesional
+public.consulta,paciente_id,public.paciente.id_paciente
+public.contacto_emergencia,paciente_id,public.paciente.id_paciente
+public.diagnostico,codigo_cie10,public.cie10.codigo
+public.diagnostico,consulta_id,public.consulta.id_consulta
+public.paciente,cod_prestador,public.prestador.cod_prestador
+public.profesional,id_centro,public.centro.id_centro
+public.receta,id_consulta,public.consulta.id_consulta
+public.resultado_lab,consulta,public.consulta.id_consulta

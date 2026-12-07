@@ -1,0 +1,37 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "id_paciente IN (SELECT p.id_paciente FROM public.paciente p JOIN public.diagnostico d ON d.consulta_id IN (SELECT c.id_consulta FROM public.consulta c WHERE c.paciente_id = p.id_paciente) JOIN public.cie10 ci ON ci.codigo = d.codigo_cie10 WHERE ci.descripcion LIKE '%diabetes%')",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que para identificar a los pacientes con diabetes debo realizar un JOIN entre las tablas de paciente, consulta, diagnostico y cie10 buscando la palabra 'diabetes' en la descripción del código CIE10.",
+    "Asumo que el objetivo final es obtener una base de datos útil para pruebas, por lo que apliqué una anonimización estándar (seudonimizar nombres, desplazar fechas y enmascarar textos libres) después de extraer el subconjunto.",
+    "Asumo que el 100% de los pacientes que cumplan el filtro deben ser incluidos."
+  ],
+  "preguntas": [
+    "¿Deseas que la anonimización sea más agresiva (ej. eliminar nombres en lugar de seudonimizar)?",
+    "¿Quieres que el filtro de 'diabetes' sea más específico (ej. un código CIE10 exacto en lugar de una búsqueda por texto)?",
+    "¿Necesitas que se genere algún dato sintético adicional para aumentar el volumen de la base de datos una vez extraído el subconjunto?"
+  ]
+}

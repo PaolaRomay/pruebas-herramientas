@@ -1,0 +1,39 @@
+{
+  "columnas": [
+    {
+      "columna": "id_consulta",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "paciente_id",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "cod_profesional",
+      "sensible": true,
+      "entidad": "PROFESIONAL"
+    },
+    {
+      "columna": "centro",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "fecha_hora",
+      "sensible": true,
+      "entidad": "DATE_TIME"
+    },
+    {
+      "columna": "motivo",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "observaciones",
+      "sensible": true,
+      "entidad": "OTRO"
+    }
+  ]
+}

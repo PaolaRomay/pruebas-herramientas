@@ -1,0 +1,29 @@
+{
+  "base": "mimic_demo",
+  "esquemas": [
+    "mimiciv_hosp",
+    "mimiciv_icu"
+  ],
+  "tablas": 31,
+  "csv_mb": 128.6,
+  "segundos": {
+    "exportar": 4.3,
+    "binder_con_docker": 7.0,
+    "perfilar_y_filtrar": 2.2
+  },
+  "fk_declaradas": 51,
+  "propuestas": {
+    "todas": 2349,
+    "clave": 115,
+    "nombre": 73,
+    "nombre_tabla": 16,
+    "ampliado": 73
+  },
+  "declaradas_encontradas": {
+    "todas": 51,
+    "clave": 51,
+    "nombre": 50,
+    "nombre_tabla": 2,
+    "ampliado": 50
+  }
+}

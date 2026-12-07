@@ -1,0 +1,12 @@
+{
+  "prueba": "C1e (catalogo)",
+  "origen": "clinica_es",
+  "destino": "clinica_es_c1_catalogo",
+  "salida": "../resultados/clinica_es_catalogo",
+  "ancla": {
+    "tabla": "public.paciente",
+    "filtro": "hashtext('c1' || id_paciente::text) % 10 = 0 and not (hashtext('control' || id_paciente::text) % 5 = 0)"
+  },
+  "control": "hashtext('control' || id_paciente::text) % 5 = 0",
+  "copiar_enteras": []
+}

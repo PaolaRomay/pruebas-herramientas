@@ -20,6 +20,9 @@ la sintética?
   - reinternación a 30 días;
   - diagnósticos más frecuentes en MIMIC.
 - **MIMIC (47 pacientes):** MOSTLY 5 de 17, SDV 7 de 17. **Synthea (85):** MOSTLY 11 de 14, SDV 10 de 14.
+- **SDV con restricciones** (`fin >= inicio` dentro de cada tabla, 2026-11-17): 9 de 17 en MIMIC y 10 de 14 en
+  Synthea. Las consultas de duración pasan a conservarse (internación: 147 % → 8 % de error; encuentro: 40 % → 5 %).
+  Detalle en la [ficha de D3](../D3-sdv/ficha.md#con-restricciones-2026-11-17) y en `resultados/` (columna nueva).
   **Synthea (925):** MOSTLY 11 de 14, ahora con la mortalidad bien (5 % de error).
 
 ## Entorno

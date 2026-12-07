@@ -1,0 +1,37 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "EXISTS (SELECT 1 FROM public.diagnostico d JOIN public.consulta c ON d.consulta_id = c.id_consulta JOIN public.cie10 ci ON d.codigo_cie10 = ci.codigo WHERE c.paciente_id = public.paciente.id_paciente AND ci.descripcion LIKE '%diabetes%')",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que la condición de 'pacientes con diabetes' se define por la existencia de un registro en la tabla 'diagnostico' vinculado a una consulta del paciente, donde la descripción en la tabla 'cie10' contenga la palabra 'diabetes'.",
+    "Asumo que quieres el 100% de los pacientes que cumplen el criterio (no especificaste un porcentaje).",
+    "Asumo que, al ser una base de datos de prueba, deseas anonimizar los datos sensibles (nombres, documentos, fechas de nacimiento, etc.) tras extraer el subconjunto."
+  ],
+  "preguntas": [
+    "¿Deseas incluir algún porcentaje específico de los pacientes con diabetes o quieres todos los que cumplan la condición?",
+    "¿Hay algún criterio de exclusión adicional (por ejemplo, pacientes activos en el último año)?",
+    "¿Para la anonimización de las fechas prefieres desplazamiento, ruido o generalización?"
+  ]
+}

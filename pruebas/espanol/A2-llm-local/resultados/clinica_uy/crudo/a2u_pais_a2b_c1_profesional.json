@@ -1,0 +1,39 @@
+{
+  "columnas": [
+    {
+      "columna": "id_profesional",
+      "sensible": true,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "nombre",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "apellidos",
+      "sensible": true,
+      "entidad": "PERSON"
+    },
+    {
+      "columna": "nro_registro_msp",
+      "sensible": true,
+      "entidad": "PROFESIONAL"
+    },
+    {
+      "columna": "especialidad",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "telefono",
+      "sensible": true,
+      "entidad": "PHONE_NUMBER"
+    },
+    {
+      "columna": "id_centro",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    }
+  ]
+}

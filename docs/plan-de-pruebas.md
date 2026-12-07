@@ -135,15 +135,16 @@ pruebas de «F2» corresponden a la funcionalidad F2 del sistema (relaciones no 
 | A5m / A5s | `anon.detect` (PostgreSQL Anonymizer) | Detectar | Hecha (2026-11-09) | [ficha](../pruebas/salud/A5-anon-detect/ficha.md) |
 | A6m / A6s | LLM local + Presidio combinados | Detectar | Hecha (2026-11-08) | [ficha](../pruebas/salud/A6-llm-presidio/ficha.md) |
 | C1m / C1s | Script propio de subconjuntos (tablas sin PK, relaciones no declaradas, pacientes de control) | Extraer subconjuntos | Hecha (2026-11-09) | [ficha](../pruebas/salud/C1-subconjunto/ficha.md) |
+| C1m / C1s-flujo | Flujo completo: **Metanome** propone las relaciones y el script propio extrae (MIMIC y Synthea sin FK) | Entender el esquema + Extraer subconjuntos | Hecha (2026-11-17) | [ficha](../pruebas/salud/C1-flujo-metanome/ficha.md) |
 | B1m / B1s | PostgreSQL Anonymizer (funciones nativas y propias) | Anonimizar | Hecha (2026-11-09) | [ficha](../pruebas/salud/B1-anon/ficha.md) |
 | B3m / B3s | ARX como medidor de riesgo del registro «paciente» | Anonimizar | Hecha (2026-11-09) | [ficha](../pruebas/salud/B3-arx/ficha.md) |
 | D2m / D2s | MOSTLY AI (escalones de 47 a 10 000 pacientes) | Sintetizar | Hecha (2026-11-12) | [ficha](../pruebas/salud/D2-mostlyai/ficha.md) |
-| D3m / D3s | SDV (HMA) con 3, 4 y 5 tablas | Sintetizar | Hecha (2026-11-12) | [ficha](../pruebas/salud/D3-sdv/ficha.md) |
+| D3m / D3s | SDV (HMA) con 3, 4 y 5 tablas; con restricciones `fin >= inicio` (2026-11-17) | Sintetizar | Hecha (2026-11-12 y 2026-11-17) | [ficha](../pruebas/salud/D3-sdv/ficha.md) |
 | E3m / E3s | Evaluador propio adaptado a salud | Validar | Hecha (2026-11-12) | [ficha](../pruebas/salud/E3-evaluador/ficha.md) |
 | E4m / E4s | SyntheRela | Validar | Hecha (2026-11-12) | [ficha](../pruebas/salud/E4-syntherela/ficha.md) |
 | F1m / F1s | Consultas de referencia (utilidad) | Utilidad | Hecha (2026-11-12) | [ficha](../pruebas/salud/F1-utilidad/ficha.md) |
 | F2m / F2s | LLM local propone relaciones | Entender el esquema | Hecha (2026-11-12) | [ficha](../pruebas/salud/F2-relaciones-llm/ficha.md) |
-| F2m | **SchemaSpy** y **Metanome** (BINDER, SPIDER) descubren relaciones no declaradas | Entender el esquema | Hecha (2026-11-13) | [ficha](../pruebas/salud/F2-relaciones-herramientas/ficha.md) |
+| F2m / F2s | **SchemaSpy** y **Metanome** (BINDER, SPIDER) descubren relaciones no declaradas (MIMIC; Synthea el 2026-11-17) | Entender el esquema | Hecha (2026-11-13 y 2026-11-17) | [ficha](../pruebas/salud/F2-relaciones-herramientas/ficha.md) |
 | G1m | Orquestación con el LLM local | Orquestar | Hecha (2026-11-12) | [ficha](../pruebas/salud/G1-orquestacion/ficha.md) |
 
 ### Herramientas comerciales

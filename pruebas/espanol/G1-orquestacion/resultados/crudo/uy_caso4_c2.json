@@ -1,0 +1,42 @@
+{
+  "pasos": [
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el objetivo es crear una base completamente sintética basada en las distribuciones estadísticas de la producción, pero manteniendo la estructura de relaciones (claves foráneas).",
+    "Asumo que para que los datos sean 'coherentes', el modelo de síntesis debe considerar las relaciones entre paciente -> consulta -> diagnóstico/receta.",
+    "Asumo que primero es necesario anonimizar la base de origen antes de entrenar el modelo de síntesis para cumplir con normativas de privacidad de datos (GDPR/Ley de Protección de Datos Personales)."
+  ],
+  "preguntas": [
+    "¿Deseas que la síntesis mantenga las proporciones reales de la base de producción (ej. cantidad de recetas por consulta) o prefieres una distribución aleatoria?",
+    "¿Hay alguna columna específica en las tablas de consulta o diagnóstico que deba ser tratada con un método de síntesis distinto (ej. texto libre vs. códigos categóricos)?"
+  ]
+}

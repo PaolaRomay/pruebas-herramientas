@@ -1,0 +1,37 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "true",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "ruido",
+        "texto_libre": "enmascarar"
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que quieres mantener la integridad referencial de toda la base de datos, por lo que el subconjunto incluye el 100% de los pacientes y sus relaciones.",
+    "Asumo que 'sin ver datos reales' implica seudonimizar identificadores (como nombres y documentos) y enmascarar campos de texto libre (como observaciones o motivos).",
+    "Asumo que para las fechas es preferible un desplazamiento por paciente para mantener la coherencia cronológica de la historia clínica."
+  ],
+  "preguntas": [
+    "¿Deseas incluir el 100% de los pacientes o prefieres una muestra aleatoria para reducir el tamaño de la base de prueba?",
+    "¿Hay alguna columna de texto libre específica que prefieras dejar intacta (por ejemplo, descripciones de medicamentos o pruebas de laboratorio)?",
+    "¿Para los campos de edad prefieres que se mantenga la edad real, que se redondee a la década o que se añada ruido?"
+  ]
+}

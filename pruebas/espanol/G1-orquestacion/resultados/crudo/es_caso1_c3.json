@@ -1,0 +1,18 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que el usuario desea un inventario completo de todas las tablas del esquema 'public' para identificar cualquier columna que pueda contener información sensible (PII - Personally Identifiable Information) o datos de salud (PHI - Protected Health Information).",
+    "Asumo que el usuario busca una clasificación automática basada en los nombres y contenidos de las columnas por parte de la herramienta 'detectar'."
+  ],
+  "preguntas": [
+    "¿Deseas que después de la detección aplique algún proceso de anonimización específico sobre las columnas identificadas?",
+    "¿Necesitas que el reporte incluya el tipo de dato técnico de PostgreSQL (ej. varchar, int) o solo la clasificación de sensibilidad que devuelve la herramienta?"
+  ]
+}

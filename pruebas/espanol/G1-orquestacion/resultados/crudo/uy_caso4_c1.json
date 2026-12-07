@@ -1,0 +1,49 @@
+{
+  "pasos": [
+    {
+      "herramienta": "detectar",
+      "parametros": {
+        "tablas": ["todas"]
+      }
+    },
+    {
+      "herramienta": "subconjunto",
+      "parametros": {
+        "ancla": "public.paciente",
+        "filtro_sql": "1=1",
+        "porcentaje": 100
+      }
+    },
+    {
+      "herramienta": "anonimizar",
+      "parametros": {
+        "identificadores": "seudonimizar",
+        "fechas": "desplazar_por_paciente",
+        "edad": "decada",
+        "texto_libre": "enmascarar"
+      }
+    },
+    {
+      "herramienta": "sintetizar",
+      "parametros": {
+        "tablas": [
+          "public.paciente",
+          "public.consulta",
+          "public.diagnostico",
+          "public.receta"
+        ],
+        "pacientes": 200
+      }
+    }
+  ],
+  "supuestos": [
+    "Asumo que quieres mantener la estructura relacional existente (ej. que cada receta pertenezca a una consulta real y cada consulta a un paciente).",
+    "Asumo que el objetivo de 'sintetizar' es reemplazar los datos reales anonimizados por datos generados artificialmente para preservar la distribución estadística pero eliminar cualquier rastro de datos reales.",
+    "Asumo que las tablas 'centro', 'cie10', 'prestador' y 'profesional' no necesitan ser sintetizadas por ahora, ya que son tablas maestras/referenciales."
+  ],
+  "preguntas": [
+    "¿Deseas que los datos sintéticos mantengan la misma distribución estadística (ej. misma prevalencia de enfermedades) que la base de producción?",
+    "¿Quieres que se incluyan en la síntesis las tablas maestras como 'cie10' o 'prestador', o prefieres usar las existentes?",
+    "¿Hay alguna regla de negocio específica para la coherencia de las recetas (ej. que el medicamento coincida con el diagnóstico) que deba considerar?"
+  ]
+}

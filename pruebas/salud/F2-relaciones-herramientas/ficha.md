@@ -31,6 +31,9 @@ relaciones que existen pero no están declaradas**. Sin ellas, el subconjunto de
 - **El LLM local (F2m):** 5 de 25.
 - **Conclusión para el sistema:** Metanome como base (inclusiones en los datos), filtrado por unicidad y nombre, más
   SchemaSpy o reglas de nombre para las relaciones «casi ciertas» con huérfanas, y revisión humana.
+- **Segunda base (F2s, 2026-11-17): Synthea.** Metanome encuentra las **40 de 40** FK con el filtro ampliado
+  (precisión 0,95), pero el filtro de nombre de MIMIC solo 11 de 40: los filtros de nombre dependen de cómo se
+  nombra cada base. SchemaSpy, con las FK borradas, **no encuentra ninguna** (ver abajo).
 
 ## Entorno
 
@@ -120,6 +123,39 @@ Verdad: 51 FK declaradas y 25 no declaradas (20 se cumplen en los datos; 5 tiene
   labevents.valuenum` (0 y 1 aparecen entre los valores de laboratorio), `diagnoses_icd.seq_num ⊆
   labevents.labevent_id`.
 
+## F2s: Synthea (2026-11-17)
+
+¿Los resultados de MIMIC se repiten en otra base? Synthea (1 000 pacientes, 18 tablas, 2,4 M filas) tiene **40 FK
+declaradas por el cargador**, que sirven de verdad. Metanome no mira el catálogo, así que se corrió sobre la base
+tal cual; SchemaSpy sí lo mira, así que se corrió sobre una copia **con las 40 FK borradas** (`synthea_sin_fk`).
+
+- Script general: `metanome_relaciones.py` (exporta, corre BINDER, perfila, filtra y escribe un CSV por filtro).
+  Sobre MIMIC reproduce exactamente F2m (2 349 IND, 73 propuestas, 50 de 51 declaradas).
+- Filtro nuevo, **nombre_tabla**: el nombre de la hija, sin `_id`/`id` final, termina en el nombre de la tabla padre
+  en singular (`patient → patients.id`, `supervisingproviderid → providers.id`). **Ampliado** = nombre o
+  nombre_tabla. Se agregó después de ver que el filtro de nombre fallaba en Synthea (decisión 34).
+
+| Variante | Propuestas | FK encontradas | Fuera de las FK | Precisión | Tiempo |
+|---|---|---|---|---|---|
+| SchemaSpy (relaciones implícitas), sin FK | 0 | 0 de 40 | 0 | — | 2 s |
+| Metanome, todas las IND | 3 111 | 40 de 40 | 3 071 | 0,01 | 6 s exportar + 13 s BINDER |
+| Metanome + padre único | 76 | 40 de 40 | 36 (1 real) | 0,54 | + 17 s de perfilado |
+| Metanome + padre único + nombre (filtro de F2m) | 13 | **11 de 40** | 2 | 0,85 | |
+| Metanome + padre único + nombre_tabla | 36 | 36 de 40 | 0 | 1,00 | |
+| **Metanome + padre único + ampliado** | **42** | **40 de 40** | **2** | **0,95** | |
+
+- **SchemaSpy no ve nada:** solo propone una relación si la columna se llama igual que la PK de otra tabla, y en
+  Synthea todas las PK se llaman `id` y las hijas `patient`, `encounter`, `payer`…
+- El filtro de nombre de F2m acierta solo las de `claims` y `claims_transactions` (`patientid`, `providerid`…), y
+  por casualidad: terminan en `id`, que es el nombre de la columna padre.
+- nombre_tabla no ve las 4 con nombres que no nombran a la tabla: `appointmentid → encounters`,
+  `primarypatientinsuranceid` y `secondarypatientinsuranceid → payers`. El ampliado las recupera por el otro filtro.
+- Las 2 falsas del ampliado: `encounters.organization → providers.organization` (en esta base cada organización
+  tiene un solo proveedor, así que la columna es única) y `organizations.revenue → payers.revenue` (montos).
+- **Una relación real que no estaba declarada:** `claims_transactions.placeofservice → organizations.id`. Metanome
+  la encuentra (está entre las 76 de «padre único»), pero ningún filtro de nombre la deja pasar.
+- El flujo completo (subconjunto con estas relaciones) está en [C1-flujo-metanome](../C1-flujo-metanome/ficha.md).
+
 ## Hallazgos
 
 - **Las dos señales se complementan:** los datos (Metanome) encuentran lo que los nombres no dicen (tablas sin PK,
@@ -132,6 +168,9 @@ Verdad: 51 FK declaradas y 25 no declaradas (20 se cumplen en los datos; 5 tiene
 - **Mi script de la etapa 1 (`relaciones_mimic.py`)** hacía lo mismo que «nombre + datos», pero con reglas de nombre
   escritas a mano para MIMIC. Metanome + filtros llega al mismo resultado (20 de 20) **sin conocer el esquema**, y
   además encontró 2 relaciones que esas reglas no tenían.
+- **Los datos generalizan, los nombres no** (con Synthea): «padre único» deja pasar todas las FK en las dos bases
+  (51 de 51 y 40 de 40); el filtro de nombre pasó de 50 de 51 a 11 de 40. El sistema tiene que combinar varias
+  heurísticas de nombre (o dejar que el usuario elija entre las propuestas ordenadas), no fijar una.
 - **Escala:** 1,4 millones de filas en 5 a 9 s. Para la MIMIC completa, BINDER está pensado para no entrar en
   memoria (D: particiona a disco); queda por medir.
 

@@ -1,0 +1,51 @@
+{
+  "pais": "es",
+  "base": "clinica_es",
+  "semilla": 42,
+  "pacientes": 2000,
+  "faker": "40.40.0",
+  "locale_faker": "es_ES",
+  "fecha": "2026-12-05T18:33:30",
+  "filas": {
+    "prestador": 7,
+    "cie10": 48,
+    "centro": 30,
+    "profesional": 120,
+    "paciente": 2000,
+    "contacto_emergencia": 1426,
+    "consulta": 8545,
+    "diagnostico": 11200,
+    "receta": 4840,
+    "resultado_lab": 9747
+  },
+  "filas_total": 37963,
+  "documentos_validos": "2000/2000",
+  "texto_libre": {
+    "consultas": 8545,
+    "con_datos": 4732,
+    "datos_por_tipo": {
+      "CORREO": 797,
+      "DIRECCION": 757,
+      "DOCUMENTO": 1031,
+      "FECHA": 778,
+      "FECHA_NACIMIENTO": 764,
+      "LOCALIDAD": 757,
+      "NOMBRE_PACIENTE": 2433,
+      "NOMBRE_PROFESIONAL": 778,
+      "NOMBRE_TERCERO": 1124,
+      "TELEFONO": 1616
+    }
+  },
+  "verdad": {
+    "columnas": 69,
+    "sensibles": 44,
+    "faltan_en_verdad": [],
+    "sobran_en_verdad": [],
+    "relaciones": 10,
+    "no_declaradas": 6
+  },
+  "segundos": {
+    "generar": 0.1,
+    "cargar": 0.2
+  }
+}

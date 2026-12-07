@@ -1,0 +1,28 @@
+{
+  "base": "clinica_es",
+  "esquemas": [
+    "public"
+  ],
+  "tablas": 10,
+  "csv_mb": 2.8,
+  "segundos": {
+    "exportar": 2.0,
+    "binder_con_docker": 3.5,
+    "perfilar_y_filtrar": 0.1
+  },
+  "fk_declaradas": 4,
+  "propuestas": {
+    "todas": 105,
+    "clave": 72,
+    "nombre": 3,
+    "nombre_tabla": 3,
+    "ampliado": 3
+  },
+  "declaradas_encontradas": {
+    "todas": 4,
+    "clave": 4,
+    "nombre": 2,
+    "nombre_tabla": 2,
+    "ampliado": 2
+  }
+}

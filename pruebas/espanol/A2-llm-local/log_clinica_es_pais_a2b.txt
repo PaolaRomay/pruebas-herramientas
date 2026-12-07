@@ -1,0 +1,20 @@
+[clinica_es a2b c1] 1/10 centro: 6 col, 26 s
+[clinica_es a2b c1] 2/10 cie10: 2 col, 9 s
+[clinica_es a2b c1] 3/10 consulta: 7 col, 22 s
+[clinica_es a2b c1] 4/10 contacto_emergencia: 6 col, 19 s
+[clinica_es a2b c1] 5/10 diagnostico: 4 col, 13 s
+[clinica_es a2b c1] 6/10 paciente: 20 col, 55 s
+[clinica_es a2b c1] 7/10 prestador: 3 col, 10 s
+[clinica_es a2b c1] 8/10 profesional: 7 col, 21 s
+[clinica_es a2b c1] 9/10 receta: 7 col, 21 s
+[clinica_es a2b c1] 10/10 resultado_lab: 7 col, 22 s
+# A2e a2b: LLM local sobre clinica_es
+
+- Corrida: 2026-12-05 19:22
+- Equipo: arm64, macOS 26.6.2, Python 3.11.16
+- Ollama 0.40.19, modelo `gemma4:12b-it-qat`, sin razonamiento (`think: false`), temperatura 0.0, semilla = número de corrida, `num_ctx` 8192
+- Política (sha256 del texto): `2add2970ce71f915`
+- Referencia: `pruebas/espanol/_bases/verdad/es/verdad_columnas.csv`; 69 columnas en 10 tablas
+- Valores por columna: 5; semilla de muestra `a2`
+- Tiempos: muestreo 1 s; por corrida 218 s
+- Tokens generados (total): 2564

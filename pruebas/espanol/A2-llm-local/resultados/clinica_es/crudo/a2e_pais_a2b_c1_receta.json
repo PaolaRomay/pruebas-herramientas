@@ -1,0 +1,39 @@
+{
+  "columnas": [
+    {
+      "columna": "id_receta",
+      "sensible": false,
+      "entidad": "NINGUNA"
+    },
+    {
+      "columna": "id_consulta",
+      "sensible": false,
+      "entidad": "ID_PERSONA"
+    },
+    {
+      "columna": "medicamento",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "dosis",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "frecuencia",
+      "sensible": true,
+      "entidad": "SALUD"
+    },
+    {
+      "columna": "fecha_inicio",
+      "sensible": true,
+      "entidad": "DATE_TIME"
+    },
+    {
+      "columna": "fecha_fin",
+      "sensible": true,
+      "entidad": "DATE_TIME"
+    }
+  ]
+}

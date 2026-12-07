@@ -1,0 +1,281 @@
+{
+  "exportar": {
+    "filas": {
+      "paciente": 162,
+      "consulta": 750,
+      "diagnostico": 957,
+      "receta": 437
+    },
+    "registrado": "2026-12-07 01:03:50"
+  },
+  "sdv": {
+    "segundos_entrenar": 4.8,
+    "segundos_generar": 10.2,
+    "locale_faker": [
+      "es_ES"
+    ],
+    "filas": {
+      "paciente": 162,
+      "consulta": 750,
+      "diagnostico": 957,
+      "receta": 437
+    },
+    "registrado": "2026-12-07 01:04:51"
+  },
+  "sdv_restr": {
+    "segundos_entrenar": 6.6,
+    "segundos_generar": 11.4,
+    "locale_faker": [
+      "es_ES"
+    ],
+    "filas": {
+      "paciente": 162,
+      "consulta": 750,
+      "receta": 437,
+      "diagnostico": 957
+    },
+    "registrado": "2026-12-07 01:05:14"
+  },
+  "evaluar": {
+    "real": {
+      "reglas": {
+        "receta: fin >= inicio": 0,
+        "consulta después del nacimiento": 18,
+        "receta desde su consulta": 0,
+        "diagnóstico de mujer en hombre o al revés": 0,
+        "embarazo fuera de 15–45 años": 0,
+        "localidad fuera de su provincia": 0,
+        "código postal que no corresponde a la provincia": 0
+      },
+      "estadisticas": {
+        "pacientes": 162,
+        "consultas por paciente": 4.63,
+        "diagnósticos por consulta": 1.28,
+        "recetas por consulta": 0.58,
+        "% mujeres": 51.9,
+        "edad mediana": 36.8,
+        "duración mediana de la receta (días)": 30.0,
+        "códigos CIE-10 distintos": 48,
+        "% en la provincia más frecuente": 17.9
+      },
+      "pais": {
+        "documentos_validos_pct": 100.0,
+        "documentos_copiados_de_reales_pct": 100.0,
+        "documentos_distintos_pct": 100.0,
+        "nombres_con_tilde_o_enie_pct": 13.6,
+        "nombres_con_tilde_o_enie_pct_real": 13.6,
+        "texto_mal_codificado (Ã, �)": 0,
+        "nombre_y_apellido_de_un_paciente_real_pct": 100.0,
+        "cie10_en_el_catalogo_pct": 100.0
+      }
+    },
+    "D2 MOSTLY AI": {
+      "filas": {
+        "paciente": 162,
+        "consulta": 774,
+        "diagnostico": 967,
+        "receta": 441
+      },
+      "integridad": {
+        "paciente: PK repetidas": 0,
+        "consulta: PK repetidas": 0,
+        "consulta.paciente_id sin padre": 0,
+        "diagnostico: PK repetidas": 0,
+        "diagnostico.consulta_id sin padre": 0,
+        "receta: PK repetidas": 0,
+        "receta.id_consulta sin padre": 0
+      },
+      "reglas": {
+        "receta: fin >= inicio": 121,
+        "consulta después del nacimiento": 13,
+        "receta desde su consulta": 194,
+        "diagnóstico de mujer en hombre o al revés": 11,
+        "embarazo fuera de 15–45 años": 0,
+        "localidad fuera de su provincia": 162,
+        "código postal que no corresponde a la provincia": 136
+      },
+      "estadisticas": {
+        "pacientes": 162,
+        "consultas por paciente": 4.78,
+        "diagnósticos por consulta": 1.25,
+        "recetas por consulta": 0.57,
+        "% mujeres": 46.9,
+        "edad mediana": 37.1,
+        "duración mediana de la receta (días)": 83.0,
+        "códigos CIE-10 distintos": 45,
+        "% en la provincia más frecuente": 22.8
+      },
+      "pais": {
+        "documentos_validos_pct": 3.7,
+        "documentos_copiados_de_reales_pct": 0.0,
+        "documentos_distintos_pct": 100.0,
+        "nombres_con_tilde_o_enie_pct": 0.0,
+        "nombres_con_tilde_o_enie_pct_real": 13.6,
+        "texto_mal_codificado (Ã, �)": 0,
+        "nombre_y_apellido_de_un_paciente_real_pct": 0.0,
+        "cie10_en_el_catalogo_pct": 99.1
+      },
+      "copias_exactas": {
+        "paciente": {
+          "filas_sinteticas": 162,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 11
+        },
+        "consulta": {
+          "filas_sinteticas": 774,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 3
+        },
+        "diagnostico": {
+          "filas_sinteticas": 967,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 2
+        },
+        "receta": {
+          "filas_sinteticas": 441,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 5
+        }
+      }
+    },
+    "D3 SDV": {
+      "filas": {
+        "paciente": 162,
+        "consulta": 750,
+        "diagnostico": 957,
+        "receta": 437
+      },
+      "integridad": {
+        "paciente: PK repetidas": 0,
+        "consulta: PK repetidas": 0,
+        "consulta.paciente_id sin padre": 0,
+        "diagnostico: PK repetidas": 0,
+        "diagnostico.consulta_id sin padre": 0,
+        "receta: PK repetidas": 0,
+        "receta.id_consulta sin padre": 0
+      },
+      "reglas": {
+        "receta: fin >= inicio": 144,
+        "consulta después del nacimiento": 21,
+        "receta desde su consulta": 142,
+        "diagnóstico de mujer en hombre o al revés": 88,
+        "embarazo fuera de 15–45 años": 145,
+        "localidad fuera de su provincia": 141,
+        "código postal que no corresponde a la provincia": 149
+      },
+      "estadisticas": {
+        "pacientes": 162,
+        "consultas por paciente": 4.63,
+        "diagnósticos por consulta": 1.28,
+        "recetas por consulta": 0.58,
+        "% mujeres": 60.5,
+        "edad mediana": 38.0,
+        "duración mediana de la receta (días)": 132.0,
+        "códigos CIE-10 distintos": 48,
+        "% en la provincia más frecuente": 16.7
+      },
+      "pais": {
+        "documentos_validos_pct": 3.7,
+        "documentos_copiados_de_reales_pct": 0.0,
+        "documentos_distintos_pct": 100.0,
+        "nombres_con_tilde_o_enie_pct": 17.3,
+        "nombres_con_tilde_o_enie_pct_real": 13.6,
+        "texto_mal_codificado (Ã, �)": 0,
+        "nombre_y_apellido_de_un_paciente_real_pct": 0.0,
+        "cie10_en_el_catalogo_pct": 100.0
+      },
+      "copias_exactas": {
+        "paciente": {
+          "filas_sinteticas": 162,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 11
+        },
+        "consulta": {
+          "filas_sinteticas": 750,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 3
+        },
+        "diagnostico": {
+          "filas_sinteticas": 957,
+          "identicas_a_una_real": 895,
+          "columnas_comparadas": 2
+        },
+        "receta": {
+          "filas_sinteticas": 437,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 5
+        }
+      }
+    },
+    "D3 SDV con restricciones": {
+      "filas": {
+        "paciente": 162,
+        "consulta": 750,
+        "diagnostico": 957,
+        "receta": 437
+      },
+      "integridad": {
+        "paciente: PK repetidas": 0,
+        "consulta: PK repetidas": 0,
+        "consulta.paciente_id sin padre": 0,
+        "diagnostico: PK repetidas": 0,
+        "diagnostico.consulta_id sin padre": 0,
+        "receta: PK repetidas": 0,
+        "receta.id_consulta sin padre": 0
+      },
+      "reglas": {
+        "receta: fin >= inicio": 0,
+        "consulta después del nacimiento": 29,
+        "receta desde su consulta": 114,
+        "diagnóstico de mujer en hombre o al revés": 98,
+        "embarazo fuera de 15–45 años": 135,
+        "localidad fuera de su provincia": 143,
+        "código postal que no corresponde a la provincia": 149
+      },
+      "estadisticas": {
+        "pacientes": 162,
+        "consultas por paciente": 4.63,
+        "diagnósticos por consulta": 1.28,
+        "recetas por consulta": 0.58,
+        "% mujeres": 54.9,
+        "edad mediana": 40.5,
+        "duración mediana de la receta (días)": 179.0,
+        "códigos CIE-10 distintos": 47,
+        "% en la provincia más frecuente": 16.0
+      },
+      "pais": {
+        "documentos_validos_pct": 3.7,
+        "documentos_copiados_de_reales_pct": 0.0,
+        "documentos_distintos_pct": 100.0,
+        "nombres_con_tilde_o_enie_pct": 17.3,
+        "nombres_con_tilde_o_enie_pct_real": 13.6,
+        "texto_mal_codificado (Ã, �)": 0,
+        "nombre_y_apellido_de_un_paciente_real_pct": 0.0,
+        "cie10_en_el_catalogo_pct": 100.0
+      },
+      "copias_exactas": {
+        "paciente": {
+          "filas_sinteticas": 162,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 11
+        },
+        "consulta": {
+          "filas_sinteticas": 750,
+          "identicas_a_una_real": 1,
+          "columnas_comparadas": 3
+        },
+        "diagnostico": {
+          "filas_sinteticas": 957,
+          "identicas_a_una_real": 926,
+          "columnas_comparadas": 2
+        },
+        "receta": {
+          "filas_sinteticas": 437,
+          "identicas_a_una_real": 0,
+          "columnas_comparadas": 5
+        }
+      }
+    },
+    "registrado": "2026-12-07 01:21:11"
+  }
+}
