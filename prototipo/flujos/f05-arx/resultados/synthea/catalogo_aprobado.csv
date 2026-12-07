@@ -1,0 +1,172 @@
+tabla,columna,tipo,entidad,origen,texto_libre
+synthea.allergies,start,text,DATE_TIME,llm,False
+synthea.allergies,patient,text,ID_PERSONA,llm,False
+synthea.allergies,encounter,text,ID_PERSONA,llm,False
+synthea.allergies,description,text,SALUD,llm,False
+synthea.allergies,type,text,SALUD,llm,False
+synthea.allergies,category,text,SALUD,llm,False
+synthea.allergies,reaction1,double precision,SALUD,llm,False
+synthea.allergies,description1,text,SALUD,llm,False
+synthea.allergies,severity1,text,SALUD,llm,False
+synthea.allergies,reaction2,double precision,SALUD,llm,False
+synthea.allergies,description2,text,SALUD,llm,False
+synthea.allergies,severity2,text,SALUD,llm,False
+synthea.careplans,start,text,DATE_TIME,llm,False
+synthea.careplans,stop,text,DATE_TIME,llm,False
+synthea.careplans,patient,text,ID_PERSONA,llm,False
+synthea.careplans,encounter,text,ID_PERSONA,llm,False
+synthea.careplans,description,text,SALUD,llm,False
+synthea.careplans,reasondescription,text,SALUD,llm,False
+synthea.claims,patientid,text,ID_PERSONA,llm,False
+synthea.claims,providerid,text,PROFESIONAL,llm,False
+synthea.claims,primarypatientinsuranceid,text,ID_PERSONA,llm,False
+synthea.claims,secondarypatientinsuranceid,text,ID_PERSONA,llm,False
+synthea.claims,diagnosis1,text,SALUD,llm,False
+synthea.claims,diagnosis2,text,SALUD,llm,False
+synthea.claims,diagnosis3,text,SALUD,llm,False
+synthea.claims,diagnosis4,double precision,SALUD,llm,False
+synthea.claims,diagnosis5,double precision,SALUD,llm,False
+synthea.claims,diagnosis6,double precision,SALUD,llm,False
+synthea.claims,diagnosis7,double precision,SALUD,llm,False
+synthea.claims,diagnosis8,double precision,SALUD,llm,False
+synthea.claims,referringproviderid,double precision,PROFESIONAL,llm,False
+synthea.claims,appointmentid,text,ID_PERSONA,llm,False
+synthea.claims,currentillnessdate,text,DATE_TIME,llm,False
+synthea.claims,servicedate,text,DATE_TIME,llm,False
+synthea.claims,supervisingproviderid,text,PROFESIONAL,llm,False
+synthea.claims,outstanding1,double precision,ECONOMICO,llm,False
+synthea.claims,outstanding2,double precision,ECONOMICO,llm,False
+synthea.claims,outstandingp,double precision,ECONOMICO,llm,False
+synthea.claims,lastbilleddate1,text,DATE_TIME,llm,False
+synthea.claims,lastbilleddate2,text,DATE_TIME,llm,False
+synthea.claims,lastbilleddatep,text,DATE_TIME,llm,False
+synthea.claims_transactions,claimid,text,ID_PERSONA,llm,False
+synthea.claims_transactions,patientid,text,ID_PERSONA,llm,False
+synthea.claims_transactions,amount,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,fromdate,text,DATE_TIME,llm,False
+synthea.claims_transactions,todate,text,DATE_TIME,llm,False
+synthea.claims_transactions,placeofservice,text,LOCATION,llm,False
+synthea.claims_transactions,procedurecode,text,SALUD,llm,False
+synthea.claims_transactions,diagnosisref1,bigint,SALUD,llm,False
+synthea.claims_transactions,diagnosisref2,double precision,SALUD,llm,False
+synthea.claims_transactions,diagnosisref3,double precision,SALUD,llm,False
+synthea.claims_transactions,diagnosisref4,double precision,SALUD,llm,False
+synthea.claims_transactions,notes,text,SALUD,llm,False
+synthea.claims_transactions,unitamount,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,transferoutid,double precision,ID_PERSONA,llm,False
+synthea.claims_transactions,payments,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,adjustments,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,transfers,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,outstanding,double precision,ECONOMICO,llm,False
+synthea.claims_transactions,appointmentid,text,ID_PERSONA,llm,False
+synthea.claims_transactions,patientinsuranceid,text,ID_PERSONA,llm,False
+synthea.claims_transactions,providerid,text,PROFESIONAL,llm,False
+synthea.claims_transactions,supervisingproviderid,text,PROFESIONAL,llm,False
+synthea.conditions,start,text,DATE_TIME,llm,False
+synthea.conditions,stop,text,DATE_TIME,llm,False
+synthea.conditions,patient,text,ID_PERSONA,llm,False
+synthea.conditions,encounter,text,ID_PERSONA,llm,False
+synthea.conditions,code,text,SALUD,llm,False
+synthea.conditions,description,text,SALUD,llm,False
+synthea.devices,start,text,DATE_TIME,llm,False
+synthea.devices,stop,text,DATE_TIME,llm,False
+synthea.devices,patient,text,ID_PERSONA,llm,False
+synthea.devices,encounter,text,ID_PERSONA,llm,False
+synthea.devices,description,text,SALUD,llm,False
+synthea.devices,udi,text,OTRO,llm,False
+synthea.encounters,start,text,DATE_TIME,llm,False
+synthea.encounters,stop,text,DATE_TIME,llm,False
+synthea.encounters,patient,text,ID_PERSONA,llm,False
+synthea.encounters,provider,text,PROFESIONAL,llm,False
+synthea.encounters,payer,text,ID_PERSONA,llm,False
+synthea.encounters,encounterclass,text,SALUD,llm,False
+synthea.encounters,description,text,SALUD,llm,False
+synthea.encounters,base_encounter_cost,double precision,ECONOMICO,llm,False
+synthea.encounters,total_claim_cost,double precision,ECONOMICO,llm,False
+synthea.encounters,payer_coverage,double precision,ECONOMICO,llm,False
+synthea.encounters,reasondescription,text,SALUD,llm,False
+synthea.imaging_studies,date,text,DATE_TIME,llm,False
+synthea.imaging_studies,patient,text,ID_PERSONA,llm,False
+synthea.imaging_studies,encounter,text,ID_PERSONA,llm,False
+synthea.imaging_studies,series_uid,text,ID_PERSONA,llm,False
+synthea.imaging_studies,bodysite_description,text,SALUD,llm,False
+synthea.imaging_studies,instance_uid,text,ID_PERSONA,llm,False
+synthea.imaging_studies,sop_code,text,IP_ADDRESS,presidio,False
+synthea.immunizations,date,text,DATE_TIME,llm,False
+synthea.immunizations,patient,text,ID_PERSONA,llm,False
+synthea.immunizations,encounter,text,ID_PERSONA,llm,False
+synthea.immunizations,description,text,SALUD,llm,False
+synthea.immunizations,base_cost,double precision,ECONOMICO,llm,False
+synthea.medications,start,text,DATE_TIME,llm,False
+synthea.medications,stop,text,DATE_TIME,llm,False
+synthea.medications,patient,text,ID_PERSONA,llm,False
+synthea.medications,payer,text,ID_PERSONA,llm,False
+synthea.medications,encounter,text,ID_PERSONA,llm,False
+synthea.medications,description,text,SALUD,llm,False
+synthea.medications,base_cost,double precision,ECONOMICO,llm,False
+synthea.medications,payer_coverage,double precision,ECONOMICO,llm,False
+synthea.medications,totalcost,double precision,ECONOMICO,llm,False
+synthea.medications,reasondescription,text,SALUD,llm,False
+synthea.observations,date,text,DATE_TIME,llm,False
+synthea.observations,patient,text,ID_PERSONA,llm,False
+synthea.observations,encounter,text,ID_PERSONA,llm,False
+synthea.observations,category,text,SALUD,llm,False
+synthea.observations,description,text,SALUD,llm,False
+synthea.observations,value,text,OTRO,llm,False
+synthea.organizations,address,text,LOCATION,llm,False
+synthea.organizations,city,text,LOCATION,llm,False
+synthea.organizations,zip,bigint,LOCATION,llm,False
+synthea.organizations,lat,double precision,LOCATION,llm,False
+synthea.organizations,lon,double precision,LOCATION,llm,False
+synthea.organizations,phone,text,PHONE_EMAIL,llm,False
+synthea.patients,id,text,ID_PERSONA,llm,False
+synthea.patients,birthdate,text,DATE_TIME,llm,False
+synthea.patients,deathdate,text,DATE_TIME,llm,False
+synthea.patients,ssn,text,US_SSN,llm,False
+synthea.patients,drivers,text,US_DRIVER_LICENSE,llm,False
+synthea.patients,passport,text,US_PASSPORT,llm,False
+synthea.patients,prefix,text,PERSON,llm,False
+synthea.patients,first,text,PERSON,llm,False
+synthea.patients,middle,text,PERSON,llm,False
+synthea.patients,last,text,PERSON,llm,False
+synthea.patients,suffix,text,PERSON,llm,False
+synthea.patients,maiden,text,PERSON,llm,False
+synthea.patients,marital,text,DEMOGRAFICO,llm,False
+synthea.patients,race,text,SALUD,llm,False
+synthea.patients,ethnicity,text,SALUD,llm,False
+synthea.patients,gender,text,DEMOGRAFICO,llm,False
+synthea.patients,birthplace,text,LOCATION,llm,False
+synthea.patients,address,text,LOCATION,llm,False
+synthea.patients,city,text,LOCATION,llm,False
+synthea.patients,state,text,LOCATION,llm,False
+synthea.patients,county,text,LOCATION,llm,False
+synthea.patients,fips,double precision,LOCATION,llm,False
+synthea.patients,zip,bigint,LOCATION,llm,False
+synthea.patients,lat,double precision,LOCATION,llm,False
+synthea.patients,lon,double precision,LOCATION,llm,False
+synthea.patients,healthcare_expenses,double precision,ECONOMICO,llm,False
+synthea.patients,healthcare_coverage,double precision,ECONOMICO,llm,False
+synthea.patients,income,bigint,ECONOMICO,llm,False
+synthea.payer_transitions,patient,text,ID_PERSONA,llm,False
+synthea.payer_transitions,memberid,text,ID_PERSONA,llm,False
+synthea.payer_transitions,start_date,text,DATE_TIME,llm,False
+synthea.payer_transitions,end_date,text,DATE_TIME,llm,False
+synthea.payer_transitions,plan_ownership,text,DEMOGRAFICO,llm,False
+synthea.payer_transitions,owner_name,text,PERSON,llm,False
+synthea.procedures,start,text,DATE_TIME,llm,False
+synthea.procedures,stop,text,DATE_TIME,llm,False
+synthea.procedures,patient,text,ID_PERSONA,llm,False
+synthea.procedures,encounter,text,ID_PERSONA,llm,False
+synthea.procedures,description,text,SALUD,llm,False
+synthea.procedures,base_cost,double precision,ECONOMICO,llm,False
+synthea.procedures,reasondescription,text,SALUD,llm,False
+synthea.providers,name,text,PERSON,llm,False
+synthea.providers,gender,text,DEMOGRAFICO,llm,False
+synthea.providers,address,text,LOCATION,llm,False
+synthea.providers,city,text,LOCATION,llm,False
+synthea.providers,zip,bigint,LOCATION,llm,False
+synthea.providers,lat,double precision,LOCATION,llm,False
+synthea.providers,lon,double precision,LOCATION,llm,False
+synthea.supplies,date,text,DATE_TIME,llm,False
+synthea.supplies,patient,text,ID_PERSONA,llm,False
+synthea.supplies,encounter,text,ID_PERSONA,llm,False

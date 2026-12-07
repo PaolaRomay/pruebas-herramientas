@@ -1,0 +1,786 @@
+{
+  "filas_real": {
+    "patients": 47,
+    "admissions": 115,
+    "diagnoses_icd": 1774,
+    "icustays": 66,
+    "labevents": 48042
+  },
+  "filas_salida": {
+    "patients": 47,
+    "admissions": 115,
+    "diagnoses_icd": 1774,
+    "icustays": 66,
+    "labevents": 48042
+  },
+  "integridad": {
+    "patients: PK repetidas": 0,
+    "admissions: PK repetidas": 0,
+    "admissions.subject_id sin padre": 0,
+    "diagnoses_icd.hadm_id sin padre": 0,
+    "icustays: PK repetidas": 0,
+    "icustays.hadm_id sin padre": 0,
+    "labevents.subject_id sin padre": 0
+  },
+  "reglas_real": {
+    "alta >= ingreso": 0,
+    "muerte dentro de la internación": 0,
+    "muerte en el hospital <=> hospital_expire_flag": 0,
+    "emergencia: salida >= registro": 0,
+    "UCI dentro de la internación": 0,
+    "UCI: salida >= entrada": 0,
+    "dod = día de la muerte": 0,
+    "edad en la internación >= 18": 0,
+    "estadía UCI: los = salida - entrada (±0,01 días)": 0
+  },
+  "reglas_salida": {
+    "alta >= ingreso": 0,
+    "muerte dentro de la internación": 0,
+    "muerte en el hospital <=> hospital_expire_flag": 0,
+    "emergencia: salida >= registro": 0,
+    "UCI dentro de la internación": 0,
+    "UCI: salida >= entrada": 0,
+    "dod = día de la muerte": 0,
+    "edad en la internación >= 18": 0,
+    "estadía UCI: los = salida - entrada (±0,01 días)": 0
+  },
+  "calidad": {
+    "puntaje": 0.744,
+    "propiedades": {
+      "Column Shapes": 0.806,
+      "Column Pair Trends": 0.566,
+      "Cardinality": 1.0,
+      "Intertable Trends": 0.601
+    }
+  },
+  "privacidad": {
+    "n_ataques": 16,
+    "filas_original": 47,
+    "filas_candidata": 47,
+    "filas_control": 16,
+    "singling_out": {
+      "riesgo": 0.26,
+      "ic95": [
+        0.005,
+        0.515
+      ],
+      "tasa_ataque": 0.349,
+      "tasa_azar": 0.097,
+      "tasa_control": 0.12,
+      "concluyente": true
+    },
+    "linkability": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.152
+      ],
+      "tasa_ataque": 0.097,
+      "tasa_azar": 0.097,
+      "tasa_control": 0.097,
+      "concluyente": false
+    },
+    "inference": {
+      "riesgo": 0.063,
+      "ic95": [
+        0.0,
+        0.359
+      ],
+      "tasa_ataque": 0.248,
+      "tasa_azar": 0.097,
+      "tasa_control": 0.198,
+      "concluyente": true
+    },
+    "dcr": {
+      "copias_exactas_pct": 0.0,
+      "mediana_candidata": 0.38,
+      "mediana_control": 0.148,
+      "pct_candidata_mas_cerca_que_p5_control": 0.0
+    }
+  },
+  "riesgo_arx": {
+    "real": {
+      "fraccion_unicos": 1.0,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "k2_suprimidos": 3,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "raza": 2,
+        "seguro": 1,
+        "idioma": 0,
+        "estado_civil": 0
+      }
+    },
+    "salida": {
+      "fraccion_unicos": 0.106,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.255,
+      "k2_suprimidos": 0,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 0,
+        "raza": 0,
+        "seguro": 0,
+        "idioma": 0,
+        "estado_civil": 1
+      }
+    }
+  },
+  "utilidad": {
+    "por_consulta": {
+      "Pacientes por diagnóstico (top 10 códigos CIE)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Diagnóstico principal más frecuente (top 10, seq_num = 1)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Estadía media en UCI (días)": {
+        "tipo": "escalar",
+        "real": 3.345,
+        "candidata": 3.345,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Estadía media en UCI calculada con las fechas (días)": {
+        "tipo": "escalar",
+        "real": 3.345,
+        "candidata": 3.345,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Duración mediana de la internación (días)": {
+        "tipo": "escalar",
+        "real": 5.6,
+        "candidata": 5.6,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Mortalidad hospitalaria (% de internaciones)": {
+        "tipo": "escalar",
+        "real": 6.087,
+        "candidata": 6.087,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Mortalidad por grupo de edad": {
+        "tipo": "distribucion",
+        "variacion_total": 0.5,
+        "se_conserva": false
+      },
+      "Internaciones por tipo de admisión": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Internaciones por seguro": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Pacientes por sexo": {
+        "tipo": "distribucion",
+        "variacion_total": 0.085,
+        "se_conserva": true
+      },
+      "Pacientes por grupo de edad": {
+        "tipo": "distribucion",
+        "variacion_total": 0.5,
+        "se_conserva": false
+      },
+      "Internaciones por paciente (media)": {
+        "tipo": "escalar",
+        "real": 2.447,
+        "candidata": 2.447,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "% de internaciones con estadía en UCI": {
+        "tipo": "escalar",
+        "real": 50.435,
+        "candidata": 50.435,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Reinternación a 30 días (% de internaciones)": {
+        "tipo": "escalar",
+        "real": 17.391,
+        "candidata": 17.391,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Estudios de laboratorio más pedidos (top 10 itemid)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 9,
+        "se_conserva": true
+      },
+      "% de laboratorios anormales (flag)": {
+        "tipo": "escalar",
+        "real": 36.901,
+        "candidata": 36.901,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Primera unidad de UCI": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      }
+    },
+    "se_conservan": 15,
+    "de": 17
+  },
+  "fugas": [
+    {
+      "columna": "mimiciv_hosp.admissions.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 115,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.admissions.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 115,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.admissions.admit_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 115,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.diagnoses_icd.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 1774,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.diagnoses_icd.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 1774,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.drgcodes.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 192,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.drgcodes.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 192,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 11595,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 11463,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.emar_id",
+      "categoria": "ident_registro",
+      "filas": 11595,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.poe_id",
+      "categoria": "ident_registro",
+      "filas": 11595,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.pharmacy_id",
+      "categoria": "ident_registro",
+      "filas": 9334,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar.enter_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 931,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar_detail.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 22667,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar_detail.emar_id",
+      "categoria": "ident_registro",
+      "filas": 22667,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.emar_detail.pharmacy_id",
+      "categoria": "ident_registro",
+      "filas": 10750,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.hcpcsevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 29,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.hcpcsevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 29,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.labevents.labevent_id",
+      "categoria": "ident_registro",
+      "filas": 48042,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.labevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 48042,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.labevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 34569,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.labevents.specimen_id",
+      "categoria": "ident_registro",
+      "filas": 48042,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.labevents.order_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 9671,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.microbiologyevents.microevent_id",
+      "categoria": "ident_registro",
+      "filas": 1262,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.microbiologyevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 1262,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.microbiologyevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 874,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.microbiologyevents.micro_specimen_id",
+      "categoria": "ident_registro",
+      "filas": 1262,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.microbiologyevents.order_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 128,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.omr.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 1354,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.patients.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 47,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.pharmacy.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 6629,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.pharmacy.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 6629,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.pharmacy.pharmacy_id",
+      "categoria": "ident_registro",
+      "filas": 6629,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.pharmacy.poe_id",
+      "categoria": "ident_registro",
+      "filas": 6549,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.poe_id",
+      "categoria": "ident_registro",
+      "filas": 19144,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 19144,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 19144,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.discontinue_of_poe_id",
+      "categoria": "ident_registro",
+      "filas": 4475,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.discontinued_by_poe_id",
+      "categoria": "ident_registro",
+      "filas": 4451,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe.order_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 18814,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe_detail.poe_id",
+      "categoria": "ident_registro",
+      "filas": 1572,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.poe_detail.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 1572,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.prescriptions.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 8036,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.prescriptions.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 8036,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.prescriptions.pharmacy_id",
+      "categoria": "ident_registro",
+      "filas": 8036,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_hosp.prescriptions.poe_id",
+      "categoria": "ident_registro",
+      "filas": 7928,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.prescriptions.order_provider_id",
+      "categoria": "ident_profesional",
+      "filas": 7994,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.procedures_icd.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 337,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.procedures_icd.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 337,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.provider.provider_id",
+      "categoria": "ident_profesional",
+      "filas": 982,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.services.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 134,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.services.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 134,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.transfers.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 507,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.transfers.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 483,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_hosp.transfers.transfer_id",
+      "categoria": "ident_registro",
+      "filas": 507,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.caregiver.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 493,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.chartevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 286989,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.chartevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 286989,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.chartevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 286989,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.chartevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 276559,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.datetimeevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 6065,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.datetimeevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 6065,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.datetimeevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 6065,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.datetimeevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 6065,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.icustays.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 66,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.icustays.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 66,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.icustays.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 66,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 11131,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 11131,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 11131,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 11131,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.orderid",
+      "categoria": "ident_registro",
+      "filas": 11131,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.ingredientevents.linkorderid",
+      "categoria": "ident_registro",
+      "filas": 11131,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 8902,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 8902,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 8902,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 8902,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.orderid",
+      "categoria": "ident_registro",
+      "filas": 8902,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.inputevents.linkorderid",
+      "categoria": "ident_registro",
+      "filas": 8902,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.outputevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 4376,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.outputevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 4376,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.outputevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 4376,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.outputevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 4376,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.subject_id",
+      "categoria": "ident_opaco",
+      "filas": 688,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.hadm_id",
+      "categoria": "ident_opaco",
+      "filas": 688,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.stay_id",
+      "categoria": "ident_opaco",
+      "filas": 688,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.caregiver_id",
+      "categoria": "ident_profesional",
+      "filas": 577,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.orderid",
+      "categoria": "ident_registro",
+      "filas": 688,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "mimiciv_icu.procedureevents.linkorderid",
+      "categoria": "ident_registro",
+      "filas": 688,
+      "quedan_pct": 100.0
+    }
+  ],
+  "limpieza": {
+    "esquemas_auxiliares_que_quedan": "ninguno"
+  },
+  "avisos": [],
+  "chequeos": {
+    "integridad": true,
+    "reglas": true,
+    "utilidad": true,
+    "privacidad": true
+  },
+  "veredicto": "entregada",
+  "segundos": 38.6
+}

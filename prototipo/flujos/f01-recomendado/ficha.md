@@ -111,6 +111,10 @@ generador deja los datos demográficos como están (eso queda para f05).
   lo resuelve tratando como id todo número marcado como dato personal.
 - **Conservar el largo de un id chico produce colisiones seguras** (1..2000 tiene solo 1 000 valores de 4 dígitos que
   empiezan igual). Una permutación con clave evita colisiones y respeta todas las relaciones.
+- **La base entregada no puede llevar lo que se usó para enmascarar.** En la primera corrida quedaban en la salida
+  la tabla de mapeo al paciente (con los ids originales), las funciones auxiliares y la sal como parámetro de la base
+  (con la sal, los seudónimos de ids chicos se revierten probando todos). Se agregó la limpieza al final de la
+  validación y se aplicó a las cuatro bases ya generadas (las tablas no cambian).
 - **El bloqueo funciona y explica por qué:** ninguna salida se entrega, y el manifiesto dice qué chequeo falló. Hoy
   siempre falla la privacidad: es la señal para f05.
 

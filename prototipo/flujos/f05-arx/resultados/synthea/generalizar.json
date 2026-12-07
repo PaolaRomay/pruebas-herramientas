@@ -1,0 +1,105 @@
+{
+  "k": 5,
+  "limite_supresion": 0.1,
+  "pacientes": 85,
+  "cuasi_identificadores": [
+    "synthea.claims_transactions.placeofservice",
+    "synthea.patients.birthdate",
+    "synthea.patients.county",
+    "synthea.patients.fips",
+    "synthea.patients.gender",
+    "synthea.patients.lat",
+    "synthea.patients.lon",
+    "synthea.patients.marital",
+    "synthea.patients.state",
+    "synthea.patients.zip",
+    "synthea.payer_transitions.plan_ownership"
+  ],
+  "seguidores": [
+    "synthea.patients.birthplace = county",
+    "synthea.patients.city = county"
+  ],
+  "niveles": {
+    "synthea.claims_transactions.placeofservice": "1 de 1",
+    "synthea.patients.birthdate": "5 de 5",
+    "synthea.patients.county": "1 de 1",
+    "synthea.patients.fips": "4 de 4",
+    "synthea.patients.gender": "0 de 1",
+    "synthea.patients.lat": "4 de 4",
+    "synthea.patients.lon": "4 de 4",
+    "synthea.patients.marital": "1 de 1",
+    "synthea.patients.state": "0 de 1",
+    "synthea.patients.zip": "4 de 4",
+    "synthea.payer_transitions.plan_ownership": "0 de 1"
+  },
+  "columnas_generalizadas": {
+    "synthea.claims_transactions.placeofservice": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 211,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.birthdate": {
+      "nivel": 5,
+      "de": 5,
+      "valores_distintos_antes": 85,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.county": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 11,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.fips": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 11,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.lat": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 13,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.lon": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 23,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.marital": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 4,
+      "valores_distintos_despues": 1
+    },
+    "synthea.patients.zip": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 18,
+      "valores_distintos_despues": 1
+    }
+  },
+  "pacientes_suprimidos": 0,
+  "arx": {
+    "arx": "3.9.2",
+    "algoritmo": "BEST_EFFORT_BOTTOM_UP (60 s)",
+    "riesgo_antes": {
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "fraccion_unicos": 1.0
+    },
+    "riesgo_despues": {
+      "riesgo_maximo": 0.1111111111111111,
+      "riesgo_promedio": 0.07058823529411765,
+      "fraccion_unicos": 0.0
+    },
+    "clases_equivalencia": 6,
+    "clase_min": 9,
+    "perdida_informacion": "0.6555065597696217",
+    "segundos": 2.031656292
+  },
+  "segundos": 6.9
+}

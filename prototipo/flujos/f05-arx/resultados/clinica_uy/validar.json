@@ -1,0 +1,356 @@
+{
+  "filas_real": {
+    "paciente": 162,
+    "consulta": 686,
+    "diagnostico": 895,
+    "receta": 379
+  },
+  "filas_salida": {
+    "paciente": 162,
+    "consulta": 686,
+    "diagnostico": 895,
+    "receta": 379
+  },
+  "integridad": {
+    "paciente: PK repetidas": 0,
+    "consulta: PK repetidas": 0,
+    "consulta.paciente_id sin padre": 0,
+    "diagnostico: PK repetidas": 0,
+    "diagnostico.consulta_id sin padre": 0,
+    "receta: PK repetidas": 0,
+    "receta.id_consulta sin padre": 0
+  },
+  "reglas_real": {
+    "receta: fin >= inicio": 0,
+    "consulta después del nacimiento": 22,
+    "receta desde su consulta": 0,
+    "diagnóstico de mujer en hombre o al revés": 0,
+    "embarazo fuera de 15–45 años": 0,
+    "localidad fuera de su departamento": 0,
+    "código postal que no corresponde al departamento": 0
+  },
+  "reglas_salida": {
+    "receta: fin >= inicio": 0,
+    "consulta después del nacimiento": 0,
+    "receta desde su consulta": 0,
+    "diagnóstico de mujer en hombre o al revés": 0,
+    "embarazo fuera de 15–45 años": 0,
+    "localidad fuera de su departamento": 0,
+    "código postal que no corresponde al departamento": 0
+  },
+  "calidad": {
+    "puntaje": 0.652,
+    "propiedades": {
+      "Column Shapes": 0.726,
+      "Column Pair Trends": 0.294,
+      "Cardinality": 1.0,
+      "Intertable Trends": 0.588
+    }
+  },
+  "privacidad": {
+    "n_ataques": 150,
+    "filas_original": 162,
+    "filas_candidata": 162,
+    "filas_control": 410,
+    "singling_out": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.018
+      ],
+      "tasa_ataque": 0.012,
+      "tasa_azar": 0.064,
+      "tasa_control": 0.012,
+      "concluyente": false
+    },
+    "linkability": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.018
+      ],
+      "tasa_ataque": 0.012,
+      "tasa_azar": 0.019,
+      "tasa_control": 0.012,
+      "concluyente": false
+    },
+    "inference": {
+      "riesgo": 0.393,
+      "ic95": [
+        0.302,
+        0.484
+      ],
+      "tasa_ataque": 0.448,
+      "tasa_azar": 0.077,
+      "tasa_control": 0.09,
+      "concluyente": true
+    },
+    "dcr": {
+      "copias_exactas_pct": 0.0,
+      "mediana_candidata": 0.211,
+      "mediana_control": 0.286,
+      "pct_candidata_mas_cerca_que_p5_control": 0.0
+    }
+  },
+  "riesgo_arx": {
+    "real": {
+      "fraccion_unicos": 1.0,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "k2_suprimidos": 9,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "region": 1,
+        "prestador": 0,
+        "nacionalidad": 0,
+        "estado_civil": 1
+      }
+    },
+    "salida": {
+      "fraccion_unicos": 0.228,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.463,
+      "k2_suprimidos": 0,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 0,
+        "region": 0,
+        "prestador": 1,
+        "nacionalidad": 0,
+        "estado_civil": 0
+      }
+    }
+  },
+  "utilidad": {
+    "por_consulta": {
+      "Diagnósticos más frecuentes (top 10 CIE-10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Diagnósticos más frecuentes en el departamento con más pacientes (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 7,
+        "se_conserva": true
+      },
+      "Pacientes por diagnóstico (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Medicamentos más recetados (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 9,
+        "se_conserva": true
+      },
+      "Consultas por centro (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Consultas por paciente (media)": {
+        "tipo": "escalar",
+        "real": 4.235,
+        "candidata": 4.235,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Recetas por paciente (media)": {
+        "tipo": "escalar",
+        "real": 2.34,
+        "candidata": 2.34,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Diagnósticos por consulta (media)": {
+        "tipo": "escalar",
+        "real": 1.305,
+        "candidata": 1.305,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Duración media de la receta (días)": {
+        "tipo": "escalar",
+        "real": 75.931,
+        "candidata": 75.931,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Edad mediana": {
+        "tipo": "escalar",
+        "real": 42.925,
+        "candidata": null,
+        "error_relativo": null,
+        "se_conserva": false
+      },
+      "Pacientes por departamento": {
+        "tipo": "distribucion",
+        "variacion_total": 1.0,
+        "se_conserva": false
+      },
+      "Pacientes por sexo": {
+        "tipo": "distribucion",
+        "variacion_total": 0.062,
+        "se_conserva": true
+      },
+      "Pacientes por prestador": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Motivos de consulta": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Consultas por mes del año": {
+        "tipo": "distribucion",
+        "variacion_total": 0.087,
+        "se_conserva": true
+      }
+    },
+    "se_conservan": 13,
+    "de": 15
+  },
+  "fugas": [
+    {
+      "columna": "public.profesional.id_profesional",
+      "categoria": "ident_opaco",
+      "filas": 120,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.profesional.nombre",
+      "categoria": "ident_profesional",
+      "filas": 120,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.profesional.apellidos",
+      "categoria": "ident_profesional",
+      "filas": 120,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.profesional.nro_registro_msp",
+      "categoria": "ident_profesional",
+      "filas": 120,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.profesional.telefono",
+      "categoria": "ident_profesional",
+      "filas": 120,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.id_paciente",
+      "categoria": "ident_opaco",
+      "filas": 162,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.nombre",
+      "categoria": "ident_directo",
+      "filas": 162,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.primer_apellido",
+      "categoria": "ident_directo",
+      "filas": 162,
+      "quedan_pct": 2.5
+    },
+    {
+      "columna": "public.paciente.segundo_apellido",
+      "categoria": "ident_directo",
+      "filas": 162,
+      "quedan_pct": 2.5
+    },
+    {
+      "columna": "public.paciente.telefono",
+      "categoria": "ident_directo",
+      "filas": 156,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.correo",
+      "categoria": "ident_directo",
+      "filas": 118,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.direccion",
+      "categoria": "ident_directo",
+      "filas": 162,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.contacto_emergencia.paciente_id",
+      "categoria": "ident_opaco",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.contacto_emergencia.nombre_completo",
+      "categoria": "ident_directo",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.contacto_emergencia.telefono",
+      "categoria": "ident_directo",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.contacto_emergencia.documento",
+      "categoria": "ident_directo",
+      "filas": 58,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.consulta.paciente_id",
+      "categoria": "ident_opaco",
+      "filas": 686,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.consulta.cod_profesional",
+      "categoria": "ident_opaco",
+      "filas": 686,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.cedula",
+      "categoria": "ident_directo",
+      "filas": 162,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.credencial_civica",
+      "categoria": "ident_directo",
+      "filas": 130,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "public.paciente.nro_afiliado",
+      "categoria": "ident_registro",
+      "filas": 162,
+      "quedan_pct": 0.0
+    }
+  ],
+  "limpieza": {
+    "esquemas_auxiliares_que_quedan": "ninguno"
+  },
+  "avisos": [],
+  "chequeos": {
+    "integridad": true,
+    "reglas": true,
+    "utilidad": true,
+    "privacidad": true
+  },
+  "veredicto": "entregada",
+  "segundos": 12.5
+}

@@ -1,0 +1,44 @@
+{
+  "base_destino": "f05_synthea_anon",
+  "enmascarado": "ok",
+  "columnas_aprobadas": 171,
+  "columnas_con_regla": 117,
+  "por_clase": {
+    "queda (dato que se necesita para la utilidad)": 45,
+    "id": 43,
+    "fecha por paciente": 28,
+    "ruido": 20,
+    "queda (categoría: 9 valores distintos)": 1,
+    "queda (categoría: 0 valores distintos)": 1,
+    "queda (categoría: 1 valores distintos)": 1,
+    "queda (ubicación gruesa: 211 valores, 198 filas por valor)": 1,
+    "queda (categoría: 10 valores distintos)": 2,
+    "queda (categoría: 5 valores distintos)": 1,
+    "dirección": 3,
+    "ciudad falsa": 2,
+    "coordenada redondeada": 6,
+    "teléfono": 1,
+    "código postal a centenas": 3,
+    "generalizada a county": 2,
+    "queda (ubicación gruesa: 11 valores, 7 filas por valor)": 1,
+    "documento": 3,
+    "queda (ubicación gruesa: 11 valores, 5 filas por valor)": 1,
+    "nombre": 6,
+    "queda (categoría: 3 valores distintos)": 1,
+    "queda (ubicación gruesa: 1 valores, 85 filas por valor)": 1,
+    "queda (categoría: 2 valores distintos)": 1
+  },
+  "reglas_propagadas_por_relaciones": 5,
+  "tablas_con_camino_al_paciente": 15,
+  "tablas_por_tabla_de_mapeo": {},
+  "texto_libre": {
+    "columnas": []
+  },
+  "fk_validas": 1,
+  "segundos": {
+    "copia": 10.0,
+    "texto_libre": 0.0,
+    "enmascarar": 101.4,
+    "total": 123.7
+  }
+}

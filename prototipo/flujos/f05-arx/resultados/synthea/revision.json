@@ -1,0 +1,48 @@
+{
+  "modo": "aceptar_todo",
+  "columnas_aprobadas": 171,
+  "relaciones_aprobadas": 42,
+  "medicion_contra_la_verdad": {
+    "columnas": {
+      "sensibles_en_la_verdad": 159,
+      "evaluables": 245,
+      "aprobadas_evaluables": 169,
+      "verdaderos_positivos": 135,
+      "precision": 0.799,
+      "exhaustividad": 0.849,
+      "f1": 0.823,
+      "sensibles_no_aprobadas": [
+        "synthea.allergies.code",
+        "synthea.careplans.code",
+        "synthea.careplans.reasoncode",
+        "synthea.devices.code",
+        "synthea.encounters.code",
+        "synthea.encounters.id",
+        "synthea.encounters.reasoncode",
+        "synthea.imaging_studies.bodysite_code",
+        "synthea.imaging_studies.modality_code",
+        "synthea.imaging_studies.modality_description",
+        "synthea.imaging_studies.procedure_code",
+        "synthea.immunizations.code",
+        "synthea.medications.code",
+        "synthea.medications.reasoncode",
+        "synthea.observations.code",
+        "synthea.procedures.code",
+        "synthea.procedures.reasoncode",
+        "synthea.providers.encounters",
+        "synthea.providers.id",
+        "synthea.providers.procedures",
+        "synthea.providers.speciality",
+        "synthea.providers.state",
+        "synthea.supplies.code",
+        "synthea.supplies.description"
+      ]
+    },
+    "relaciones": {
+      "no_declaradas_en_la_verdad": 40,
+      "encontradas": 40,
+      "propuestas_fuera_de_la_verdad": 2,
+      "no_encontradas": []
+    }
+  }
+}

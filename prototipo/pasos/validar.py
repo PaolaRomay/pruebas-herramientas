@@ -17,6 +17,8 @@ identificadores quedan en la salida: «fugas».
 import time
 import warnings
 
+import pandas as pd
+
 from . import comun
 
 CATEGORIAS_FUGA = ("ident_directo", "ident_registro", "ident_profesional", "ident_opaco")
@@ -34,7 +36,7 @@ def definiciones(ctx):
         e3.CUASI["clinica"], e3.SECRETO["clinica"] = C.CUASI, C.SECRETO
         return dict(
             leer=lambda puerto, db, control=False: C.leer_pg(puerto, db, pais, solo_control=control),
-            tablas=C.tablas(pais), reglas=lambda d, gen=False: C.reglas(pais, d, gen),
+            tablas=C.tablas(pais), reglas=lambda d, gen=False, sv=False: C.reglas(pais, d, gen, sv),
             registro=lambda d: C.registro_paciente(pais, d), consultas=lambda d: C.consultas_negocio(pais, d),
             calidad=lambda r, c: e3f1.calidad(pais, r, c), base_e3="clinica", d2=d2, e3=e3, f1=f1)
     clave = {"mimic": "mimic_47", "synthea": "synthea_85"}[ev]
@@ -72,6 +74,17 @@ def fugas(ctx):
     return out
 
 
+def limpiar_entrega(ctx):
+    """La base que se entrega no lleva lo que se usó para enmascarar: la tabla de mapeo al paciente (tiene ids
+    originales), las funciones auxiliares, la extensión ni la sal (parámetro de la base)."""
+    comun.psql_anon(ctx.db_anon, f"""drop schema if exists flujo cascade; drop schema if exists masc_es cascade;
+        drop schema if exists masc cascade; drop extension if exists anon cascade;
+        alter database {ctx.db_anon} reset anon.salt;""")
+    quedan = comun.psql_anon(ctx.db_anon, "select string_agg(nspname, ',') from pg_namespace where nspname in "
+                                          "('flujo', 'masc', 'masc_es', 'anon', 'verif')")
+    return {"esquemas_auxiliares_que_quedan": quedan or "ninguno"}
+
+
 def ejecutar(ctx, params):
     warnings.filterwarnings("ignore")
     u = params["umbrales"]
@@ -80,13 +93,20 @@ def ejecutar(ctx, params):
     real = D["leer"](comun.PUERTO_ORIGEN, ctx.db_sub)
     cand = D["leer"](comun.PUERTO_ANON, ctx.db_anon)
     ctrl = D["leer"](comun.PUERTO_ORIGEN, ctx.perfil["db"], control=True)
+    # una columna numérica que quedó toda sin valor (generalización de ARX) se lee como object: mismo tipo que el real
+    for t, x in cand.items():
+        for c in x.columns:
+            if t in real and c in real[t] and x[c].isna().all() and str(real[t][c].dtype)[:3] in ("int", "flo", "Int"):
+                x[c] = pd.to_numeric(x[c], errors="coerce").astype(float)
     res = {"filas_real": {t: len(x) for t, x in real.items()}, "filas_salida": {t: len(x) for t, x in cand.items()}}
     integ = D["d2"].integridad(D["tablas"], cand)
     res["integridad"] = integ
     gen = any(r["columna"] == "localidad" and "generalizada" in r["clase"]
               for r in comun.leer_csv(ctx.ruta("reglas.csv")))
     res["reglas_real"] = D["reglas"](real)
-    res["reglas_salida"] = D["reglas"](cand, gen) if ctx.perfil["evaluacion"] == "clinica" else D["reglas"](cand)
+    # con generalización (f05), una regla que no se puede evaluar porque el dato quedó en «*» o sin valor no cuenta
+    sv = ctx.ruta("generalizar.json").exists()
+    res["reglas_salida"] = D["reglas"](cand, gen, sv) if ctx.perfil["evaluacion"] == "clinica" else D["reglas"](cand)
     try:
         res["calidad"] = D["calidad"](real, cand)
     except Exception as e:
@@ -103,6 +123,7 @@ def ejecutar(ctx, params):
     res["utilidad"] = {"por_consulta": filas, "se_conservan": sum(f["se_conserva"] for f in filas.values()),
                        "de": len(filas)}
     res["fugas"] = fugas(ctx)
+    res["limpieza"] = limpiar_entrega(ctx)
     res["avisos"] = avisos
     # --- bloqueo
     riesgos = {k: res["privacidad"].get(k, {}).get("riesgo") for k in ("singling_out", "linkability", "inference")}

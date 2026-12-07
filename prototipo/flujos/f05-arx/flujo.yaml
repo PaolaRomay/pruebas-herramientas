@@ -1,0 +1,24 @@
+# f05 · f01 + generalización de los cuasi-identificadores con ARX (k-anonimato) antes de validar.
+# Los pasos 1 a 5 son los de f01 (mismo catálogo, mismas relaciones, mismo subconjunto): se reutilizan sus salidas
+# para que la única diferencia sea el paso nuevo. Anonimizar se vuelve a correr (sobre una copia nueva del subconjunto).
+nombre: f05-arx
+descripcion: >
+  Igual que f01 hasta anonimizar; después ARX generaliza sexo, edad, estado civil, ubicación y demás
+  cuasi-identificadores del registro por paciente hasta k = 5 (supresión ≤ 10 %), y recién ahí se valida con bloqueo.
+
+reutiliza:
+  flujo: f01-recomendado
+  pasos: [esquema, relaciones, deteccion, texto_libre, revision, subconjunto]
+  no_copiar: [manifiesto.json, anonimizar.json, reglas.csv, validar.json]
+
+pasos:
+  - paso: anonimizar
+  - paso: generalizar
+    parametros: {k: 5, supresion: 0.1}      # los de B3m / B3s (k = 5, supresión máxima 10 %)
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}
+      umbrales:
+        integridad_max: 0
+        utilidad_min: 0.8
+        riesgo_max: 0.5

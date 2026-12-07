@@ -76,9 +76,10 @@ def plano(t):
     return str(t).lower().translate(str.maketrans("áéíóúüñàèìòùç", "aeiouunaeiouc"))
 
 
-def reglas(pais, d, localidad_generalizada=False):
+def reglas(pais, d, localidad_generalizada=False, sin_valor_no_cuenta=False):
     """Violaciones de reglas de negocio (conteos). Con localidad_generalizada, una localidad igual a su departamento /
-    provincia no cuenta como error (la anonimización la generalizó a propósito)."""
+    provincia no cuenta como error (la anonimización la generalizó a propósito). Con sin_valor_no_cuenta, una regla
+    que no se puede evaluar porque un dato quedó sin valor o en «*» (generalización de ARX) no cuenta como violada."""
     p, c, dx, r = d["paciente"], d["consulta"], d["diagnostico"], d["receta"]
     out = {"receta: fin >= inicio": int((r.fecha_fin < r.fecha_inicio).sum())}
     x = c.merge(p[["id_paciente", "fecha_nacimiento", "sexo"]], left_on="paciente_id", right_on="id_paciente")
@@ -91,7 +92,8 @@ def reglas(pais, d, localidad_generalizada=False):
         ((z.sexo == "M") & z.codigo_cie10.isin(D.SOLO_MUJERES)).sum() +
         ((z.sexo == "F") & z.codigo_cie10.isin(D.SOLO_HOMBRES)).sum())
     edad = (z.fecha_hora - z.fecha_nacimiento).dt.days / 365.25
-    out["embarazo fuera de 15–45 años"] = int((z.codigo_cie10.isin(D.EMBARAZO) & ~edad.between(15, 45)).sum())
+    fuera = ~edad.between(15, 45) & (edad.notna() if sin_valor_no_cuenta else True)
+    out["embarazo fuera de 15–45 años"] = int((z.codigo_cie10.isin(D.EMBARAZO) & fuera).sum())
     reg = REGION[pais]
     if pais == "uy":
         locs = {dep: {plano(l) for l in v[1]} for dep, v in D.DEPARTAMENTOS_UY.items()}
@@ -99,10 +101,11 @@ def reglas(pais, d, localidad_generalizada=False):
     else:
         locs = {pr: {plano(l) for l in v[1]} for pr, v in D.PROVINCIAS_ES.items()}
         pref = {pr: v[2] for pr, v in D.PROVINCIAS_ES.items()}
+    sv = lambda *xs: sin_valor_no_cuenta and any(pd.isna(x) or x == "*" for x in xs)  # noqa: E731
     loc_ok = [plano(re.sub(r"\s*\(.*\)$", "", str(l))) in locs.get(g, set()) or (localidad_generalizada and l == g)
-              for g, l in zip(p[reg], p.localidad)]
+              or sv(g, l) for g, l in zip(p[reg], p.localidad)]
     out[f"localidad fuera de su {reg}"] = int(len(p) - sum(loc_ok))
-    cp_ok = [str(cp).startswith(pref.get(g, "#")) for g, cp in zip(p[reg], p.codigo_postal)]
+    cp_ok = [str(cp).startswith(pref.get(g, "#")) or sv(g, cp) for g, cp in zip(p[reg], p.codigo_postal)]
     out[f"código postal que no corresponde a{'l' if pais == 'uy' else ' la'} {reg}"] = int(len(p) - sum(cp_ok))
     return out
 

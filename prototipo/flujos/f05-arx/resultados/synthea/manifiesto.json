@@ -1,0 +1,327 @@
+{
+  "flujo": "f05-arx",
+  "base": "synthea",
+  "perfil": {
+    "db": "synthea_sin_fk",
+    "esquemas": [
+      "synthea"
+    ],
+    "pais": "en",
+    "ancla": {
+      "tabla": "synthea.patients",
+      "clave": "id"
+    },
+    "muestra": "hashtext('c1' || id::text) % 10 = 0",
+    "control": "hashtext('control' || id::text) % 5 = 0",
+    "evaluacion": "synthea",
+    "verdad": {
+      "columnas": "data/columnas_sensibles_synthea.csv",
+      "relaciones": "fk:synthea_p1000"
+    }
+  },
+  "flujo_sha256": "9152c0f5515b35bb",
+  "inicio": "2026-12-07T13:58:00",
+  "entorno": {
+    "python": "3.11.16",
+    "equipo": "arm64, macOS 26.6.2",
+    "presidio-analyzer": "2.2.364",
+    "presidio-structured": "0.0.8",
+    "gliner2": "2.1.0",
+    "sdmetrics": "0.25.0",
+    "anonymeter": "1.1.0",
+    "psycopg2-binary": "2.9.13",
+    "ollama": "0.40.19",
+    "postgresql_anonymizer": "3.3.2"
+  },
+  "pasos": {
+    "esquema": {
+      "estado": "reutilizado",
+      "segundos": 0.7,
+      "parametros": {},
+      "metricas": {
+        "tablas": 18,
+        "columnas": 256,
+        "fk_declaradas": 0,
+        "filas": 2441460
+      },
+      "de": "f01-recomendado"
+    },
+    "relaciones": {
+      "estado": "reutilizado",
+      "segundos": 25.4,
+      "parametros": {
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ]
+      },
+      "metricas": {
+        "segundos_metanome": 25.4,
+        "inds_binder": 3111,
+        "propuestas_clave": 76,
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ],
+        "propuestas": 42,
+        "declaradas_entre_las_propuestas": 0,
+        "no_declaradas_propuestas": 42
+      },
+      "de": "f01-recomendado"
+    },
+    "deteccion": {
+      "estado": "reutilizado",
+      "segundos": 802.7,
+      "parametros": {
+        "llm": {
+          "modelo": "gemma4:12b-it-qat"
+        }
+      },
+      "metricas": {
+        "columnas": 256,
+        "marcadas": 171,
+        "marcadas_por_el_llm": 170,
+        "agregadas_por_presidio": 1,
+        "segundos_llm": 736.8,
+        "segundos_presidio": 44.3,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "texto_libre": {
+      "estado": "reutilizado",
+      "segundos": 218.7,
+      "parametros": {
+        "largo_minimo": 30,
+        "muestra": 50,
+        "fraccion_minima": 0.2,
+        "score_minimo": 0.5
+      },
+      "metricas": {
+        "columnas_de_texto_largo": 17,
+        "marcadas": 0,
+        "columnas_marcadas": [],
+        "segundos": 213.4
+      },
+      "de": "f01-recomendado"
+    },
+    "revision": {
+      "estado": "reutilizado",
+      "segundos": 0.1,
+      "parametros": {
+        "modo": "aceptar_todo"
+      },
+      "metricas": {
+        "modo": "aceptar_todo",
+        "columnas_aprobadas": 171,
+        "relaciones_aprobadas": 42,
+        "medicion_contra_la_verdad": {
+          "columnas": {
+            "sensibles_en_la_verdad": 159,
+            "evaluables": 245,
+            "aprobadas_evaluables": 169,
+            "verdaderos_positivos": 135,
+            "precision": 0.799,
+            "exhaustividad": 0.849,
+            "f1": 0.823,
+            "sensibles_no_aprobadas": [
+              "synthea.allergies.code",
+              "synthea.careplans.code",
+              "synthea.careplans.reasoncode",
+              "synthea.devices.code",
+              "synthea.encounters.code",
+              "synthea.encounters.id",
+              "synthea.encounters.reasoncode",
+              "synthea.imaging_studies.bodysite_code",
+              "synthea.imaging_studies.modality_code",
+              "synthea.imaging_studies.modality_description",
+              "synthea.imaging_studies.procedure_code",
+              "synthea.immunizations.code",
+              "synthea.medications.code",
+              "synthea.medications.reasoncode",
+              "synthea.observations.code",
+              "synthea.procedures.code",
+              "synthea.procedures.reasoncode",
+              "synthea.providers.encounters",
+              "synthea.providers.id",
+              "synthea.providers.procedures",
+              "synthea.providers.speciality",
+              "synthea.providers.state",
+              "synthea.supplies.code",
+              "synthea.supplies.description"
+            ]
+          },
+          "relaciones": {
+            "no_declaradas_en_la_verdad": 40,
+            "encontradas": 40,
+            "propuestas_fuera_de_la_verdad": 2,
+            "no_encontradas": []
+          }
+        }
+      },
+      "de": "f01-recomendado"
+    },
+    "subconjunto": {
+      "estado": "reutilizado",
+      "segundos": 9.6,
+      "parametros": {},
+      "metricas": {
+        "base_destino": "f01_synthea_sub",
+        "pacientes": 85,
+        "control_en_subconjunto": 0,
+        "filas": {
+          "origen": 2441460,
+          "subconjunto": 102558,
+          "porcentaje": 4.2
+        },
+        "tablas_copiadas_enteras": [],
+        "tablas_vacias": [],
+        "fk_recreadas": 0,
+        "relaciones_con_huerfanas_nuevas": 0,
+        "segundos": 9.44,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "anonimizar": {
+      "estado": "ok",
+      "segundos": 123.7,
+      "parametros": {},
+      "metricas": {
+        "base_destino": "f05_synthea_anon",
+        "enmascarado": "ok",
+        "columnas_aprobadas": 171,
+        "columnas_con_regla": 117,
+        "por_clase": {
+          "queda (dato que se necesita para la utilidad)": 45,
+          "id": 43,
+          "fecha por paciente": 28,
+          "ruido": 20,
+          "queda (categoría: 9 valores distintos)": 1,
+          "queda (categoría: 0 valores distintos)": 1,
+          "queda (categoría: 1 valores distintos)": 1,
+          "queda (ubicación gruesa: 211 valores, 198 filas por valor)": 1,
+          "queda (categoría: 10 valores distintos)": 2,
+          "queda (categoría: 5 valores distintos)": 1,
+          "dirección": 3,
+          "ciudad falsa": 2,
+          "coordenada redondeada": 6,
+          "teléfono": 1,
+          "código postal a centenas": 3,
+          "generalizada a county": 2,
+          "queda (ubicación gruesa: 11 valores, 7 filas por valor)": 1,
+          "documento": 3,
+          "queda (ubicación gruesa: 11 valores, 5 filas por valor)": 1,
+          "nombre": 6,
+          "queda (categoría: 3 valores distintos)": 1,
+          "queda (ubicación gruesa: 1 valores, 85 filas por valor)": 1,
+          "queda (categoría: 2 valores distintos)": 1
+        },
+        "reglas_propagadas_por_relaciones": 5,
+        "tablas_con_camino_al_paciente": 15,
+        "tablas_por_tabla_de_mapeo": {},
+        "texto_libre": {
+          "columnas": []
+        },
+        "fk_validas": 1,
+        "segundos": {
+          "copia": 10.0,
+          "texto_libre": 0.0,
+          "enmascarar": 101.4,
+          "total": 123.7
+        }
+      }
+    },
+    "generalizar": {
+      "estado": "ok",
+      "segundos": 6.9,
+      "parametros": {
+        "k": 5,
+        "supresion": 0.1
+      },
+      "metricas": {
+        "cuasi_identificadores": [
+          "synthea.claims_transactions.placeofservice",
+          "synthea.patients.birthdate",
+          "synthea.patients.county",
+          "synthea.patients.fips",
+          "synthea.patients.gender",
+          "synthea.patients.lat",
+          "synthea.patients.lon",
+          "synthea.patients.marital",
+          "synthea.patients.state",
+          "synthea.patients.zip",
+          "synthea.payer_transitions.plan_ownership"
+        ],
+        "niveles": {
+          "synthea.claims_transactions.placeofservice": "1 de 1",
+          "synthea.patients.birthdate": "5 de 5",
+          "synthea.patients.county": "1 de 1",
+          "synthea.patients.fips": "4 de 4",
+          "synthea.patients.gender": "0 de 1",
+          "synthea.patients.lat": "4 de 4",
+          "synthea.patients.lon": "4 de 4",
+          "synthea.patients.marital": "1 de 1",
+          "synthea.patients.state": "0 de 1",
+          "synthea.patients.zip": "4 de 4",
+          "synthea.payer_transitions.plan_ownership": "0 de 1"
+        },
+        "pacientes_suprimidos": 0,
+        "riesgo_maximo_arx": "1.00 → 0.11"
+      }
+    },
+    "validar": {
+      "estado": "ok",
+      "segundos": 28.4,
+      "parametros": {
+        "n_ataques": {
+          "clinica": 150,
+          "mimic": 200,
+          "synthea": 200
+        },
+        "umbrales": {
+          "integridad_max": 0,
+          "utilidad_min": 0.8,
+          "riesgo_max": 0.5
+        }
+      },
+      "metricas": {
+        "veredicto": "entregada",
+        "chequeos": {
+          "integridad": true,
+          "reglas": true,
+          "utilidad": true,
+          "privacidad": true
+        },
+        "riesgos": {
+          "singling_out": 0.026,
+          "linkability": 0.0,
+          "inference": 0.091
+        },
+        "utilidad": "13 de 14",
+        "reglas": "36 (real 36)",
+        "calidad": 0.843,
+        "fugas_columnas_con_mas_de_5pct": 9
+      }
+    }
+  },
+  "reutiliza": {
+    "flujo": "f01-recomendado",
+    "pasos": [
+      "esquema",
+      "relaciones",
+      "deteccion",
+      "texto_libre",
+      "revision",
+      "subconjunto"
+    ],
+    "no_copiar": [
+      "manifiesto.json",
+      "anonimizar.json",
+      "reglas.csv",
+      "validar.json"
+    ]
+  },
+  "fin": "2026-12-07T14:00:39",
+  "veredicto": "entregada"
+}

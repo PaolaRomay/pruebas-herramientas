@@ -58,11 +58,28 @@ def main():
     ctx = comun.Contexto(a.flujo, a.base, perfil)
     ruta_m = ctx.ruta("manifiesto.json")
     previo = comun.leer_json(ruta_m) if ruta_m.exists() and a.desde else {"pasos": {}}
+    reu = flujo.get("reutiliza")
+    if reu:   # pasos iguales a los de otro flujo: se copian sus salidas (y su subconjunto) en lugar de repetirlos
+        origen = comun.Contexto(reu["flujo"], a.base, perfil)
+        ctx.db_sub = origen.db_sub
+        if not a.desde:
+            man_o = comun.leer_json(origen.ruta("manifiesto.json"))
+            for paso in reu["pasos"]:
+                if man_o["pasos"].get(paso, {}).get("estado") != "ok":
+                    raise SystemExit(f"{reu['flujo']} no tiene el paso {paso} completo para {a.base}")
+                previo["pasos"][paso] = dict(man_o["pasos"][paso], estado="reutilizado", de=reu["flujo"])
+            for f in origen.dir.rglob("*"):
+                if f.is_file() and f.name not in reu.get("no_copiar", []):
+                    destino = ctx.dir / f.relative_to(origen.dir)
+                    destino.parent.mkdir(parents=True, exist_ok=True)
+                    destino.write_bytes(f.read_bytes())
     man = {"flujo": a.flujo, "base": a.base, "perfil": perfil,
            "flujo_sha256": hashlib.sha256(texto.encode()).hexdigest()[:16],
            "inicio": datetime.datetime.now().isoformat(timespec="seconds"), "entorno": versiones(),
            "pasos": previo["pasos"]}
     nombres = [p["paso"] for p in flujo["pasos"]]
+    if reu:
+        man["reutiliza"] = reu
     i0 = nombres.index(a.desde) if a.desde else 0
     i1 = nombres.index(a.hasta) + 1 if a.hasta else len(nombres)
     for p in flujo["pasos"][i0:i1]:

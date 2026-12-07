@@ -1,0 +1,341 @@
+{
+  "flujo": "f05-arx",
+  "base": "mimic",
+  "perfil": {
+    "db": "mimic_demo",
+    "esquemas": [
+      "mimiciv_hosp",
+      "mimiciv_icu"
+    ],
+    "pais": "en",
+    "ancla": {
+      "tabla": "mimiciv_hosp.patients",
+      "clave": "subject_id"
+    },
+    "muestra": "hashtext('c1' || subject_id::text) % 2 = 0",
+    "control": "hashtext('control' || subject_id::text) % 5 = 0",
+    "evaluacion": "mimic",
+    "verdad": {
+      "columnas": "data/columnas_sensibles_mimic.csv",
+      "relaciones": "pruebas/_bases/evidencia/mimic-demo/relaciones.csv"
+    }
+  },
+  "flujo_sha256": "9152c0f5515b35bb",
+  "inicio": "2026-12-07T14:00:40",
+  "entorno": {
+    "python": "3.11.16",
+    "equipo": "arm64, macOS 26.6.2",
+    "presidio-analyzer": "2.2.364",
+    "presidio-structured": "0.0.8",
+    "gliner2": "2.1.0",
+    "sdmetrics": "0.25.0",
+    "anonymeter": "1.1.0",
+    "psycopg2-binary": "2.9.13",
+    "ollama": "0.40.19",
+    "postgresql_anonymizer": "3.3.2"
+  },
+  "pasos": {
+    "esquema": {
+      "estado": "reutilizado",
+      "segundos": 0.5,
+      "parametros": {},
+      "metricas": {
+        "tablas": 31,
+        "columnas": 342,
+        "fk_declaradas": 51,
+        "filas": 1398500
+      },
+      "de": "f01-recomendado"
+    },
+    "relaciones": {
+      "estado": "reutilizado",
+      "segundos": 8.7,
+      "parametros": {
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ]
+      },
+      "metricas": {
+        "segundos_metanome": 8.7,
+        "inds_binder": 2349,
+        "propuestas_clave": 115,
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ],
+        "propuestas": 73,
+        "declaradas_entre_las_propuestas": 50,
+        "no_declaradas_propuestas": 23
+      },
+      "de": "f01-recomendado"
+    },
+    "deteccion": {
+      "estado": "reutilizado",
+      "segundos": 1015.2,
+      "parametros": {
+        "llm": {
+          "modelo": "gemma4:12b-it-qat"
+        }
+      },
+      "metricas": {
+        "columnas": 342,
+        "marcadas": 222,
+        "marcadas_por_el_llm": 221,
+        "agregadas_por_presidio": 1,
+        "segundos_llm": 956.1,
+        "segundos_presidio": 49.3,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "texto_libre": {
+      "estado": "reutilizado",
+      "segundos": 191.8,
+      "parametros": {
+        "largo_minimo": 30,
+        "muestra": 50,
+        "fraccion_minima": 0.2,
+        "score_minimo": 0.5
+      },
+      "metricas": {
+        "columnas_de_texto_largo": 10,
+        "marcadas": 0,
+        "columnas_marcadas": [],
+        "segundos": 190.7
+      },
+      "de": "f01-recomendado"
+    },
+    "revision": {
+      "estado": "reutilizado",
+      "segundos": 0.0,
+      "parametros": {
+        "modo": "aceptar_todo"
+      },
+      "metricas": {
+        "modo": "aceptar_todo",
+        "columnas_aprobadas": 222,
+        "relaciones_aprobadas": 73,
+        "medicion_contra_la_verdad": {
+          "columnas": {
+            "sensibles_en_la_verdad": 247,
+            "evaluables": 338,
+            "aprobadas_evaluables": 220,
+            "verdaderos_positivos": 200,
+            "precision": 0.909,
+            "exhaustividad": 0.81,
+            "f1": 0.857,
+            "sensibles_no_aprobadas": [
+              "mimiciv_hosp.admissions.hospital_expire_flag",
+              "mimiciv_hosp.drgcodes.drg_code",
+              "mimiciv_hosp.drgcodes.drg_mortality",
+              "mimiciv_hosp.drgcodes.drg_severity",
+              "mimiciv_hosp.drgcodes.drg_type",
+              "mimiciv_hosp.emar_detail.non_formulary_visual_verification",
+              "mimiciv_hosp.emar_detail.reason_for_no_barcode",
+              "mimiciv_hosp.labevents.itemid",
+              "mimiciv_hosp.labevents.priority",
+              "mimiciv_hosp.labevents.ref_range_lower",
+              "mimiciv_hosp.labevents.ref_range_upper",
+              "mimiciv_hosp.microbiologyevents.ab_itemid",
+              "mimiciv_hosp.microbiologyevents.dilution_comparison",
+              "mimiciv_hosp.microbiologyevents.dilution_text",
+              "mimiciv_hosp.microbiologyevents.dilution_value",
+              "mimiciv_hosp.microbiologyevents.org_itemid",
+              "mimiciv_hosp.microbiologyevents.spec_itemid",
+              "mimiciv_hosp.microbiologyevents.test_itemid",
+              "mimiciv_hosp.pharmacy.dispensation",
+              "mimiciv_hosp.pharmacy.status",
+              "mimiciv_hosp.prescriptions.dose_unit_rx",
+              "mimiciv_hosp.prescriptions.dose_val_rx",
+              "mimiciv_hosp.prescriptions.doses_per_24_hrs",
+              "mimiciv_hosp.prescriptions.drug_type",
+              "mimiciv_hosp.prescriptions.form_rx",
+              "mimiciv_hosp.prescriptions.form_unit_disp",
+              "mimiciv_hosp.prescriptions.formulary_drug_cd",
+              "mimiciv_hosp.prescriptions.gsn",
+              "mimiciv_hosp.prescriptions.ndc",
+              "mimiciv_hosp.prescriptions.prod_strength",
+              "mimiciv_hosp.prescriptions.route",
+              "mimiciv_icu.chartevents.itemid",
+              "mimiciv_icu.datetimeevents.itemid",
+              "mimiciv_icu.icustays.first_careunit",
+              "mimiciv_icu.icustays.last_careunit",
+              "mimiciv_icu.icustays.los",
+              "mimiciv_icu.ingredientevents.itemid",
+              "mimiciv_icu.inputevents.itemid",
+              "mimiciv_icu.inputevents.ordercategorydescription",
+              "mimiciv_icu.inputevents.ordercomponenttypedescription",
+              "mimiciv_icu.outputevents.itemid",
+              "mimiciv_icu.procedureevents.itemid",
+              "mimiciv_icu.procedureevents.ordercategorydescription",
+              "mimiciv_icu.procedureevents.ordercategoryname",
+              "mimiciv_icu.procedureevents.originalamount",
+              "mimiciv_icu.procedureevents.originalrate",
+              "mimiciv_icu.procedureevents.value"
+            ]
+          },
+          "relaciones": {
+            "no_declaradas_en_la_verdad": 25,
+            "encontradas": 20,
+            "propuestas_fuera_de_la_verdad": 3,
+            "no_encontradas": [
+              "mimiciv_hosp.emar.pharmacy_id -> mimiciv_hosp.pharmacy.pharmacy_id",
+              "mimiciv_hosp.emar.poe_id -> mimiciv_hosp.poe.poe_id",
+              "mimiciv_hosp.emar_detail.pharmacy_id -> mimiciv_hosp.pharmacy.pharmacy_id",
+              "mimiciv_hosp.pharmacy.poe_id -> mimiciv_hosp.poe.poe_id",
+              "mimiciv_hosp.prescriptions.poe_id -> mimiciv_hosp.poe.poe_id"
+            ]
+          }
+        }
+      },
+      "de": "f01-recomendado"
+    },
+    "subconjunto": {
+      "estado": "reutilizado",
+      "segundos": 9.9,
+      "parametros": {},
+      "metricas": {
+        "base_destino": "f01_mimic_sub",
+        "pacientes": 47,
+        "control_en_subconjunto": 0,
+        "filas": {
+          "origen": 1398500,
+          "subconjunto": 639942,
+          "porcentaje": 45.76
+        },
+        "tablas_copiadas_enteras": [
+          "mimiciv_hosp.d_icd_diagnoses",
+          "mimiciv_hosp.d_icd_procedures"
+        ],
+        "tablas_vacias": [],
+        "fk_recreadas": 51,
+        "relaciones_con_huerfanas_nuevas": 0,
+        "segundos": 9.7,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "anonimizar": {
+      "estado": "ok",
+      "segundos": 721.4,
+      "parametros": {},
+      "metricas": {
+        "base_destino": "f05_mimic_anon",
+        "enmascarado": "ok",
+        "columnas_aprobadas": 222,
+        "columnas_con_regla": 124,
+        "por_clase": {
+          "queda (ubicación gruesa: 9 valores, 12 filas por valor)": 1,
+          "queda (dato que se necesita para la utilidad)": 93,
+          "id": 76,
+          "fecha por paciente": 47,
+          "queda (ubicación gruesa: 7 valores, 14 filas por valor)": 1,
+          "queda (económico no numérico)": 1,
+          "queda (fecha numérica o sin formato de fecha)": 2,
+          "teléfono": 1
+        },
+        "reglas_propagadas_por_relaciones": 3,
+        "tablas_con_camino_al_paciente": 24,
+        "tablas_por_tabla_de_mapeo": {},
+        "texto_libre": {
+          "columnas": []
+        },
+        "fk_validas": 52,
+        "segundos": {
+          "copia": 47.5,
+          "texto_libre": 0.0,
+          "enmascarar": 653.2,
+          "total": 721.4
+        }
+      }
+    },
+    "generalizar": {
+      "estado": "ok",
+      "segundos": 2.2,
+      "parametros": {
+        "k": 5,
+        "supresion": 0.1
+      },
+      "metricas": {
+        "cuasi_identificadores": [
+          "mimiciv_hosp.admissions.admission_location",
+          "mimiciv_hosp.admissions.discharge_location",
+          "mimiciv_hosp.admissions.language",
+          "mimiciv_hosp.admissions.marital_status",
+          "mimiciv_hosp.admissions.race",
+          "mimiciv_hosp.patients.anchor_age",
+          "mimiciv_hosp.patients.anchor_year",
+          "mimiciv_hosp.patients.anchor_year_group",
+          "mimiciv_hosp.patients.gender"
+        ],
+        "niveles": {
+          "mimiciv_hosp.admissions.admission_location": "2 de 2",
+          "mimiciv_hosp.admissions.discharge_location": "2 de 2",
+          "mimiciv_hosp.admissions.language": "0 de 1",
+          "mimiciv_hosp.admissions.marital_status": "1 de 1",
+          "mimiciv_hosp.admissions.race": "2 de 2",
+          "mimiciv_hosp.patients.anchor_age": "4 de 4",
+          "mimiciv_hosp.patients.anchor_year": "4 de 4",
+          "mimiciv_hosp.patients.anchor_year_group": "0 de 1",
+          "mimiciv_hosp.patients.gender": "0 de 1"
+        },
+        "pacientes_suprimidos": 4,
+        "riesgo_maximo_arx": "1.00 → 0.12"
+      }
+    },
+    "validar": {
+      "estado": "ok",
+      "segundos": 39.1,
+      "parametros": {
+        "n_ataques": {
+          "clinica": 150,
+          "mimic": 200,
+          "synthea": 200
+        },
+        "umbrales": {
+          "integridad_max": 0,
+          "utilidad_min": 0.8,
+          "riesgo_max": 0.5
+        }
+      },
+      "metricas": {
+        "veredicto": "entregada",
+        "chequeos": {
+          "integridad": true,
+          "reglas": true,
+          "utilidad": true,
+          "privacidad": true
+        },
+        "riesgos": {
+          "singling_out": 0.26,
+          "linkability": 0.0,
+          "inference": 0.063
+        },
+        "utilidad": "15 de 17",
+        "reglas": "0 (real 0)",
+        "calidad": 0.744,
+        "fugas_columnas_con_mas_de_5pct": 13
+      }
+    }
+  },
+  "reutiliza": {
+    "flujo": "f01-recomendado",
+    "pasos": [
+      "esquema",
+      "relaciones",
+      "deteccion",
+      "texto_libre",
+      "revision",
+      "subconjunto"
+    ],
+    "no_copiar": [
+      "manifiesto.json",
+      "anonimizar.json",
+      "reglas.csv",
+      "validar.json"
+    ]
+  },
+  "fin": "2026-12-07T14:13:23",
+  "veredicto": "entregada"
+}

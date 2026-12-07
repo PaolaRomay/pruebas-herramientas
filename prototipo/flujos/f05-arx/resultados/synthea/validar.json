@@ -1,0 +1,609 @@
+{
+  "filas_real": {
+    "patients": 85,
+    "encounters": 3214,
+    "conditions": 2445,
+    "observations": 33371
+  },
+  "filas_salida": {
+    "patients": 85,
+    "encounters": 3214,
+    "conditions": 2445,
+    "observations": 33371
+  },
+  "integridad": {
+    "patients: PK repetidas": 0,
+    "encounters: PK repetidas": 0,
+    "encounters.patient sin padre": 0,
+    "conditions.encounter sin padre": 0,
+    "observations.encounter sin padre": 0
+  },
+  "reglas_real": {
+    "encuentro: fin >= inicio": 0,
+    "encuentro después del nacimiento": 0,
+    "encuentro antes de la muerte (+1 día)": 8,
+    "muerte >= nacimiento": 0,
+    "condición: fin >= inicio": 0,
+    "observación dentro de su encuentro (±1 día)": 28
+  },
+  "reglas_salida": {
+    "encuentro: fin >= inicio": 0,
+    "encuentro después del nacimiento": 0,
+    "encuentro antes de la muerte (+1 día)": 8,
+    "muerte >= nacimiento": 0,
+    "condición: fin >= inicio": 0,
+    "observación dentro de su encuentro (±1 día)": 28
+  },
+  "calidad": {
+    "puntaje": 0.843,
+    "propiedades": {
+      "Column Shapes": 0.868,
+      "Column Pair Trends": 0.713,
+      "Cardinality": 1.0,
+      "Intertable Trends": 0.792
+    }
+  },
+  "privacidad": {
+    "n_ataques": 85,
+    "filas_original": 85,
+    "filas_candidata": 85,
+    "filas_control": 226,
+    "singling_out": {
+      "riesgo": 0.026,
+      "ic95": [
+        0.0,
+        0.158
+      ],
+      "tasa_ataque": 0.19,
+      "tasa_azar": 0.044,
+      "tasa_control": 0.169,
+      "concluyente": true
+    },
+    "linkability": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.031
+      ],
+      "tasa_ataque": 0.022,
+      "tasa_azar": 0.044,
+      "tasa_control": 0.022,
+      "concluyente": false
+    },
+    "inference": {
+      "riesgo": 0.091,
+      "ic95": [
+        0.0,
+        0.212
+      ],
+      "tasa_ataque": 0.213,
+      "tasa_azar": 0.123,
+      "tasa_control": 0.134,
+      "concluyente": true
+    },
+    "dcr": {
+      "copias_exactas_pct": 0.0,
+      "mediana_candidata": 0.325,
+      "mediana_control": 0.165,
+      "pct_candidata_mas_cerca_que_p5_control": 0.0
+    }
+  },
+  "riesgo_arx": {
+    "real": {
+      "fraccion_unicos": 0.976,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.988,
+      "k2_suprimidos": 1,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "raza": 0,
+        "etnia": 0,
+        "estado_civil": 1,
+        "condado": 1
+      }
+    },
+    "salida": {
+      "fraccion_unicos": 0.059,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.176,
+      "k2_suprimidos": 5,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 0,
+        "raza": 0,
+        "etnia": 0,
+        "estado_civil": 0,
+        "condado": 0
+      }
+    }
+  },
+  "utilidad": {
+    "por_consulta": {
+      "Pacientes por condición (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Condiciones más frecuentes (top 10 códigos)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Duración mediana del encuentro (horas)": {
+        "tipo": "escalar",
+        "real": 0.524,
+        "candidata": 0.524,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Encuentros por paciente (media)": {
+        "tipo": "escalar",
+        "real": 37.812,
+        "candidata": 37.812,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "% de pacientes fallecidos": {
+        "tipo": "escalar",
+        "real": 10.588,
+        "candidata": 10.588,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Edad mediana": {
+        "tipo": "escalar",
+        "real": 45.424,
+        "candidata": null,
+        "error_relativo": null,
+        "se_conserva": false
+      },
+      "Encuentros por clase": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Pacientes por sexo": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Pacientes por raza": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Costo medio del encuentro": {
+        "tipo": "escalar",
+        "real": 118.275,
+        "candidata": 118.369,
+        "error_relativo": 0.001,
+        "se_conserva": true
+      },
+      "Observaciones más frecuentes (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 10,
+        "se_conserva": true
+      },
+      "Observaciones por encuentro (media)": {
+        "tipo": "escalar",
+        "real": 10.383,
+        "candidata": 10.383,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      },
+      "Encuentros por año": {
+        "tipo": "distribucion",
+        "variacion_total": 0.034,
+        "se_conserva": true
+      },
+      "% de condiciones resueltas (con fin)": {
+        "tipo": "escalar",
+        "real": 70.061,
+        "candidata": 70.061,
+        "error_relativo": 0.0,
+        "se_conserva": true
+      }
+    },
+    "se_conservan": 13,
+    "de": 14
+  },
+  "fugas": [
+    {
+      "columna": "synthea.allergies.patient",
+      "categoria": "ident_opaco",
+      "filas": 58,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.allergies.encounter",
+      "categoria": "ident_opaco",
+      "filas": 58,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.careplans.id",
+      "categoria": "ident_registro",
+      "filas": 250,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.careplans.patient",
+      "categoria": "ident_opaco",
+      "filas": 250,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.careplans.encounter",
+      "categoria": "ident_opaco",
+      "filas": 250,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims.id",
+      "categoria": "ident_registro",
+      "filas": 4648,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims.patientid",
+      "categoria": "ident_opaco",
+      "filas": 4648,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims.providerid",
+      "categoria": "ident_profesional",
+      "filas": 4648,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims.appointmentid",
+      "categoria": "ident_opaco",
+      "filas": 4648,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims.supervisingproviderid",
+      "categoria": "ident_profesional",
+      "filas": 4648,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims_transactions.id",
+      "categoria": "ident_registro",
+      "filas": 41891,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.claims_transactions.claimid",
+      "categoria": "ident_registro",
+      "filas": 41891,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims_transactions.chargeid",
+      "categoria": "ident_registro",
+      "filas": 41891,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.claims_transactions.patientid",
+      "categoria": "ident_opaco",
+      "filas": 41891,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims_transactions.appointmentid",
+      "categoria": "ident_opaco",
+      "filas": 41891,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims_transactions.providerid",
+      "categoria": "ident_profesional",
+      "filas": 41891,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.claims_transactions.supervisingproviderid",
+      "categoria": "ident_profesional",
+      "filas": 41891,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.conditions.patient",
+      "categoria": "ident_opaco",
+      "filas": 2445,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.conditions.encounter",
+      "categoria": "ident_opaco",
+      "filas": 2445,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.devices.patient",
+      "categoria": "ident_opaco",
+      "filas": 98,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.devices.encounter",
+      "categoria": "ident_opaco",
+      "filas": 98,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.devices.udi",
+      "categoria": "ident_directo",
+      "filas": 98,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.encounters.id",
+      "categoria": "ident_opaco",
+      "filas": 3214,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.encounters.patient",
+      "categoria": "ident_opaco",
+      "filas": 3214,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.encounters.provider",
+      "categoria": "ident_profesional",
+      "filas": 3214,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.imaging_studies.id",
+      "categoria": "ident_registro",
+      "filas": 111,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.imaging_studies.patient",
+      "categoria": "ident_opaco",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.imaging_studies.encounter",
+      "categoria": "ident_opaco",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.imaging_studies.series_uid",
+      "categoria": "ident_opaco",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.imaging_studies.instance_uid",
+      "categoria": "ident_opaco",
+      "filas": 111,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.immunizations.patient",
+      "categoria": "ident_opaco",
+      "filas": 1172,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.immunizations.encounter",
+      "categoria": "ident_opaco",
+      "filas": 1172,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.medications.patient",
+      "categoria": "ident_opaco",
+      "filas": 1434,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.medications.encounter",
+      "categoria": "ident_opaco",
+      "filas": 1434,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.observations.patient",
+      "categoria": "ident_opaco",
+      "filas": 35816,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.observations.encounter",
+      "categoria": "ident_opaco",
+      "filas": 33371,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.id",
+      "categoria": "ident_opaco",
+      "filas": 85,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.ssn",
+      "categoria": "ident_directo",
+      "filas": 85,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.drivers",
+      "categoria": "ident_directo",
+      "filas": 72,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.passport",
+      "categoria": "ident_directo",
+      "filas": 68,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.first",
+      "categoria": "ident_directo",
+      "filas": 85,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.middle",
+      "categoria": "ident_directo",
+      "filas": 69,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.last",
+      "categoria": "ident_directo",
+      "filas": 85,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.maiden",
+      "categoria": "ident_directo",
+      "filas": 25,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.patients.address",
+      "categoria": "ident_directo",
+      "filas": 85,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.payer_transitions.patient",
+      "categoria": "ident_opaco",
+      "filas": 3186,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.payer_transitions.memberid",
+      "categoria": "ident_directo",
+      "filas": 2438,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.payer_transitions.owner_name",
+      "categoria": "ident_directo",
+      "filas": 2438,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.procedures.patient",
+      "categoria": "ident_opaco",
+      "filas": 7177,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.procedures.encounter",
+      "categoria": "ident_opaco",
+      "filas": 7177,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.id",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.name",
+      "categoria": "ident_directo",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.gender",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.providers.speciality",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.providers.address",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.city",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.state",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.providers.zip",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 2.8
+    },
+    {
+      "columna": "synthea.providers.lat",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.lon",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.providers.encounters",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.providers.procedures",
+      "categoria": "ident_profesional",
+      "filas": 211,
+      "quedan_pct": 100.0
+    },
+    {
+      "columna": "synthea.supplies.patient",
+      "categoria": "ident_opaco",
+      "filas": 541,
+      "quedan_pct": 0.0
+    },
+    {
+      "columna": "synthea.supplies.encounter",
+      "categoria": "ident_opaco",
+      "filas": 541,
+      "quedan_pct": 0.0
+    }
+  ],
+  "limpieza": {
+    "esquemas_auxiliares_que_quedan": "ninguno"
+  },
+  "avisos": [],
+  "chequeos": {
+    "integridad": true,
+    "reglas": true,
+    "utilidad": true,
+    "privacidad": true
+  },
+  "veredicto": "entregada",
+  "segundos": 27.9
+}

@@ -26,6 +26,7 @@ prototipo/
     revision.py        revisión humana simulada + medición contra la verdad
     subconjunto.py     script propio de subconjunto (C1)
     anonimizar.py      PostgreSQL Anonymizer con reglas generadas (B1) · flujo.sql: funciones nuevas
+    generalizar.py     ARX: k-anonimato del registro por paciente (B3) · ArxGeneralizar.java
     validar.py         E3 + F1 con bloqueo
   flujos/
     f01-recomendado/
@@ -49,7 +50,9 @@ Metanome y ARX, y el `.venv` del repo.
 ## Cómo se agrega un flujo
 
 Copiar `flujos/f01-recomendado/` con otro nombre, cambiar `flujo.yaml` (otro paso, otros parámetros, otro orden) y,
-si hace falta una herramienta nueva, agregar su módulo en `pasos/` con la misma interfaz.
+si hace falta una herramienta nueva, agregar su módulo en `pasos/` con la misma interfaz. Con `reutiliza` (ver
+`flujos/f05-arx/flujo.yaml`) se copian las salidas de los primeros pasos de otro flujo, para que la comparación
+cambie solo lo que se quiere comparar.
 
 ## Flujos
 
@@ -59,7 +62,7 @@ si hace falta una herramienta nueva, agregar su módulo en `pasos/` con la misma
 | f02 | Igual, sintetizando (MOSTLY AI / SDV) en lugar de anonimizar | Pendiente |
 | f03 | Solo Presidio en la detección | Pendiente |
 | f04 | Anonimizar antes de extraer | Pendiente |
-| f05 | Generalizar edad y geografía con ARX además de anonimizar | Pendiente |
+| [f05-arx](flujos/f05-arx/ficha.md) | f01 + ARX generaliza los cuasi-identificadores (k = 5) antes de validar | Hecho |
 | f06 | Arranca de un pedido en lenguaje natural (G1) | Pendiente |
 
 Resultados de todas las corridas: [resultados.md](resultados.md).

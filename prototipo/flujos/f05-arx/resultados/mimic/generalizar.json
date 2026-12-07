@@ -1,0 +1,86 @@
+{
+  "k": 5,
+  "limite_supresion": 0.1,
+  "pacientes": 47,
+  "cuasi_identificadores": [
+    "mimiciv_hosp.admissions.admission_location",
+    "mimiciv_hosp.admissions.discharge_location",
+    "mimiciv_hosp.admissions.language",
+    "mimiciv_hosp.admissions.marital_status",
+    "mimiciv_hosp.admissions.race",
+    "mimiciv_hosp.patients.anchor_age",
+    "mimiciv_hosp.patients.anchor_year",
+    "mimiciv_hosp.patients.anchor_year_group",
+    "mimiciv_hosp.patients.gender"
+  ],
+  "seguidores": [],
+  "niveles": {
+    "mimiciv_hosp.admissions.admission_location": "2 de 2",
+    "mimiciv_hosp.admissions.discharge_location": "2 de 2",
+    "mimiciv_hosp.admissions.language": "0 de 1",
+    "mimiciv_hosp.admissions.marital_status": "1 de 1",
+    "mimiciv_hosp.admissions.race": "2 de 2",
+    "mimiciv_hosp.patients.anchor_age": "4 de 4",
+    "mimiciv_hosp.patients.anchor_year": "4 de 4",
+    "mimiciv_hosp.patients.anchor_year_group": "0 de 1",
+    "mimiciv_hosp.patients.gender": "0 de 1"
+  },
+  "columnas_generalizadas": {
+    "mimiciv_hosp.admissions.admission_location": {
+      "nivel": 2,
+      "de": 2,
+      "valores_distintos_antes": 9,
+      "valores_distintos_despues": 1
+    },
+    "mimiciv_hosp.admissions.discharge_location": {
+      "nivel": 2,
+      "de": 2,
+      "valores_distintos_antes": 7,
+      "valores_distintos_despues": 1
+    },
+    "mimiciv_hosp.admissions.marital_status": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 4,
+      "valores_distintos_despues": 1
+    },
+    "mimiciv_hosp.admissions.race": {
+      "nivel": 2,
+      "de": 2,
+      "valores_distintos_antes": 11,
+      "valores_distintos_despues": 1
+    },
+    "mimiciv_hosp.patients.anchor_age": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 33,
+      "valores_distintos_despues": 1
+    },
+    "mimiciv_hosp.patients.anchor_year": {
+      "nivel": 4,
+      "de": 4,
+      "valores_distintos_antes": 39,
+      "valores_distintos_despues": 1
+    }
+  },
+  "pacientes_suprimidos": 4,
+  "arx": {
+    "arx": "3.9.2",
+    "algoritmo": "OPTIMAL",
+    "riesgo_antes": {
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "fraccion_unicos": 1.0
+    },
+    "riesgo_despues": {
+      "riesgo_maximo": 0.125,
+      "riesgo_promedio": 0.09302325581395349,
+      "fraccion_unicos": 0.0
+    },
+    "clases_equivalencia": 4,
+    "clase_min": 8,
+    "perdida_informacion": "0.6312133602500272",
+    "segundos": 0.028693333
+  },
+  "segundos": 2.2
+}

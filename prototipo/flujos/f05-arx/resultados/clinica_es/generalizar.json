@@ -1,0 +1,88 @@
+{
+  "k": 5,
+  "limite_supresion": 0.1,
+  "pacientes": 162,
+  "cuasi_identificadores": [
+    "public.contacto_emergencia.parentesco",
+    "public.paciente.cod_prestador",
+    "public.paciente.codigo_postal",
+    "public.paciente.comunidad_autonoma",
+    "public.paciente.estado_civil",
+    "public.paciente.fecha_nacimiento",
+    "public.paciente.nacionalidad",
+    "public.paciente.provincia",
+    "public.paciente.sexo"
+  ],
+  "seguidores": [
+    "public.paciente.localidad = provincia"
+  ],
+  "niveles": {
+    "public.contacto_emergencia.parentesco": "1 de 1",
+    "public.paciente.cod_prestador": "1 de 1",
+    "public.paciente.codigo_postal": "0 de 1",
+    "public.paciente.comunidad_autonoma": "0 de 1",
+    "public.paciente.estado_civil": "1 de 1",
+    "public.paciente.fecha_nacimiento": "5 de 5",
+    "public.paciente.nacionalidad": "1 de 1",
+    "public.paciente.provincia": "0 de 1",
+    "public.paciente.sexo": "1 de 1"
+  },
+  "columnas_generalizadas": {
+    "public.contacto_emergencia.parentesco": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 15,
+      "valores_distintos_despues": 1
+    },
+    "public.paciente.cod_prestador": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 7,
+      "valores_distintos_despues": 1
+    },
+    "public.paciente.estado_civil": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 5,
+      "valores_distintos_despues": 1
+    },
+    "public.paciente.fecha_nacimiento": {
+      "nivel": 5,
+      "de": 5,
+      "valores_distintos_antes": 162,
+      "valores_distintos_despues": 1
+    },
+    "public.paciente.nacionalidad": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 6,
+      "valores_distintos_despues": 1
+    },
+    "public.paciente.sexo": {
+      "nivel": 1,
+      "de": 1,
+      "valores_distintos_antes": 2,
+      "valores_distintos_despues": 1
+    }
+  },
+  "pacientes_suprimidos": 12,
+  "arx": {
+    "arx": "3.9.2",
+    "algoritmo": "OPTIMAL",
+    "riesgo_antes": {
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "fraccion_unicos": 1.0
+    },
+    "riesgo_despues": {
+      "riesgo_maximo": 0.16666666666666666,
+      "riesgo_promedio": 0.07333333333333333,
+      "fraccion_unicos": 0.0
+    },
+    "clases_equivalencia": 11,
+    "clase_min": 6,
+    "perdida_informacion": "0.6256663203203987",
+    "segundos": 0.033114792
+  },
+  "segundos": 2.0
+}

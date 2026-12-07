@@ -1,0 +1,9 @@
+{
+  "columnas": 256,
+  "marcadas": 171,
+  "marcadas_por_el_llm": 170,
+  "agregadas_por_presidio": 1,
+  "segundos_llm": 736.8,
+  "segundos_presidio": 44.3,
+  "avisos": []
+}
