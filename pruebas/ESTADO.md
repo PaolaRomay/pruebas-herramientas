@@ -63,17 +63,14 @@ pruebas de «F2» corresponden a la funcionalidad F2 del sistema (relaciones no 
 | F2m | **SchemaSpy** y **Metanome** (BINDER, SPIDER) descubren relaciones no declaradas | Entender el esquema | Hecha (2026-11-13) | [ficha](salud/F2-relaciones-herramientas/ficha.md) |
 | G1m | Orquestación con el LLM local | Orquestar | Hecha (2026-11-12) | [ficha](salud/G1-orquestacion/ficha.md) |
 
-## Pendientes de decisión que traban pruebas
+## Decisiones cerradas
 
-| Pendiente | Lo define | Traba |
-|---|---|---|
-| Congelar `data/columnas_sensibles_borrador.csv` | Paola y Jero | A1–A8 (métricas provisorias hasta entonces) |
+### `data/columnas_sensibles_borrador.csv`: congelada (2026-12-08)
 
-### Propuesta de Jero para los «dudoso» de la lista (2026-10-11, a cerrar con Paola)
+Propuesta de Jero (2026-10-11), confirmada por Paola el 2026-12-08. Ya no es un borrador: A1–A8 dejan de ser
+provisorias desde esta fecha; una prueba corrida antes puede diferir en las 10 columnas que estaban en «dudoso».
 
-El CSV no se modificó. Al congelarlo:
-
-| Columnas | Propuesta | Motivo |
+| Columnas | Decisión | Motivo |
 |---|---|---|
 | `customer.create_date`, `payment.payment_date`, `rental.rental_date`, `rental.return_date` | no | El riesgo de las fechas como cuasi-identificador se mide en E (Anonymeter), no en A |
 | `address.district`, `address.postal_code`, `city.city` | si | Son parte de la dirección de la persona |

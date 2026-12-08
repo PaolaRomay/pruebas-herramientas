@@ -19,8 +19,10 @@ La regla que hace comparables las pruebas:
 - **Datos:** la base de ejemplo **Pagila** (pagila-v4.0.0) en PostgreSQL, igual para todos. Ver el
   [glosario y método](glosario-y-metodo.md#pagila).
 - **Verdad de referencia** para las pruebas de detección: una lista de columnas sensibles armada a mano,
-  [`data/columnas_sensibles_borrador.csv`](../data/columnas_sensibles_borrador.csv). **Todavía es un borrador**:
-  hay que congelarla antes de dar por cerradas las comparaciones de la función A.
+  [`data/columnas_sensibles_borrador.csv`](../data/columnas_sensibles_borrador.csv). **Congelada el 2026-12-08**
+  (19 sensibles, 12 no sensibles; ver la decisión en [ESTADO.md](../pruebas/ESTADO.md#decisiones-cerradas)). Las
+  comparaciones de la función A corridas antes de esa fecha son provisorias en las 10 columnas que estaban en
+  «dudoso».
 - Las pruebas son **exploratorias**. Lo importante es que queden registradas de forma comparable, no
   agotar cada herramienta.
 
