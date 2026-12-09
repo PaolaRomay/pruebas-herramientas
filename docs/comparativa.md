@@ -4,8 +4,8 @@
 
 Una sección por función del [plan de pruebas](plan-de-pruebas.md). Cada tabla sale de los resultados que ya
 están en el repositorio, medidos con las mismas métricas sobre los mismos datos. Los números de esta página son
-**al 2026-10-11** (C, al 2026-11-02). Las tablas completas y actualizadas se regeneran con un script y están enlazadas en cada
-sección.
+**al 2026-10-11** (A, al 2026-12-08; C, al 2026-11-02). Las tablas completas y actualizadas se regeneran con un
+script y están enlazadas en cada sección.
 
 | Función | Pruebas con resultados | Tabla completa |
 |---|---|---|
@@ -28,21 +28,24 @@ Por ahora solo A1 tiene resultados. Cuando A7 (Tonic Textual) y las pruebas con 
 entran solas en la tabla completa: [`scripts/comparar_deteccion.py`](../scripts/comparar_deteccion.py) lee todos
 los `pruebas/A*/resultados/*_columnas.csv`.
 
-Mejor configuración de cada modo de A1 (Presidio), sobre 19 columnas evaluables:
+Mejor configuración de cada modo de A1 (Presidio), sobre 29 columnas evaluables (lista de referencia congelada
+el 2026-12-08):
 
 | Prueba | Configuración | TP | FP | FN | Precisión | Recall | F1 |
 |---|---|---|---|---|---|---|---|
-| A1 | presidio-structured (las tres estrategias, cualquier umbral) | 10 | 4 | 1 | 0,71 | 0,91 | **0,80** |
-| A1 | Presidio valor por valor, umbral 0 | 9 | 3 | 2 | 0,75 | 0,82 | 0,78 |
-| A1 | Presidio con el nombre de la columna como contexto, umbral 0 | 8 | 3 | 3 | 0,73 | 0,73 | 0,73 |
+| A1 | presidio-structured (las tres estrategias, cualquier umbral) | 15 | 8 | 2 | 0,65 | 0,88 | **0,75** |
+| A1 | Presidio valor por valor, umbral 0 | 12 | 7 | 5 | 0,63 | 0,71 | 0,67 |
+| A1 | Presidio con el nombre de la columna como contexto, umbral 0 | 12 | 7 | 5 | 0,63 | 0,71 | 0,67 |
 
 **Lo que se escapa:**
 
-- `staff.password` (un hash) no la detecta ninguna configuración.
-- `customer.uuid` y `address.phone` (solo dígitos, lo toma por fecha) se escapan según la configuración.
+- `staff.password` (un hash) y `payment.amount` (un monto) no los detecta ninguna configuración.
+- `customer.uuid`, `address.phone` y `address.postal_code` (solo dígitos, los toma por fecha) se escapan según
+  la configuración.
 
-**Falsos positivos estables:** `country.country`, `language.name` y `film.description`, más `film.title` con
-structured. Detalle y motivos en la [ficha de A1](../pruebas/A1-presidio/ficha.md).
+**Falsos positivos estables:** `country.country`, `language.name`, `film.description`, las tres fechas de
+negocio (`payment.payment_date`, `rental.rental_date`, `rental.return_date`, ahora «no sensibles» en la lista
+congelada) y, con structured, `film.title`. Detalle y motivos en la [ficha de A1](../pruebas/A1-presidio/ficha.md).
 
 ---
 
