@@ -4,13 +4,13 @@
 
 Una sección por función del [plan de pruebas](plan-de-pruebas.md). Cada tabla sale de los resultados que ya
 están en el repositorio, medidos con las mismas métricas sobre los mismos datos. Los números de esta página son
-**al 2026-10-11** (A, al 2026-12-08; C, al 2026-11-02). Las tablas completas y actualizadas se regeneran con un
-script y están enlazadas en cada sección.
+**al 2026-10-11** (A, al 2026-12-08; B, al 2026-12-15; C, al 2026-11-02). Las tablas completas y actualizadas se
+regeneran con un script y están enlazadas en cada sección.
 
 | Función | Pruebas con resultados | Tabla completa |
 |---|---|---|
 | A — Detectar | A1, A3 (A7 en curso) | [`resultados_comparados/deteccion_resumen.md`](../resultados_comparados/deteccion_resumen.md) |
-| B — Anonimizar | B2, B3 (B1 en curso) | [ficha de B2](../pruebas/B2-presidio-cifrado/ficha.md) · [ficha de B3](../pruebas/B3-arx/resultados/b3_resumen.md) |
+| B — Anonimizar | B1, B2, B3 | [ficha de B1](../pruebas/B1-anon/ficha.md) · [ficha de B2](../pruebas/B2-presidio-cifrado/ficha.md) · [ficha de B3](../pruebas/B3-arx/resultados/b3_resumen.md) |
 | C — Extraer subconjuntos | C1 (Condenser y script propio) | [ficha del script propio](../pruebas/C1-script-propio/ficha.md#resultados-frente-a-condenser-corrida-2) |
 | D — Sintetizar | D2, D5 | [`resultados_comparados/sintesis_resumen.md`](../resultados_comparados/sintesis_resumen.md) |
 | E — Validar privacidad | E3 (evaluador común), E5 (vía E3) | sección Privacidad de la tabla de D |
@@ -108,17 +108,21 @@ esquema real: genera el Sakila clásico y pierde todos los pagos por la fecha.
 **Pregunta:** ¿se puede anonimizar la base en el lugar, sin romper las claves, conservando lo útil y sin dejar
 reconocer a nadie?
 
-Por ahora solo B3 (ARX, k-anonimato) tiene resultados. Sobre las 799 personas de `e3_entrenamiento`:
+B1, B2 y B3 sobre las 799 personas de `e3_entrenamiento`:
 
-| Variante | Qué queda de cada persona | Restricciones violadas | Riesgo (Anonymeter, máx.) | Ciudad y CP intactos |
+| Herramienta | Qué queda de cada persona | Restricciones violadas | Riesgo (Anonymeter, máx.) | Calidad (SDMetrics) |
 |---|---|---|---|---|
-| k = 2 | país, año de alta | 0 | 0,000 | 0 de 799 |
-| k = 5 | 1 dígito del CP, año de alta | 0 | 0,010 | 0 de 799 |
-| k = 5, solo ciudad, país y fecha | mes de alta | 0 | 0,019 | 0 de 799 |
+| B1 · PostgreSQL Anonymizer (nativas) | `district` sin enmascarar (sin función nativa) | 0 | 0,215 | 0,910 |
+| B3 · ARX, k = 2 | país, año de alta | 0 | 0,000 | — |
+| B3 · ARX, k = 5 | 1 dígito del CP, año de alta | 0 | 0,010 | — |
+| B3 · ARX, k = 5, solo ciudad/país/fecha | mes de alta | 0 | 0,019 | — |
 
-**En una línea:** ARX protege muy bien y no rompe ninguna clave, pero con una base chica y dispersa borra casi
-toda la información útil, no genera valores falsos (deja `*`) y trabaja con una sola tabla. Detalle en la
-[ficha de B3](../pruebas/B3-arx/ficha.md).
+**En una línea:** ninguna de las dos rompe las claves. ARX protege muy bien pero, con una base chica y dispersa,
+borra casi toda la información útil, no genera valores falsos (deja `*`) y trabaja con una sola tabla.
+PostgreSQL Anonymizer genera valores falsos con buen formato y mantiene la base utilizable (calidad 0,910),
+pero sus funciones nativas no cubren todas las columnas marcadas sensibles: la que queda sin cubrir (`district`)
+es justo la que explica casi todo el riesgo residual medido. Detalle en las fichas de
+[B1](../pruebas/B1-anon/ficha.md) y [B3](../pruebas/B3-arx/ficha.md).
 
 ---
 

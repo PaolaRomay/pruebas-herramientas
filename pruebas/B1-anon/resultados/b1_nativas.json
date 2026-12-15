@@ -1,0 +1,109 @@
+{
+  "prueba": "B1",
+  "variante": "nativas",
+  "origen": "e3_entrenamiento",
+  "destino": "b1_nativas",
+  "fecha": "2026-12-15T18:02:20",
+  "segundos_copia": 2.1,
+  "columnas_con_regla": [
+    {
+      "columna": "customer.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "customer.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "customer.email",
+      "regla": "FUNCTION anon.fake_email()"
+    },
+    {
+      "columna": "customer.uuid",
+      "regla": "FUNCTION public.uuid_nuevo()"
+    },
+    {
+      "columna": "address.address",
+      "regla": "FUNCTION anon.fake_address()"
+    },
+    {
+      "columna": "address.address2",
+      "regla": "VALUE NULL"
+    },
+    {
+      "columna": "address.postal_code",
+      "regla": "FUNCTION anon.fake_postcode()"
+    },
+    {
+      "columna": "address.phone",
+      "regla": "FUNCTION anon.random_phone()"
+    },
+    {
+      "columna": "city.city",
+      "regla": "FUNCTION anon.fake_city()"
+    },
+    {
+      "columna": "staff.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "staff.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "staff.email",
+      "regla": "FUNCTION anon.fake_email()"
+    },
+    {
+      "columna": "staff.username",
+      "regla": "FUNCTION anon.hash(username)"
+    },
+    {
+      "columna": "staff.password",
+      "regla": "VALUE ''***''"
+    },
+    {
+      "columna": "staff.picture",
+      "regla": "VALUE NULL"
+    },
+    {
+      "columna": "actor.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "actor.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "payment.amount",
+      "regla": "FUNCTION anon.noise(amount, 0.2)"
+    }
+  ],
+  "columnas_sin_funcion_nativa": [
+    "address.district"
+  ],
+  "enmascarado": "ok",
+  "segundos_enmascarar": 1.3,
+  "fk_antes": 37,
+  "fk_despues": 37,
+  "customer": {
+    "clientes": 799,
+    "nombre_completo_igual_al_original": 0,
+    "correo_igual_al_original": 0,
+    "nombres_completos_distintos": 798,
+    "de": 799,
+    "correos_con_formato_valido": 799,
+    "uuid_no_nulos": 799
+  },
+  "staff": {
+    "empleados": 1500,
+    "usuario_igual_al_original": 0,
+    "password_igual_al_original": 0
+  },
+  "payment": {
+    "pagos": 41064,
+    "monto_negativo": 0,
+    "monto_igual_al_original": 531
+  },
+  "segundos_copia_de_vuelta": 1.5
+}

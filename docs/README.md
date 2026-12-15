@@ -27,6 +27,7 @@ Para una lectura rápida alcanza con los pasos 3 y 4. Si un término no se entie
 |---|---|---|---|---|
 | A1 | Presidio | Detectar | [ficha](../pruebas/A1-presidio/ficha.md) | Tabla de métricas y «Hallazgos» |
 | A3 | Presidio con reconocedor de cédula uruguaya | Detectar | [ficha](../pruebas/A3-presidio-cedula/ficha.md) | «En pocas palabras» y la tabla de variantes |
+| B1 | PostgreSQL Anonymizer | Anonimizar | [ficha](../pruebas/B1-anon/ficha.md) | «En pocas palabras»: la columna que queda sin enmascarar |
 | B2 | Presidio con cifrado reversible | Anonimizar | [ficha](../pruebas/B2-presidio-cifrado/ficha.md) | «En pocas palabras» y la tabla de variantes |
 | A7 | Tonic Textual | Detectar | [ficha](../pruebas/A7-tonic-textual/ficha.md) | 🔄 en curso: todavía sin resultados |
 | D2 | MOSTLY AI | Sintetizar | [ficha](../pruebas/D2-mostlyai/ficha.md) | «En pocas palabras», los gráficos y «Hallazgos» |
