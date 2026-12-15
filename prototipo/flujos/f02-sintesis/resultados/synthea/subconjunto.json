@@ -1,0 +1,16 @@
+{
+  "base_destino": "f01_synthea_sub",
+  "pacientes": 85,
+  "control_en_subconjunto": 0,
+  "filas": {
+    "origen": 2441460,
+    "subconjunto": 102558,
+    "porcentaje": 4.2
+  },
+  "tablas_copiadas_enteras": [],
+  "tablas_vacias": [],
+  "fk_recreadas": 0,
+  "relaciones_con_huerfanas_nuevas": 0,
+  "segundos": 9.44,
+  "avisos": []
+}

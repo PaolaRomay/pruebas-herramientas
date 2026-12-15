@@ -1,0 +1,53 @@
+{
+  "base_destino": "f02_mimic_anon",
+  "herramienta": "MOSTLY AI (SDK local)",
+  "alcance": {
+    "patients": 6,
+    "admissions": 15,
+    "diagnoses_icd": 4,
+    "icustays": 7,
+    "labevents": 6
+  },
+  "pacientes": 47,
+  "filas_real": {
+    "patients": 47,
+    "admissions": 115,
+    "diagnoses_icd": 1774,
+    "icustays": 66,
+    "labevents": 48042
+  },
+  "filas_sinteticas": {
+    "patients": 47,
+    "admissions": 110,
+    "diagnoses_icd": 1746,
+    "icustays": 58,
+    "labevents": 26127
+  },
+  "claves_renumeradas": [
+    "patients.subject_id",
+    "admissions.hadm_id",
+    "icustays.stay_id"
+  ],
+  "fechas_como_texto": [
+    "patients.dod"
+  ],
+  "posproceso_columnas_por_tabla": {},
+  "mostly": {
+    "segundos_entrenar": 1863.3,
+    "segundos_generar": 17.3,
+    "max_minutos_por_tabla": 5.0,
+    "pacientes": 47,
+    "filas": {
+      "icustays": 58,
+      "admissions": 110,
+      "labevents": 26127,
+      "diagnoses_icd": 1746,
+      "patients": 47
+    },
+    "metricas_por_tabla": {}
+  },
+  "segundos": {
+    "sintetizar": 1899.8,
+    "total": 1905.1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "base_destino": "f02_synthea_anon",
+  "herramienta": "MOSTLY AI (SDK local)",
+  "alcance": {
+    "patients": 9,
+    "encounters": 9,
+    "conditions": 5,
+    "observations": 8
+  },
+  "pacientes": 85,
+  "filas_real": {
+    "patients": 85,
+    "encounters": 3214,
+    "conditions": 2445,
+    "observations": 33371
+  },
+  "filas_sinteticas": {
+    "patients": 85,
+    "encounters": 3412,
+    "conditions": 2412,
+    "observations": 20972
+  },
+  "claves_renumeradas": [],
+  "fechas_como_texto": [],
+  "posproceso_columnas_por_tabla": {},
+  "mostly": {
+    "segundos_entrenar": 1120.9,
+    "segundos_generar": 17.2,
+    "max_minutos_por_tabla": 5.0,
+    "pacientes": 85,
+    "filas": {
+      "conditions": 2412,
+      "patients": 85,
+      "encounters": 3412,
+      "observations": 20972
+    },
+    "metricas_por_tabla": {
+      "conditions": {
+        "accuracy": 0.6007696,
+        "dcr_share": 0.5
+      },
+      "observations": {
+        "accuracy": 0.7818186,
+        "dcr_share": 0.663
+      }
+    }
+  },
+  "segundos": {
+    "sintetizar": 1141.8,
+    "total": 1146.9
+  }
+}

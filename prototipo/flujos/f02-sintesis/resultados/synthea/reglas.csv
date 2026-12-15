@@ -1,0 +1,27 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+synthea.conditions,code,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,167
+synthea.conditions,description,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,166
+synthea.conditions,encounter,ID_PERSONA,sintético (sin posproceso): id,,,1579
+synthea.conditions,start,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,1436
+synthea.conditions,stop,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,974
+synthea.encounters,base_encounter_cost,ECONOMICO,sintético (sin posproceso): ruido,,,10
+synthea.encounters,description,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,39
+synthea.encounters,encounterclass,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,10
+synthea.encounters,id,,sintético (sin posproceso): id,,synthea.observations.encounter,
+synthea.encounters,patient,ID_PERSONA,sintético (sin posproceso): id,,,85
+synthea.encounters,start,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,3194
+synthea.encounters,stop,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,3208
+synthea.observations,category,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,6
+synthea.observations,date,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,4205
+synthea.observations,description,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,209
+synthea.observations,encounter,ID_PERSONA,sintético (sin posproceso): id,,,1209
+synthea.observations,value,OTRO,sintético (sin posproceso): id,,,2437
+synthea.patients,birthdate,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,84
+synthea.patients,county,LOCATION,"sintético (sin posproceso): queda (ubicación gruesa: 11 valores, 7 filas por valor)",,,11
+synthea.patients,deathdate,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,9
+synthea.patients,ethnicity,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2
+synthea.patients,gender,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2
+synthea.patients,id,ID_PERSONA,sintético (sin posproceso): id,,,85
+synthea.patients,income,ECONOMICO,sintético (sin posproceso): ruido,,,84
+synthea.patients,marital,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,4
+synthea.patients,race,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,3

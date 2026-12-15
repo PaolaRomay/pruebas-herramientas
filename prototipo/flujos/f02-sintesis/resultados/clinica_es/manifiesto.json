@@ -1,0 +1,249 @@
+{
+  "flujo": "f02-sintesis",
+  "base": "clinica_es",
+  "perfil": {
+    "db": "clinica_es",
+    "esquemas": [
+      "public"
+    ],
+    "pais": "es",
+    "ancla": {
+      "tabla": "public.paciente",
+      "clave": "id_paciente"
+    },
+    "muestra": "hashtext('c1' || id_paciente::text) % 10 = 0",
+    "control": "hashtext('control' || id_paciente::text) % 5 = 0",
+    "evaluacion": "clinica",
+    "verdad": {
+      "columnas": "pruebas/espanol/_bases/verdad/es/verdad_columnas.csv",
+      "relaciones": "pruebas/espanol/_bases/verdad/es/verdad_relaciones.csv"
+    }
+  },
+  "flujo_sha256": "7a2032dadec48cc3",
+  "inicio": "2026-12-07T14:31:21",
+  "entorno": {
+    "python": "3.11.16",
+    "equipo": "arm64, macOS 26.6.2",
+    "presidio-analyzer": "2.2.364",
+    "presidio-structured": "0.0.8",
+    "gliner2": "2.1.0",
+    "sdmetrics": "0.25.0",
+    "anonymeter": "1.1.0",
+    "psycopg2-binary": "2.9.13",
+    "ollama": "0.40.19",
+    "postgresql_anonymizer": "3.3.2"
+  },
+  "pasos": {
+    "esquema": {
+      "estado": "reutilizado",
+      "segundos": 0.1,
+      "parametros": {},
+      "metricas": {
+        "tablas": 10,
+        "columnas": 69,
+        "fk_declaradas": 4,
+        "filas": 37963
+      },
+      "de": "f01-recomendado"
+    },
+    "relaciones": {
+      "estado": "reutilizado",
+      "segundos": 1.5,
+      "parametros": {
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ]
+      },
+      "metricas": {
+        "segundos_metanome": 1.5,
+        "inds_binder": 105,
+        "propuestas_clave": 72,
+        "filtros": [
+          "ampliado",
+          "espanol"
+        ],
+        "propuestas": 10,
+        "declaradas_entre_las_propuestas": 4,
+        "no_declaradas_propuestas": 6
+      },
+      "de": "f01-recomendado"
+    },
+    "deteccion": {
+      "estado": "reutilizado",
+      "segundos": 226.3,
+      "parametros": {
+        "llm": {
+          "modelo": "gemma4:12b-it-qat"
+        }
+      },
+      "metricas": {
+        "columnas": 69,
+        "marcadas": 48,
+        "marcadas_por_el_llm": 43,
+        "agregadas_por_presidio": 5,
+        "segundos_llm": 209.8,
+        "segundos_presidio": 11.1,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "texto_libre": {
+      "estado": "reutilizado",
+      "segundos": 26.8,
+      "parametros": {
+        "largo_minimo": 30,
+        "muestra": 50,
+        "fraccion_minima": 0.2,
+        "score_minimo": 0.5
+      },
+      "metricas": {
+        "columnas_de_texto_largo": 2,
+        "marcadas": 1,
+        "columnas_marcadas": [
+          "public.consulta.observaciones"
+        ],
+        "segundos": 26.7
+      },
+      "de": "f01-recomendado"
+    },
+    "revision": {
+      "estado": "reutilizado",
+      "segundos": 0.0,
+      "parametros": {
+        "modo": "aceptar_todo"
+      },
+      "metricas": {
+        "modo": "aceptar_todo",
+        "columnas_aprobadas": 48,
+        "relaciones_aprobadas": 10,
+        "medicion_contra_la_verdad": {
+          "columnas": {
+            "sensibles_en_la_verdad": 44,
+            "evaluables": 69,
+            "aprobadas_evaluables": 48,
+            "verdaderos_positivos": 43,
+            "precision": 0.896,
+            "exhaustividad": 0.977,
+            "f1": 0.935,
+            "sensibles_no_aprobadas": [
+              "public.profesional.id_profesional"
+            ]
+          },
+          "relaciones": {
+            "no_declaradas_en_la_verdad": 6,
+            "encontradas": 6,
+            "propuestas_fuera_de_la_verdad": 0,
+            "no_encontradas": []
+          }
+        }
+      },
+      "de": "f01-recomendado"
+    },
+    "subconjunto": {
+      "estado": "reutilizado",
+      "segundos": 2.0,
+      "parametros": {},
+      "metricas": {
+        "base_destino": "f01_clinica_es_sub",
+        "pacientes": 162,
+        "control_en_subconjunto": 0,
+        "filas": {
+          "origen": 37963,
+          "subconjunto": 3499,
+          "porcentaje": 9.22
+        },
+        "tablas_copiadas_enteras": [],
+        "tablas_vacias": [],
+        "fk_recreadas": 4,
+        "relaciones_con_huerfanas_nuevas": 0,
+        "segundos": 1.7,
+        "avisos": []
+      },
+      "de": "f01-recomendado"
+    },
+    "sintetizar": {
+      "estado": "ok",
+      "segundos": 124.2,
+      "parametros": {
+        "max_minutos_por_tabla": 5,
+        "reglas_de": "f01-recomendado"
+      },
+      "metricas": {
+        "pacientes": 162,
+        "filas_real": {
+          "paciente": 162,
+          "consulta": 750,
+          "diagnostico": 957,
+          "receta": 437
+        },
+        "filas_sinteticas": {
+          "paciente": 162,
+          "consulta": 759,
+          "diagnostico": 972,
+          "receta": 433
+        },
+        "posproceso_columnas_por_tabla": {
+          "public.paciente": 5
+        },
+        "segundos": {
+          "sintetizar": 111.5,
+          "total": 123.9
+        }
+      }
+    },
+    "validar": {
+      "estado": "ok",
+      "segundos": 6.3,
+      "parametros": {
+        "n_ataques": {
+          "clinica": 150,
+          "mimic": 200,
+          "synthea": 200
+        },
+        "umbrales": {
+          "integridad_max": 0,
+          "utilidad_min": 0.8,
+          "riesgo_max": 0.5
+        }
+      },
+      "metricas": {
+        "veredicto": "rechazada",
+        "chequeos": {
+          "integridad": true,
+          "reglas": false,
+          "utilidad": true,
+          "privacidad": true
+        },
+        "riesgos": {
+          "singling_out": 0.017,
+          "linkability": 0.007,
+          "inference": 0.014
+        },
+        "utilidad": "13 de 15",
+        "reglas": "559 (real 18)",
+        "calidad": 0.636,
+        "fugas_columnas_con_mas_de_5pct": 0
+      }
+    }
+  },
+  "reutiliza": {
+    "flujo": "f01-recomendado",
+    "pasos": [
+      "esquema",
+      "relaciones",
+      "deteccion",
+      "texto_libre",
+      "revision",
+      "subconjunto"
+    ],
+    "no_copiar": [
+      "manifiesto.json",
+      "anonimizar.json",
+      "reglas.csv",
+      "validar.json"
+    ]
+  },
+  "fin": "2026-12-07T14:33:31",
+  "veredicto": "rechazada"
+}

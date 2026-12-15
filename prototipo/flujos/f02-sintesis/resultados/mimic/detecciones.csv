@@ -1,0 +1,343 @@
+tabla,columna,tipo,marcada_llm,entidad_llm,entidad_presidio,agregada_por_presidio,marcada,entidad
+mimiciv_hosp.admissions,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.admissions,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.admissions,admittime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.admissions,dischtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.admissions,deathtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.admissions,admission_type,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.admissions,admit_provider_id,character varying,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+mimiciv_hosp.admissions,admission_location,character varying,True,LOCATION,NRP,False,True,LOCATION
+mimiciv_hosp.admissions,discharge_location,character varying,True,LOCATION,,False,True,LOCATION
+mimiciv_hosp.admissions,insurance,character varying,True,ECONOMICO,,False,True,ECONOMICO
+mimiciv_hosp.admissions,language,character varying,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+mimiciv_hosp.admissions,marital_status,character varying,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+mimiciv_hosp.admissions,race,character varying,True,DEMOGRAFICO,NRP,False,True,DEMOGRAFICO
+mimiciv_hosp.admissions,edregtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.admissions,edouttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.admissions,hospital_expire_flag,smallint,False,,,False,False,
+mimiciv_hosp.d_hcpcs,code,character,False,,DATE_TIME,False,False,
+mimiciv_hosp.d_hcpcs,category,smallint,False,,,False,False,
+mimiciv_hosp.d_hcpcs,long_description,text,False,,PERSON,False,False,
+mimiciv_hosp.d_hcpcs,short_description,character varying,False,,LOCATION,False,False,
+mimiciv_hosp.d_icd_diagnoses,icd_code,character,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.d_icd_diagnoses,icd_version,smallint,False,,,False,False,
+mimiciv_hosp.d_icd_diagnoses,long_title,character varying,False,,PERSON,False,False,
+mimiciv_hosp.d_icd_procedures,icd_code,character,False,,PERSON,False,False,
+mimiciv_hosp.d_icd_procedures,icd_version,smallint,False,,,False,False,
+mimiciv_hosp.d_icd_procedures,long_title,character varying,False,,PERSON,False,False,
+mimiciv_hosp.d_labitems,itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.d_labitems,label,character varying,False,,PERSON,False,False,
+mimiciv_hosp.d_labitems,fluid,character varying,False,,NRP,False,False,
+mimiciv_hosp.d_labitems,category,character varying,False,,,False,False,
+mimiciv_hosp.diagnoses_icd,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.diagnoses_icd,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.diagnoses_icd,seq_num,integer,False,,,False,False,
+mimiciv_hosp.diagnoses_icd,icd_code,character,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+mimiciv_hosp.diagnoses_icd,icd_version,smallint,False,,,False,False,
+mimiciv_hosp.drgcodes,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.drgcodes,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.drgcodes,drg_type,character varying,False,,,False,False,
+mimiciv_hosp.drgcodes,drg_code,character varying,False,,LOCATION,False,False,
+mimiciv_hosp.drgcodes,description,character varying,True,SALUD,DATE_TIME,False,True,SALUD
+mimiciv_hosp.drgcodes,drg_severity,smallint,False,,,False,False,
+mimiciv_hosp.drgcodes,drg_mortality,smallint,False,,,False,False,
+mimiciv_hosp.emar,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar,emar_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar,emar_seq,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.emar,poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar,pharmacy_id,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.emar,enter_provider_id,character varying,True,PROFESIONAL,PERSON,False,True,PROFESIONAL
+mimiciv_hosp.emar,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.emar,medication,text,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.emar,event_txt,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar,scheduletime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.emar,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.emar_detail,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar_detail,emar_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.emar_detail,emar_seq,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.emar_detail,parent_field_ordinal,character varying,False,,,False,False,
+mimiciv_hosp.emar_detail,administration_type,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,pharmacy_id,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.emar_detail,barcode_type,character varying,False,,,False,False,
+mimiciv_hosp.emar_detail,reason_for_no_barcode,text,False,,,False,False,
+mimiciv_hosp.emar_detail,complete_dose_not_given,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,dose_due,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,dose_due_unit,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,dose_given,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,dose_given_unit,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,will_remainder_of_dose_be_given,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,product_amount_given,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,product_unit,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,product_code,character varying,True,SALUD,NRP,False,True,SALUD
+mimiciv_hosp.emar_detail,product_description,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.emar_detail,product_description_other,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.emar_detail,prior_infusion_rate,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,infusion_rate,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,infusion_rate_adjustment,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,infusion_rate_adjustment_amount,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,infusion_rate_unit,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,route,character varying,True,SALUD,LOCATION,False,True,SALUD
+mimiciv_hosp.emar_detail,infusion_complete,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,completion_interval,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,new_iv_bag_hung,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,continued_infusion_in_other_location,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,restart_interval,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,side,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,site,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.emar_detail,non_formulary_visual_verification,character varying,False,,,False,False,
+mimiciv_hosp.hcpcsevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.hcpcsevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.hcpcsevents,chartdate,date,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.hcpcsevents,hcpcs_cd,character,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+mimiciv_hosp.hcpcsevents,seq_num,integer,False,,,False,False,
+mimiciv_hosp.hcpcsevents,short_description,character varying,True,SALUD,LOCATION,False,True,SALUD
+mimiciv_hosp.labevents,labevent_id,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.labevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.labevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.labevents,specimen_id,integer,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+mimiciv_hosp.labevents,itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.labevents,order_provider_id,character varying,True,PROFESIONAL,,False,True,PROFESIONAL
+mimiciv_hosp.labevents,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.labevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.labevents,value,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.labevents,valuenum,double precision,True,SALUD,,False,True,SALUD
+mimiciv_hosp.labevents,valueuom,character varying,False,,PERSON,False,False,
+mimiciv_hosp.labevents,ref_range_lower,double precision,False,,,False,False,
+mimiciv_hosp.labevents,ref_range_upper,double precision,False,,,False,False,
+mimiciv_hosp.labevents,flag,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.labevents,priority,character varying,False,,,False,False,
+mimiciv_hosp.labevents,comments,text,True,SALUD,,False,True,SALUD
+mimiciv_hosp.microbiologyevents,microevent_id,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.microbiologyevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.microbiologyevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.microbiologyevents,micro_specimen_id,integer,True,ID_PERSONA,US_DRIVER_LICENSE,False,True,ID_PERSONA
+mimiciv_hosp.microbiologyevents,order_provider_id,character varying,True,PROFESIONAL,,False,True,PROFESIONAL
+mimiciv_hosp.microbiologyevents,chartdate,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.microbiologyevents,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.microbiologyevents,spec_itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.microbiologyevents,spec_type_desc,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.microbiologyevents,test_seq,integer,False,,,False,False,
+mimiciv_hosp.microbiologyevents,storedate,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.microbiologyevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.microbiologyevents,test_itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.microbiologyevents,test_name,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.microbiologyevents,org_itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.microbiologyevents,org_name,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.microbiologyevents,isolate_num,smallint,False,,,False,False,
+mimiciv_hosp.microbiologyevents,quantity,character varying,False,,,False,False,
+mimiciv_hosp.microbiologyevents,ab_itemid,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.microbiologyevents,ab_name,character varying,True,SALUD,NRP,False,True,SALUD
+mimiciv_hosp.microbiologyevents,dilution_text,character varying,False,,,False,False,
+mimiciv_hosp.microbiologyevents,dilution_comparison,character varying,False,,,False,False,
+mimiciv_hosp.microbiologyevents,dilution_value,double precision,False,,,False,False,
+mimiciv_hosp.microbiologyevents,interpretation,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.microbiologyevents,comments,text,True,SALUD,LOCATION,False,True,SALUD
+mimiciv_hosp.omr,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.omr,chartdate,date,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.omr,seq_num,integer,False,,,False,False,
+mimiciv_hosp.omr,result_name,character varying,True,SALUD,US_DRIVER_LICENSE,False,True,SALUD
+mimiciv_hosp.omr,result_value,text,True,SALUD,DATE_TIME,False,True,SALUD
+mimiciv_hosp.patients,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.patients,gender,character,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+mimiciv_hosp.patients,anchor_age,smallint,True,DEMOGRAFICO,,False,True,DEMOGRAFICO
+mimiciv_hosp.patients,anchor_year,smallint,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.patients,anchor_year_group,character varying,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.patients,dod,date,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.pharmacy,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.pharmacy,pharmacy_id,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.pharmacy,poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.pharmacy,starttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,stoptime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,medication,text,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.pharmacy,proc_type,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,status,character varying,False,,,False,False,
+mimiciv_hosp.pharmacy,entertime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,verifiedtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,route,character varying,True,SALUD,LOCATION,False,True,SALUD
+mimiciv_hosp.pharmacy,frequency,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.pharmacy,disp_sched,character varying,True,SALUD,DATE_TIME,False,True,SALUD
+mimiciv_hosp.pharmacy,infusion_type,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,sliding_scale,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,lockout_interval,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,basal_rate,real,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,one_hr_max,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,doses_per_24_hrs,real,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,duration,real,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,duration_interval,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,expiration_value,integer,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,expiration_unit,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.pharmacy,expirationdate,timestamp without time zone,True,DATE_TIME,,False,True,DATE_TIME
+mimiciv_hosp.pharmacy,dispensation,character varying,False,,,False,False,
+mimiciv_hosp.pharmacy,fill_quantity,character varying,False,,,False,False,
+mimiciv_hosp.poe,poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe,poe_seq,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.poe,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe,ordertime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.poe,order_type,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.poe,order_subtype,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.poe,transaction_type,character varying,False,,,False,False,
+mimiciv_hosp.poe,discontinue_of_poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe,discontinued_by_poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe,order_provider_id,character varying,True,PROFESIONAL,NRP,False,True,PROFESIONAL
+mimiciv_hosp.poe,order_status,character varying,False,,,False,False,
+mimiciv_hosp.poe_detail,poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe_detail,poe_seq,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.poe_detail,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.poe_detail,field_name,character varying,True,SALUD,,False,True,SALUD
+mimiciv_hosp.poe_detail,field_value,text,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.prescriptions,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.prescriptions,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.prescriptions,pharmacy_id,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.prescriptions,poe_id,character varying,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.prescriptions,poe_seq,integer,False,,DATE_TIME,False,False,
+mimiciv_hosp.prescriptions,order_provider_id,character varying,True,PROFESIONAL,US_DRIVER_LICENSE,False,True,PROFESIONAL
+mimiciv_hosp.prescriptions,starttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.prescriptions,stoptime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.prescriptions,drug_type,character varying,False,,,False,False,
+mimiciv_hosp.prescriptions,drug,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.prescriptions,formulary_drug_cd,character varying,False,,PERSON,False,False,
+mimiciv_hosp.prescriptions,gsn,character varying,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_hosp.prescriptions,ndc,character varying,False,,US_BANK_NUMBER,False,False,
+mimiciv_hosp.prescriptions,prod_strength,character varying,False,,PERSON,False,False,
+mimiciv_hosp.prescriptions,form_rx,character varying,False,,,False,False,
+mimiciv_hosp.prescriptions,dose_val_rx,character varying,False,,,False,False,
+mimiciv_hosp.prescriptions,dose_unit_rx,character varying,False,,,False,False,
+mimiciv_hosp.prescriptions,form_val_disp,character varying,False,,PHONE_NUMBER,True,True,PHONE_NUMBER
+mimiciv_hosp.prescriptions,form_unit_disp,character varying,False,,,False,False,
+mimiciv_hosp.prescriptions,doses_per_24_hrs,real,False,,,False,False,
+mimiciv_hosp.prescriptions,route,character varying,False,,LOCATION,False,False,
+mimiciv_hosp.procedures_icd,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.procedures_icd,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.procedures_icd,seq_num,integer,False,,,False,False,
+mimiciv_hosp.procedures_icd,chartdate,date,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.procedures_icd,icd_code,character varying,True,SALUD,DATE_TIME,False,True,SALUD
+mimiciv_hosp.procedures_icd,icd_version,smallint,False,,,False,False,
+mimiciv_hosp.provider,provider_id,character varying,True,PROFESIONAL,NRP,False,True,PROFESIONAL
+mimiciv_hosp.services,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.services,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.services,transfertime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.services,prev_service,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.services,curr_service,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.transfers,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.transfers,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_hosp.transfers,transfer_id,integer,False,,US_BANK_NUMBER,False,False,
+mimiciv_hosp.transfers,eventtype,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.transfers,careunit,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_hosp.transfers,intime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_hosp.transfers,outtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.caregiver,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.chartevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.chartevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.chartevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.chartevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.chartevents,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.chartevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.chartevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.chartevents,value,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_icu.chartevents,valuenum,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.chartevents,valueuom,character varying,False,,,False,False,
+mimiciv_icu.chartevents,warning,smallint,False,,,False,False,
+mimiciv_icu.d_items,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.d_items,label,character varying,False,,PERSON,False,False,
+mimiciv_icu.d_items,abbreviation,character varying,False,,PERSON,False,False,
+mimiciv_icu.d_items,linksto,character varying,False,,,False,False,
+mimiciv_icu.d_items,category,character varying,False,,PERSON,False,False,
+mimiciv_icu.d_items,unitname,character varying,False,,,False,False,
+mimiciv_icu.d_items,param_type,character varying,False,,,False,False,
+mimiciv_icu.d_items,lownormalvalue,double precision,False,,,False,False,
+mimiciv_icu.d_items,highnormalvalue,double precision,False,,,False,False,
+mimiciv_icu.datetimeevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.datetimeevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.datetimeevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.datetimeevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.datetimeevents,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.datetimeevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.datetimeevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.datetimeevents,value,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.datetimeevents,valueuom,character varying,False,,,False,False,
+mimiciv_icu.datetimeevents,warning,smallint,False,,,False,False,
+mimiciv_icu.icustays,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.icustays,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.icustays,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.icustays,first_careunit,character varying,False,,,False,False,
+mimiciv_icu.icustays,last_careunit,character varying,False,,,False,False,
+mimiciv_icu.icustays,intime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.icustays,outtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.icustays,los,double precision,False,,US_BANK_NUMBER,False,False,
+mimiciv_icu.ingredientevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.ingredientevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.ingredientevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.ingredientevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.ingredientevents,starttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.ingredientevents,endtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.ingredientevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.ingredientevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.ingredientevents,amount,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.ingredientevents,amountuom,character varying,False,,,False,False,
+mimiciv_icu.ingredientevents,rate,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.ingredientevents,rateuom,character varying,False,,,False,False,
+mimiciv_icu.ingredientevents,orderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.ingredientevents,linkorderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.ingredientevents,statusdescription,character varying,True,SALUD,,False,True,SALUD
+mimiciv_icu.ingredientevents,originalamount,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.ingredientevents,originalrate,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.inputevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.inputevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.inputevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.inputevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.inputevents,starttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.inputevents,endtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.inputevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.inputevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.inputevents,amount,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.inputevents,amountuom,character varying,False,,,False,False,
+mimiciv_icu.inputevents,rate,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.inputevents,rateuom,character varying,False,,DATE_TIME,False,False,
+mimiciv_icu.inputevents,orderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.inputevents,linkorderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.inputevents,ordercategoryname,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_icu.inputevents,secondaryordercategoryname,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_icu.inputevents,ordercomponenttypedescription,character varying,False,,,False,False,
+mimiciv_icu.inputevents,ordercategorydescription,character varying,False,,,False,False,
+mimiciv_icu.inputevents,patientweight,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.inputevents,totalamount,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.inputevents,totalamountuom,character varying,False,,,False,False,
+mimiciv_icu.inputevents,isopenbag,smallint,False,,,False,False,
+mimiciv_icu.inputevents,continueinnextdept,smallint,False,,,False,False,
+mimiciv_icu.inputevents,statusdescription,character varying,False,,,False,False,
+mimiciv_icu.inputevents,originalamount,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.inputevents,originalrate,double precision,True,SALUD,US_BANK_NUMBER,False,True,SALUD
+mimiciv_icu.outputevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.outputevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.outputevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.outputevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.outputevents,charttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.outputevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.outputevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.outputevents,value,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.outputevents,valueuom,character varying,False,,,False,False,
+mimiciv_icu.procedureevents,subject_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.procedureevents,hadm_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.procedureevents,stay_id,integer,True,ID_PERSONA,US_BANK_NUMBER,False,True,ID_PERSONA
+mimiciv_icu.procedureevents,caregiver_id,integer,True,PROFESIONAL,DATE_TIME,False,True,PROFESIONAL
+mimiciv_icu.procedureevents,starttime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.procedureevents,endtime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.procedureevents,storetime,timestamp without time zone,True,DATE_TIME,DATE_TIME,False,True,DATE_TIME
+mimiciv_icu.procedureevents,itemid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.procedureevents,value,double precision,False,,DATE_TIME,False,False,
+mimiciv_icu.procedureevents,valueuom,character varying,False,,,False,False,
+mimiciv_icu.procedureevents,location,character varying,True,SALUD,PERSON,False,True,SALUD
+mimiciv_icu.procedureevents,locationcategory,character varying,True,SALUD,,False,True,SALUD
+mimiciv_icu.procedureevents,orderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.procedureevents,linkorderid,integer,False,,US_DRIVER_LICENSE,False,False,
+mimiciv_icu.procedureevents,ordercategoryname,character varying,False,,,False,False,
+mimiciv_icu.procedureevents,ordercategorydescription,character varying,False,,,False,False,
+mimiciv_icu.procedureevents,patientweight,double precision,True,SALUD,,False,True,SALUD
+mimiciv_icu.procedureevents,isopenbag,smallint,False,,,False,False,
+mimiciv_icu.procedureevents,continueinnextdept,smallint,False,,,False,False,
+mimiciv_icu.procedureevents,statusdescription,character varying,False,,,False,False,
+mimiciv_icu.procedureevents,originalamount,double precision,False,,DATE_TIME,False,False,
+mimiciv_icu.procedureevents,originalrate,double precision,False,,,False,False,

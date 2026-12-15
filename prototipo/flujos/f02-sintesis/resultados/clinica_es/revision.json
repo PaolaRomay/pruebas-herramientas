@@ -1,0 +1,25 @@
+{
+  "modo": "aceptar_todo",
+  "columnas_aprobadas": 48,
+  "relaciones_aprobadas": 10,
+  "medicion_contra_la_verdad": {
+    "columnas": {
+      "sensibles_en_la_verdad": 44,
+      "evaluables": 69,
+      "aprobadas_evaluables": 48,
+      "verdaderos_positivos": 43,
+      "precision": 0.896,
+      "exhaustividad": 0.977,
+      "f1": 0.935,
+      "sensibles_no_aprobadas": [
+        "public.profesional.id_profesional"
+      ]
+    },
+    "relaciones": {
+      "no_declaradas_en_la_verdad": 6,
+      "encontradas": 6,
+      "propuestas_fuera_de_la_verdad": 0,
+      "no_encontradas": []
+    }
+  }
+}

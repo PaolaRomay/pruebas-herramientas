@@ -1,0 +1,4 @@
+tabla,columna,apunta_a,declarada,filas,nulos,distintos,huerfanas,se_cumple
+public.paciente,cod_prestador,public.prestador.cod_prestador,no,2000,0,7,0,sí
+public.profesional,id_centro,public.centro.id_centro,sí,120,0,30,0,sí
+public.receta,id_consulta,public.consulta.id_consulta,sí,4840,0,4840,0,sí

@@ -1,0 +1,18 @@
+tabla,columna,muestras,con_datos_personales,fraccion,tipos,marcada
+synthea.careplans,description,37,0,0.0,,False
+synthea.careplans,reasondescription,50,0,0.0,,False
+synthea.claims_transactions,notes,50,1,0.02,ID:1,False
+synthea.conditions,description,50,0,0.0,,False
+synthea.devices,description,26,0,0.0,,False
+synthea.encounters,description,50,0,0.0,,False
+synthea.encounters,reasondescription,50,0,0.0,,False
+synthea.imaging_studies,bodysite_description,14,0,0.0,,False
+synthea.imaging_studies,sop_description,7,0,0.0,,False
+synthea.immunizations,description,25,1,0.04,ID:1,False
+synthea.medications,description,50,3,0.06,ID:2 PERSONA:1,False
+synthea.medications,reasondescription,50,0,0.0,,False
+synthea.observations,description,50,2,0.04,PERSONA:2,False
+synthea.organizations,name,50,2,0.04,DIRECCION:1 PERSONA:1,False
+synthea.procedures,description,50,0,0.0,,False
+synthea.procedures,reasondescription,50,0,0.0,,False
+synthea.supplies,description,31,0,0.0,,False

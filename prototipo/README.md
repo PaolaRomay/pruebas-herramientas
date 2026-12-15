@@ -26,6 +26,7 @@ prototipo/
     revision.py        revisión humana simulada + medición contra la verdad
     subconjunto.py     script propio de subconjunto (C1)
     anonimizar.py      PostgreSQL Anonymizer con reglas generadas (B1) · flujo.sql: funciones nuevas
+    sintetizar.py      MOSTLY AI (D2) + posproceso con las funciones del país · mostly_sintetizar.py (../.venv)
     generalizar.py     ARX: k-anonimato del registro por paciente (B3) · ArxGeneralizar.java
     validar.py         E3 + F1 con bloqueo
   flujos/
@@ -59,7 +60,7 @@ cambie solo lo que se quiere comparar.
 | Flujo | Qué es | Estado |
 |---|---|---|
 | [f01-recomendado](flujos/f01-recomendado/ficha.md) | Metanome → LLM + Presidio + GLiNER2 → revisión → subconjunto → PostgreSQL Anonymizer → E3 + F1 | Hecho |
-| f02 | Igual, sintetizando (MOSTLY AI / SDV) en lugar de anonimizar | Pendiente |
+| [f02-sintesis](flujos/f02-sintesis/ficha.md) | f01 sintetizando con MOSTLY AI (+ funciones del país) en lugar de anonimizar | Hecho |
 | f03 | Solo Presidio en la detección | Pendiente |
 | f04 | Anonimizar antes de extraer | Pendiente |
 | [f05-arx](flujos/f05-arx/ficha.md) | f01 + ARX generaliza los cuasi-identificadores (k = 5) antes de validar | Hecho |

@@ -55,6 +55,13 @@ def copiar_e_iniciar(ctx):
                        input=dump, capture_output=True)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.decode()[-2000:])
+    iniciar(ctx)
+
+
+def iniciar(ctx):
+    """Extensión anon con la sal, dueño enmascarador, FK diferibles, funciones de B1 / B1u-e / flujo y listas del
+    país, sobre la base ctx.db_anon ya creada (la usan anonimizar y sintetizar)."""
+    db = ctx.db_anon
     esquemas = ", ".join(f"'{e}'" for e in ctx.perfil["esquemas"])
     comun.psql_anon(db, f"""
         create extension if not exists anon;

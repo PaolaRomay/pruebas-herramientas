@@ -1,0 +1,23 @@
+# f02 · f01 con síntesis en lugar de anonimización: MOSTLY AI genera una base nueva a partir del subconjunto y las
+# funciones del país reemplazan nombres, documentos, contacto y ubicación fina; después, la misma validación.
+# Los pasos 1 a 5 son los de f01 (se reutilizan sus salidas): la única diferencia es el paso 6.
+nombre: f02-sintesis
+descripcion: >
+  Igual que f01 hasta el subconjunto; después MOSTLY AI (SDK local) sintetiza las tablas del alcance, se posprocesan
+  los datos de identidad con las reglas generadas desde el catálogo (funciones del país) y se valida con bloqueo.
+
+reutiliza:
+  flujo: f01-recomendado
+  pasos: [esquema, relaciones, deteccion, texto_libre, revision, subconjunto]
+  no_copiar: [manifiesto.json, anonimizar.json, reglas.csv, validar.json]
+
+pasos:
+  - paso: sintetizar
+    parametros: {max_minutos_por_tabla: 5, reglas_de: f01-recomendado}   # 5 minutos: como D2u / D2e
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}
+      umbrales:
+        integridad_max: 0
+        utilidad_min: 0.8
+        riesgo_max: 0.5

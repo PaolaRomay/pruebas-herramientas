@@ -58,7 +58,8 @@ def fugas(ctx):
     esquema = comun.leer_json(ctx.ruta("esquema.json"))
     cols = {(t, c["nombre"]) for t, i in esquema["tablas"].items() for c in i["columnas"]}
     if comun.psql_anon(ctx.db_anon, "select count(*) from pg_namespace where nspname = 'verif'") == "0":
-        return [{"aviso": "no está la copia de verificación (se corrió validar sin anonimizar antes)"}]
+        # sin copia fila a fila: salida sintética (f02), cuyas filas no corresponden a las del origen
+        return [{"aviso": "no hay copia de verificación: la salida no viene de enmascarar el subconjunto fila a fila"}]
     out = []
     for r in comun.leer_csv(comun.RAIZ / ctx.perfil["verdad"]["columnas"]):
         t, c = f"{r['esquema']}.{r['tabla']}", r["columna"]
@@ -141,4 +142,4 @@ def ejecutar(ctx, params):
             "utilidad": f"{res['utilidad']['se_conservan']} de {res['utilidad']['de']}",
             "reglas": f"{sum(res['reglas_salida'].values())} (real {sum(res['reglas_real'].values())})",
             "calidad": res["calidad"].get("puntaje"),
-            "fugas_columnas_con_mas_de_5pct": sum(f["quedan_pct"] > 5 for f in res["fugas"])}
+            "fugas_columnas_con_mas_de_5pct": sum(f.get("quedan_pct", 0) > 5 for f in res["fugas"])}

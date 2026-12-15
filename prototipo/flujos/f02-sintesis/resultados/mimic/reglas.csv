@@ -1,0 +1,31 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+mimiciv_hosp.admissions,admission_location,LOCATION,"sintético (sin posproceso): queda (ubicación gruesa: 9 valores, 12 filas por valor)",,,9
+mimiciv_hosp.admissions,admission_type,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,9
+mimiciv_hosp.admissions,admittime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,115
+mimiciv_hosp.admissions,deathtime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,7
+mimiciv_hosp.admissions,discharge_location,LOCATION,"sintético (sin posproceso): queda (ubicación gruesa: 7 valores, 14 filas por valor)",,,7
+mimiciv_hosp.admissions,dischtime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,115
+mimiciv_hosp.admissions,edouttime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,60
+mimiciv_hosp.admissions,edregtime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,60
+mimiciv_hosp.admissions,hadm_id,ID_PERSONA,sintético (sin posproceso): id,,,115
+mimiciv_hosp.admissions,insurance,ECONOMICO,sintético (sin posproceso): queda (económico no numérico),,,3
+mimiciv_hosp.admissions,language,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.admissions,marital_status,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,4
+mimiciv_hosp.admissions,race,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,11
+mimiciv_hosp.admissions,subject_id,ID_PERSONA,sintético (sin posproceso): id,,,47
+mimiciv_hosp.diagnoses_icd,hadm_id,ID_PERSONA,sintético (sin posproceso): id,,,115
+mimiciv_hosp.diagnoses_icd,icd_code,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,797
+mimiciv_hosp.labevents,charttime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,2521
+mimiciv_hosp.labevents,flag,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,1
+mimiciv_hosp.labevents,subject_id,ID_PERSONA,sintético (sin posproceso): id,,,47
+mimiciv_hosp.labevents,valuenum,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2399
+mimiciv_hosp.patients,anchor_age,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,33
+mimiciv_hosp.patients,anchor_year,DATE_TIME,sintético (sin posproceso): queda (fecha numérica o sin formato de fecha),,,39
+mimiciv_hosp.patients,anchor_year_group,DATE_TIME,sintético (sin posproceso): queda (fecha numérica o sin formato de fecha),,,2
+mimiciv_hosp.patients,dod,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,12
+mimiciv_hosp.patients,gender,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2
+mimiciv_hosp.patients,subject_id,ID_PERSONA,sintético (sin posproceso): id,,,47
+mimiciv_icu.icustays,hadm_id,ID_PERSONA,sintético (sin posproceso): id,,,58
+mimiciv_icu.icustays,intime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,66
+mimiciv_icu.icustays,outtime,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,66
+mimiciv_icu.icustays,stay_id,ID_PERSONA,sintético (sin posproceso): id,,,66

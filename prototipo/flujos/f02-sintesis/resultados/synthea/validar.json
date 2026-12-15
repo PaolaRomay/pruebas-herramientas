@@ -1,0 +1,228 @@
+{
+  "filas_real": {
+    "patients": 85,
+    "encounters": 3214,
+    "conditions": 2445,
+    "observations": 33371
+  },
+  "filas_salida": {
+    "patients": 85,
+    "encounters": 3412,
+    "conditions": 2412,
+    "observations": 20972
+  },
+  "integridad": {
+    "patients: PK repetidas": 0,
+    "encounters: PK repetidas": 0,
+    "encounters.patient sin padre": 0,
+    "conditions.encounter sin padre": 0,
+    "observations.encounter sin padre": 0
+  },
+  "reglas_real": {
+    "encuentro: fin >= inicio": 0,
+    "encuentro después del nacimiento": 0,
+    "encuentro antes de la muerte (+1 día)": 8,
+    "muerte >= nacimiento": 0,
+    "condición: fin >= inicio": 0,
+    "observación dentro de su encuentro (±1 día)": 28
+  },
+  "reglas_salida": {
+    "encuentro: fin >= inicio": 1645,
+    "encuentro después del nacimiento": 176,
+    "encuentro antes de la muerte (+1 día)": 0,
+    "muerte >= nacimiento": 0,
+    "condición: fin >= inicio": 551,
+    "observación dentro de su encuentro (±1 día)": 18461
+  },
+  "calidad": {
+    "puntaje": 0.759,
+    "propiedades": {
+      "Column Shapes": 0.813,
+      "Column Pair Trends": 0.668,
+      "Cardinality": 0.884,
+      "Intertable Trends": 0.67
+    }
+  },
+  "privacidad": {
+    "n_ataques": 85,
+    "filas_original": 85,
+    "filas_candidata": 85,
+    "filas_control": 226,
+    "singling_out": {
+      "riesgo": 0.078,
+      "ic95": [
+        0.0,
+        0.187
+      ],
+      "tasa_ataque": 0.179,
+      "tasa_azar": 0.044,
+      "tasa_control": 0.11,
+      "concluyente": true
+    },
+    "linkability": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.023
+      ],
+      "tasa_ataque": 0.022,
+      "tasa_azar": 0.022,
+      "tasa_control": 0.044,
+      "concluyente": false
+    },
+    "inference": {
+      "riesgo": 0.035,
+      "ic95": [
+        0.0,
+        0.093
+      ],
+      "tasa_ataque": 0.067,
+      "tasa_azar": 0.033,
+      "tasa_control": 0.033,
+      "concluyente": true
+    },
+    "dcr": {
+      "copias_exactas_pct": 0.0,
+      "mediana_candidata": 0.208,
+      "mediana_control": 0.165,
+      "pct_candidata_mas_cerca_que_p5_control": 0.0
+    }
+  },
+  "riesgo_arx": {
+    "real": {
+      "fraccion_unicos": 0.976,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.988,
+      "k2_suprimidos": 1,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "raza": 0,
+        "etnia": 0,
+        "estado_civil": 1,
+        "condado": 1
+      }
+    },
+    "salida": {
+      "fraccion_unicos": 0.906,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.953,
+      "k2_suprimidos": 6,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "raza": 0,
+        "etnia": 0,
+        "estado_civil": 0,
+        "condado": 1
+      }
+    }
+  },
+  "utilidad": {
+    "por_consulta": {
+      "Pacientes por condición (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 6,
+        "se_conserva": true
+      },
+      "Condiciones más frecuentes (top 10 códigos)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 9,
+        "se_conserva": true
+      },
+      "Duración mediana del encuentro (horas)": {
+        "tipo": "escalar",
+        "real": 0.524,
+        "candidata": 2.976,
+        "error_relativo": 4.683,
+        "se_conserva": false
+      },
+      "Encuentros por paciente (media)": {
+        "tipo": "escalar",
+        "real": 37.812,
+        "candidata": 40.141,
+        "error_relativo": 0.062,
+        "se_conserva": true
+      },
+      "% de pacientes fallecidos": {
+        "tipo": "escalar",
+        "real": 10.588,
+        "candidata": 0.0,
+        "error_relativo": 1.0,
+        "se_conserva": false
+      },
+      "Edad mediana": {
+        "tipo": "escalar",
+        "real": 45.424,
+        "candidata": 40.589,
+        "error_relativo": 0.106,
+        "se_conserva": true
+      },
+      "Encuentros por clase": {
+        "tipo": "distribucion",
+        "variacion_total": 0.069,
+        "se_conserva": true
+      },
+      "Pacientes por sexo": {
+        "tipo": "distribucion",
+        "variacion_total": 0.071,
+        "se_conserva": true
+      },
+      "Pacientes por raza": {
+        "tipo": "distribucion",
+        "variacion_total": 0.0,
+        "se_conserva": true
+      },
+      "Costo medio del encuentro": {
+        "tipo": "escalar",
+        "real": 118.275,
+        "candidata": 109.616,
+        "error_relativo": 0.073,
+        "se_conserva": true
+      },
+      "Observaciones más frecuentes (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 9,
+        "se_conserva": true
+      },
+      "Observaciones por encuentro (media)": {
+        "tipo": "escalar",
+        "real": 10.383,
+        "candidata": 6.147,
+        "error_relativo": 0.408,
+        "se_conserva": false
+      },
+      "Encuentros por año": {
+        "tipo": "distribucion",
+        "variacion_total": 0.218,
+        "se_conserva": false
+      },
+      "% de condiciones resueltas (con fin)": {
+        "tipo": "escalar",
+        "real": 70.061,
+        "candidata": 71.476,
+        "error_relativo": 0.02,
+        "se_conserva": true
+      }
+    },
+    "se_conservan": 10,
+    "de": 14
+  },
+  "fugas": [
+    {
+      "aviso": "no hay copia de verificación: la salida no viene de enmascarar el subconjunto fila a fila"
+    }
+  ],
+  "limpieza": {
+    "esquemas_auxiliares_que_quedan": "ninguno"
+  },
+  "avisos": [],
+  "chequeos": {
+    "integridad": true,
+    "reglas": false,
+    "utilidad": false,
+    "privacidad": true
+  },
+  "veredicto": "rechazada",
+  "segundos": 8.1
+}
