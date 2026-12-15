@@ -1,0 +1,11 @@
+tabla,columna,muestras,con_datos_personales,fraccion,tipos,marcada
+mimiciv_hosp.d_hcpcs,long_description,50,0,0.0,,False
+mimiciv_hosp.d_icd_diagnoses,long_title,50,0,0.0,,False
+mimiciv_hosp.d_icd_procedures,long_title,50,0,0.0,,False
+mimiciv_hosp.drgcodes,description,50,1,0.02,PERSONA:1,False
+mimiciv_hosp.emar_detail,product_description,50,3,0.06,PERSONA:3,False
+mimiciv_hosp.labevents,comments,50,2,0.04,PERSONA:2,False
+mimiciv_hosp.microbiologyevents,comments,50,2,0.04,PERSONA:2,False
+mimiciv_icu.icustays,first_careunit,9,0,0.0,,False
+mimiciv_icu.icustays,last_careunit,9,0,0.0,,False
+mimiciv_icu.inputevents,ordercomponenttypedescription,3,0,0.0,,False

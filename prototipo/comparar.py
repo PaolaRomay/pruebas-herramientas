@@ -22,6 +22,7 @@ def fila(d):
     rev = leer(d, "revision.json").get("medicion_contra_la_verdad", {})
     sub, an, va = leer(d, "subconjunto.json"), leer(d, "anonimizar.json"), leer(d, "validar.json")
     tl, ge, si = leer(d, "texto_libre.json"), leer(d, "generalizar.json"), leer(d, "sintetizar.json")
+    co = leer(d, "corregir.json")
     col, rel = rev.get("columnas", {}), rev.get("relaciones", {})
     pv = va.get("privacidad", {})
     r = lambda k: pv.get(k, {}).get("riesgo", "—")  # noqa: E731
@@ -45,6 +46,9 @@ def fila(d):
         "Síntesis: filas reales → sintéticas / columnas posprocesadas":
             (f"{sum(si['filas_real'].values())} → {sum(si['filas_sinteticas'].values())} / "
              f"{sum(si['posproceso_columnas_por_tabla'].values())}") if si else "—",
+        "Corrección por reglas declaradas: filas corregidas / borradas":
+            (f"{co['filas_corregidas']} / {sum(co['filas_antes'].values()) - sum(co['filas_despues'].values())}")
+            if co else "—",
         "Integridad (huérfanas + PK repetidas)": sum(va["integridad"].values()) if va.get("integridad") else "—",
         "Reglas de negocio violadas (real)": f"{sum(va.get('reglas_salida', {}).values())} ({sum(va.get('reglas_real', {}).values())})" if va else "—",
         "Utilidad: consultas que se conservan": f"{va['utilidad']['se_conservan']} de {va['utilidad']['de']}" if va.get("utilidad") else "—",

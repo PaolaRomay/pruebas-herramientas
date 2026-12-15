@@ -1,0 +1,19 @@
+{
+  "base_destino": "f01_mimic_sub",
+  "pacientes": 47,
+  "control_en_subconjunto": 0,
+  "filas": {
+    "origen": 1398500,
+    "subconjunto": 639942,
+    "porcentaje": 45.76
+  },
+  "tablas_copiadas_enteras": [
+    "mimiciv_hosp.d_icd_diagnoses",
+    "mimiciv_hosp.d_icd_procedures"
+  ],
+  "tablas_vacias": [],
+  "fk_recreadas": 51,
+  "relaciones_con_huerfanas_nuevas": 0,
+  "segundos": 9.7,
+  "avisos": []
+}

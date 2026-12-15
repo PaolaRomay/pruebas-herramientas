@@ -16,37 +16,45 @@
   },
   "filas_sinteticas": {
     "patients": 85,
-    "encounters": 3412,
-    "conditions": 2412,
-    "observations": 20972
+    "encounters": 3098,
+    "conditions": 2504,
+    "observations": 24295
   },
   "claves_renumeradas": [],
-  "fechas_como_texto": [],
+  "fechas_como_texto": [
+    "conditions.start",
+    "conditions.stop",
+    "encounters.start",
+    "encounters.stop",
+    "observations.date",
+    "patients.birthdate",
+    "patients.deathdate"
+  ],
   "posproceso_columnas_por_tabla": {},
   "mostly": {
-    "segundos_entrenar": 1120.9,
-    "segundos_generar": 17.2,
+    "segundos_entrenar": 250.3,
+    "segundos_generar": 19.2,
     "max_minutos_por_tabla": 5.0,
     "pacientes": 85,
     "filas": {
-      "conditions": 2412,
+      "observations": 24295,
       "patients": 85,
-      "encounters": 3412,
-      "observations": 20972
+      "conditions": 2504,
+      "encounters": 3098
     },
     "metricas_por_tabla": {
       "conditions": {
-        "accuracy": 0.6007696,
-        "dcr_share": 0.5
+        "accuracy": 0.6059691,
+        "dcr_share": 0.485
       },
       "observations": {
-        "accuracy": 0.7818186,
-        "dcr_share": 0.663
+        "accuracy": 0.7134361,
+        "dcr_share": 0.874
       }
     }
   },
   "segundos": {
-    "sintetizar": 1141.8,
-    "total": 1146.9
+    "sintetizar": 277.2,
+    "total": 282.9
   }
 }

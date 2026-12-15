@@ -61,13 +61,20 @@ def main():
     reu = flujo.get("reutiliza")
     if reu:   # pasos iguales a los de otro flujo: se copian sus salidas (y su subconjunto) en lugar de repetirlos
         origen = comun.Contexto(reu["flujo"], a.base, perfil)
-        ctx.db_sub = origen.db_sub
+        # el subconjunto real es el del primer flujo de la cadena (f02b reutiliza f02, que reutiliza f01)
+        raiz = reu["flujo"]
+        while (sig := yaml.safe_load((PROTO / "flujos" / raiz / "flujo.yaml").read_text(encoding="utf-8"))
+               .get("reutiliza")):
+            raiz = sig["flujo"]
+        ctx.db_sub = comun.Contexto(raiz, a.base, perfil).db_sub
+        ctx.origen = origen
         if not a.desde:
             man_o = comun.leer_json(origen.ruta("manifiesto.json"))
             for paso in reu["pasos"]:
-                if man_o["pasos"].get(paso, {}).get("estado") != "ok":
+                if man_o["pasos"].get(paso, {}).get("estado") not in ("ok", "reutilizado"):
                     raise SystemExit(f"{reu['flujo']} no tiene el paso {paso} completo para {a.base}")
-                previo["pasos"][paso] = dict(man_o["pasos"][paso], estado="reutilizado", de=reu["flujo"])
+                previo["pasos"][paso] = dict(man_o["pasos"][paso], estado="reutilizado",
+                                             de=man_o["pasos"][paso].get("de", reu["flujo"]))
             for f in origen.dir.rglob("*"):
                 if f.is_file() and f.name not in reu.get("no_copiar", []):
                     destino = ctx.dir / f.relative_to(origen.dir)

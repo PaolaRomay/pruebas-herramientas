@@ -1,0 +1,42 @@
+{
+  "base_de": "f02_synthea_anon",
+  "base_destino": "f02b_synthea_anon",
+  "correcciones": {
+    "patients.ethnicity: categoría _RARE_ sorteada": 7,
+    "patients.marital: categoría _RARE_ sorteada": 1,
+    "patients.county: categoría _RARE_ sorteada": 22,
+    "encounters.description: categoría _RARE_ sorteada": 26,
+    "conditions.code: categoría _RARE_ sorteada": 691,
+    "conditions.description: categoría _RARE_ sorteada": 895,
+    "observations.category: categoría _RARE_ sorteada": 6,
+    "observations.code: categoría _RARE_ sorteada": 141,
+    "observations.description: categoría _RARE_ sorteada": 113,
+    "observations.units: categoría _RARE_ sorteada": 19,
+    "encuentro: fin < inicio (intercambiadas)": 1618,
+    "nacimiento después del primer encuentro (adelantado)": 67,
+    "muerte antes del último encuentro (atrasada)": 0,
+    "muerte antes del nacimiento": 0,
+    "condición: fin < inicio (intercambiadas)": 599,
+    "observación fuera de su encuentro (llevada dentro)": 18604
+  },
+  "filas_corregidas": 22809,
+  "tablas_reescritas": [
+    "conditions",
+    "encounters",
+    "observations",
+    "patients"
+  ],
+  "filas_antes": {
+    "patients": 85,
+    "encounters": 3098,
+    "conditions": 2504,
+    "observations": 24295
+  },
+  "filas_despues": {
+    "patients": 85,
+    "encounters": 3098,
+    "conditions": 2504,
+    "observations": 24295
+  },
+  "segundos": 2.0
+}

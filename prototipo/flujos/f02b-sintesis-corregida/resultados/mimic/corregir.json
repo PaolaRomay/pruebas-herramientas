@@ -1,0 +1,46 @@
+{
+  "base_de": "f02_mimic_anon",
+  "base_destino": "f02b_mimic_anon",
+  "correcciones": {
+    "admissions.admission_type: categoría _RARE_ sorteada": 4,
+    "admissions.admission_location: categoría _RARE_ sorteada": 11,
+    "admissions.discharge_location: categoría _RARE_ sorteada": 7,
+    "admissions.marital_status: categoría _RARE_ sorteada": 12,
+    "admissions.race: categoría _RARE_ sorteada": 23,
+    "icustays.first_careunit: categoría _RARE_ sorteada": 3,
+    "icustays.last_careunit: categoría _RARE_ sorteada": 4,
+    "labevents.valueuom: categoría _RARE_ sorteada": 41,
+    "internación: alta < ingreso (intercambiadas)": 47,
+    "emergencia: salida < registro (intercambiadas)": 13,
+    "muerte fuera de la internación (llevada dentro)": 0,
+    "muertes de más del mismo paciente (borradas)": 0,
+    "hospital_expire_flag = hay muerte (recalculado)": 8,
+    "dod = día de la muerte (recalculado)": 0,
+    "edad < 18 en una internación (edad ancla subida)": 15,
+    "UCI: salida < entrada (intercambiadas)": 26,
+    "UCI fuera de su internación (llevada dentro)": 45,
+    "estadía UCI = salida - entrada (recalculada)": 58
+  },
+  "filas_corregidas": 317,
+  "tablas_reescritas": [
+    "admissions",
+    "icustays",
+    "labevents",
+    "patients"
+  ],
+  "filas_antes": {
+    "patients": 47,
+    "admissions": 110,
+    "diagnoses_icd": 1746,
+    "icustays": 58,
+    "labevents": 26127
+  },
+  "filas_despues": {
+    "patients": 47,
+    "admissions": 110,
+    "diagnoses_icd": 1746,
+    "icustays": 58,
+    "labevents": 26127
+  },
+  "segundos": 1.9
+}

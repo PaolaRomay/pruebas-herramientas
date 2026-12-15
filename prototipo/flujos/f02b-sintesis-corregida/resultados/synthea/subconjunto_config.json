@@ -1,0 +1,13 @@
+{
+  "prueba": "f01-recomendado synthea",
+  "origen": "synthea_sin_fk",
+  "destino": "f01_synthea_sub",
+  "salida": "subconjunto",
+  "ancla": {
+    "tabla": "synthea.patients",
+    "filtro": "(hashtext('c1' || id::text) % 10 = 0) and not (hashtext('control' || id::text) % 5 = 0)"
+  },
+  "control": "hashtext('control' || id::text) % 5 = 0",
+  "copiar_enteras": [],
+  "relaciones_csv": "prototipo/flujos/f01-recomendado/resultados/synthea/relaciones_aprobadas.csv"
+}

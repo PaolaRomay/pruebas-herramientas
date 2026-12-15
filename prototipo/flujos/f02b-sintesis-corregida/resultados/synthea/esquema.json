@@ -1,0 +1,1409 @@
+{
+  "tablas": {
+    "synthea.allergies": {
+      "columnas": [
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "system",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "type",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "category",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "reaction1",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "description1",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "severity1",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "reaction2",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "description2",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "severity2",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 1002
+    },
+    "synthea.careplans": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "reasoncode",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasondescription",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 3853
+    },
+    "synthea.claims": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patientid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "providerid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "primarypatientinsuranceid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "secondarypatientinsuranceid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "departmentid",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "patientdepartmentid",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "diagnosis1",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "diagnosis2",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "diagnosis3",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "diagnosis4",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosis5",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosis6",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosis7",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosis8",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "referringproviderid",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "appointmentid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "currentillnessdate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "servicedate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "supervisingproviderid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "status1",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "status2",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "statusp",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "outstanding1",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "outstanding2",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "outstandingp",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "lastbilleddate1",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "lastbilleddate2",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "lastbilleddatep",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "healthcareclaimtypeid1",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "healthcareclaimtypeid2",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 123301
+    },
+    "synthea.claims_transactions": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "claimid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "chargeid",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "patientid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "type",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "amount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "method",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "fromdate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "todate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "placeofservice",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "procedurecode",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "modifier1",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "modifier2",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosisref1",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "diagnosisref2",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosisref3",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "diagnosisref4",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "units",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "departmentid",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "notes",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "unitamount",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "transferoutid",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "transfertype",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "payments",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "adjustments",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "transfers",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "outstanding",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "appointmentid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "linenote",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "patientinsuranceid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "feescheduleid",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "providerid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "supervisingproviderid",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 942067
+    },
+    "synthea.conditions": {
+      "columnas": [
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "system",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 40398
+    },
+    "synthea.devices": {
+      "columnas": [
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "udi",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 1945
+    },
+    "synthea.encounters": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "organization",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "provider",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "payer",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounterclass",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "base_encounter_cost",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "total_claim_cost",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "payer_coverage",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasoncode",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasondescription",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 69350
+    },
+    "synthea.imaging_studies": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "series_uid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "bodysite_code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "bodysite_description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "modality_code",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "modality_description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "instance_uid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "sop_code",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "sop_description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "procedure_code",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [],
+      "filas": 109996
+    },
+    "synthea.immunizations": {
+      "columnas": [
+        {
+          "nombre": "date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "base_cost",
+          "tipo": "double precision",
+          "udt": "float8"
+        }
+      ],
+      "pk": [],
+      "filas": 16527
+    },
+    "synthea.medications": {
+      "columnas": [
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "payer",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "base_cost",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "payer_coverage",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "dispenses",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "totalcost",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasoncode",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasondescription",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 53951
+    },
+    "synthea.observations": {
+      "columnas": [
+        {
+          "nombre": "date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "category",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "value",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "units",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "type",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 871564
+    },
+    "synthea.organizations": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "name",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "address",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "city",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "state",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "zip",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "lat",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "lon",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "phone",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "revenue",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "utilization",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 836
+    },
+    "synthea.patients": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "birthdate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "deathdate",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "ssn",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "drivers",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "passport",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "prefix",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "first",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "middle",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "last",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "suffix",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "maiden",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "marital",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "race",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "ethnicity",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "gender",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "birthplace",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "address",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "city",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "state",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "county",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "fips",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "zip",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "lat",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "lon",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "healthcare_expenses",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "healthcare_coverage",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "income",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 1151
+    },
+    "synthea.payer_transitions": {
+      "columnas": [
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "memberid",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "start_date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "end_date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "payer",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "secondary_payer",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "plan_ownership",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "owner_name",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 43371
+    },
+    "synthea.payers": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "name",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "ownership",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "address",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "city",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "state_headquartered",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "zip",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "phone",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "amount_covered",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "amount_uncovered",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "revenue",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "covered_encounters",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "uncovered_encounters",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "covered_medications",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "uncovered_medications",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "covered_procedures",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "uncovered_procedures",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "covered_immunizations",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "uncovered_immunizations",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "unique_customers",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "qols_avg",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "member_months",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 10
+    },
+    "synthea.procedures": {
+      "columnas": [
+        {
+          "nombre": "start",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "stop",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "system",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "base_cost",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasoncode",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "reasondescription",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [],
+      "filas": 149180
+    },
+    "synthea.providers": {
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "organization",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "name",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "gender",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "speciality",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "address",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "city",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "state",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "zip",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "lat",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "lon",
+          "tipo": "double precision",
+          "udt": "float8"
+        },
+        {
+          "nombre": "encounters",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "procedures",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "filas": 836
+    },
+    "synthea.supplies": {
+      "columnas": [
+        {
+          "nombre": "date",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "patient",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "encounter",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "code",
+          "tipo": "bigint",
+          "udt": "int8"
+        },
+        {
+          "nombre": "description",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "quantity",
+          "tipo": "bigint",
+          "udt": "int8"
+        }
+      ],
+      "pk": [],
+      "filas": 12122
+    }
+  },
+  "fks_declaradas": []
+}

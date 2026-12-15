@@ -20,7 +20,7 @@
     }
   },
   "flujo_sha256": "7a2032dadec48cc3",
-  "inicio": "2026-12-07T14:33:32",
+  "inicio": "2026-12-15T18:17:50",
   "entorno": {
     "python": "3.11.16",
     "equipo": "arm64, macOS 26.6.2",
@@ -185,7 +185,7 @@
     },
     "sintetizar": {
       "estado": "ok",
-      "segundos": 1147.2,
+      "segundos": 283.2,
       "parametros": {
         "max_minutos_por_tabla": 5,
         "reglas_de": "f01-recomendado"
@@ -200,14 +200,14 @@
         },
         "filas_sinteticas": {
           "patients": 85,
-          "encounters": 3412,
-          "conditions": 2412,
-          "observations": 20972
+          "encounters": 3098,
+          "conditions": 2504,
+          "observations": 24295
         },
         "posproceso_columnas_por_tabla": {},
         "segundos": {
-          "sintetizar": 1141.8,
-          "total": 1146.9
+          "sintetizar": 277.2,
+          "total": 282.9
         }
       }
     },
@@ -235,13 +235,13 @@
           "privacidad": true
         },
         "riesgos": {
-          "singling_out": 0.078,
+          "singling_out": 0.0,
           "linkability": 0.0,
-          "inference": 0.035
+          "inference": 0.0
         },
         "utilidad": "10 de 14",
-        "reglas": "20833 (real 36)",
-        "calidad": 0.759,
+        "reglas": "23771 (real 36)",
+        "calidad": 0.752,
         "fugas_columnas_con_mas_de_5pct": 0
       }
     }
@@ -263,6 +263,6 @@
       "validar.json"
     ]
   },
-  "fin": "2026-12-07T14:52:47",
+  "fin": "2026-12-15T18:22:42",
   "veredicto": "rechazada"
 }

@@ -1,0 +1,23 @@
+# f02b · f02 + corrección de la salida sintética con las restricciones de negocio declaradas.
+# Reutiliza f02 entera hasta la síntesis (misma base sintética, copiada): la única diferencia es el paso corregir.
+nombre: f02b-sintesis-corregida
+descripcion: >
+  Igual que f02 (MOSTLY AI + funciones del país); después se hacen cumplir las reglas de negocio declaradas
+  (fechas en orden, fechas hijas dentro del padre, datos derivados recalculados, categorías _RARE_ sorteadas,
+  filas hoja imposibles borradas) y se valida con bloqueo.
+
+reutiliza:
+  flujo: f02-sintesis
+  pasos: [esquema, relaciones, deteccion, texto_libre, revision, subconjunto, sintetizar]
+  no_copiar: [manifiesto.json, validar.json]
+
+pasos:
+  - paso: corregir
+    parametros: {de: f02-sintesis}
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}
+      umbrales:
+        integridad_max: 0
+        utilidad_min: 0.8
+        riesgo_max: 0.5

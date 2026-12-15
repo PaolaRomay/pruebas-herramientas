@@ -41,7 +41,8 @@ def exportar(ctx, tablas, dest):
             df = pd.read_sql(f"select {', '.join(cols)} from {esq}.{t}{where}", c)
             for col in df.columns:   # fechas guardadas como texto ISO (Synthea) -> fecha; se recuerda el formato
                 v = df[col].dropna()
-                if df[col].dtype == object and len(v) and v.astype(str).str.match(r"^\d{4}-\d{2}-\d{2}").all():
+                es_texto = df[col].dtype == object or pd.api.types.is_string_dtype(df[col])   # pandas 3: StringDtype
+                if es_texto and len(v) and v.astype(str).str.match(r"^\d{4}-\d{2}-\d{2}").all():
                     largo = v.astype(str).str.len().max()
                     formatos[(t, col)] = "%Y-%m-%d" if largo == 10 else "%Y-%m-%dT%H:%M:%SZ"
                     df[col] = pd.to_datetime(df[col].replace("", None), utc=True).dt.tz_localize(None)
@@ -87,7 +88,7 @@ def crear_destino(ctx, tablas):
     con.close()
 
 
-def cargar(ctx, tablas, sint, formatos):
+def cargar(ctx, tablas, sint, formatos, renumerar=True):
     import io
     con = comun.conectar(ctx.db_anon, comun.PUERTO_ANON)
     cur = con.cursor()
@@ -99,7 +100,7 @@ def cargar(ctx, tablas, sint, formatos):
     # claves enteras: «mostly…» -> 1..n, igual en la tabla y en las hijas
     renumeradas = []
     for t, (e, pk, fks, cols, f) in tablas.items():
-        if pk and tipos[t][pk] in ENTEROS:
+        if renumerar and pk and tipos[t][pk] in ENTEROS:
             mapa = {v: i for i, v in enumerate(sint[t][pk].dropna().unique(), 1)}
             sint[t][pk] = sint[t][pk].map(mapa)
             for h, (_, _, fks_h, _, _) in tablas.items():
@@ -109,6 +110,8 @@ def cargar(ctx, tablas, sint, formatos):
             renumeradas.append(f"{t}.{pk}")
     filas = {}
     for t, (e, pk, fks, cols, f) in tablas.items():
+        if t not in sint:
+            continue
         df = sint[t][cols].copy()
         for col in cols:
             if (t, col) in formatos:

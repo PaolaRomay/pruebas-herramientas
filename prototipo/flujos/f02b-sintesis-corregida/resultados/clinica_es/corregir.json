@@ -1,0 +1,38 @@
+{
+  "base_de": "f02_clinica_es_anon",
+  "base_destino": "f02b_clinica_es_anon",
+  "correcciones": {
+    "paciente.provincia: categoría _RARE_ sorteada": 16,
+    "paciente.localidad: categoría _RARE_ sorteada": 16,
+    "paciente.cod_prestador: categoría _RARE_ sorteada": 7,
+    "paciente.nacionalidad: categoría _RARE_ sorteada": 14,
+    "diagnostico.codigo_cie10: categoría _RARE_ sorteada": 8,
+    "receta.medicamento: categoría _RARE_ sorteada": 36,
+    "localidad = su región generalizada": 15,
+    "código postal con el prefijo de su región": 122,
+    "receta: fin < inicio (intercambiadas)": 174,
+    "receta antes de su consulta (corrida)": 256,
+    "nacimiento después de la primera consulta (adelantado)": 10,
+    "diagnóstico del otro sexo (borrado)": 24,
+    "embarazo fuera de 15–45 años (borrado)": 0
+  },
+  "filas_corregidas": 698,
+  "tablas_reescritas": [
+    "diagnostico",
+    "paciente",
+    "receta"
+  ],
+  "filas_antes": {
+    "paciente": 162,
+    "consulta": 759,
+    "diagnostico": 972,
+    "receta": 433
+  },
+  "filas_despues": {
+    "paciente": 162,
+    "consulta": 759,
+    "diagnostico": 948,
+    "receta": 433
+  },
+  "segundos": 1.2
+}

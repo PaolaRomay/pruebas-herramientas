@@ -88,6 +88,7 @@ Sufijo **u** = Uruguay, **e** = España, **t** = texto. Resumen y tabla «inglé
 | G1u / G1e | Pedidos en lenguaje natural en español rioplatense y peninsular | Orquestar | Hecha (2026-12-07) | [ficha](espanol/G1-orquestacion/ficha.md) |
 | Prototipo f01 | Flujo de punta a punta (Metanome → LLM + Presidio + GLiNER2 → revisión → subconjunto → PostgreSQL Anonymizer → E3 + F1) sobre las 4 bases | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f01-recomendado/ficha.md) |
 | Prototipo f02 | f01 sintetizando con MOSTLY AI en lugar de anonimizar: privacidad óptima, reglas de negocio rotas | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f02-sintesis/ficha.md) |
+| Prototipo f02b | f02 + corrección por reglas declaradas: 0 violaciones, pero la utilidad no alcanza salvo en clinica_es | Flujo completo | Hecha (2026-12-15) | [ficha](../prototipo/flujos/f02b-sintesis-corregida/ficha.md) |
 | Prototipo f05 | f01 + ARX generaliza los cuasi-identificadores (k = 5): las 4 salidas pasan el bloqueo | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f05-arx/ficha.md) |
 
 ## Pendientes de decisión que traban pruebas

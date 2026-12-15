@@ -1,0 +1,38 @@
+{
+  "base_de": "f02_clinica_uy_anon",
+  "base_destino": "f02b_clinica_uy_anon",
+  "correcciones": {
+    "paciente.departamento: categoría _RARE_ sorteada": 47,
+    "paciente.localidad: categoría _RARE_ sorteada": 47,
+    "paciente.nacionalidad: categoría _RARE_ sorteada": 11,
+    "diagnostico.codigo_cie10: categoría _RARE_ sorteada": 21,
+    "receta.medicamento: categoría _RARE_ sorteada": 38,
+    "receta.dosis: categoría _RARE_ sorteada": 3,
+    "localidad = su región generalizada": 17,
+    "código postal con el prefijo de su región": 80,
+    "receta: fin < inicio (intercambiadas)": 132,
+    "receta antes de su consulta (corrida)": 220,
+    "nacimiento después de la primera consulta (adelantado)": 1,
+    "diagnóstico del otro sexo (borrado)": 4,
+    "embarazo fuera de 15–45 años (borrado)": 0
+  },
+  "filas_corregidas": 621,
+  "tablas_reescritas": [
+    "diagnostico",
+    "paciente",
+    "receta"
+  ],
+  "filas_antes": {
+    "paciente": 162,
+    "consulta": 661,
+    "diagnostico": 881,
+    "receta": 369
+  },
+  "filas_despues": {
+    "paciente": 162,
+    "consulta": 661,
+    "diagnostico": 877,
+    "receta": 369
+  },
+  "segundos": 1.2
+}
