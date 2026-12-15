@@ -81,7 +81,7 @@ Estados: ✅ hecha · 🔄 en curso · 📝 hecha fuera del repo (hay que rehace
 
 | ID | Herramienta / variante | Responsable | Estado |
 |---|---|---|---|
-| B1 | PostgreSQL Anonymizer | Paola | ✅ [ficha](../pruebas/B1-anon/ficha.md): variante «nativas» hecha, falta «consistentes» |
+| B1 | PostgreSQL Anonymizer | Paola | ✅ [ficha](../pruebas/B1-anon/ficha.md): variantes «nativas» y «consistentes» |
 | B2 | Presidio con cifrado reversible | Paola | ✅ [ficha](../pruebas/B2-presidio-cifrado/ficha.md) |
 | B3 | ARX (k-anonimato) | Jero | ✅ [ficha](../pruebas/B3-arx/ficha.md) |
 | B4 | Tonic Structural (con trial) | sin asignar | ⏳ |

@@ -3,8 +3,8 @@
   "variante": "nativas",
   "origen": "e3_entrenamiento",
   "destino": "b1_nativas",
-  "fecha": "2026-12-15T18:02:20",
-  "segundos_copia": 2.1,
+  "fecha": "2026-12-15T18:32:03",
+  "segundos_copia": 3.9,
   "columnas_con_regla": [
     {
       "columna": "customer.first_name",
@@ -83,14 +83,14 @@
     "address.district"
   ],
   "enmascarado": "ok",
-  "segundos_enmascarar": 1.3,
+  "segundos_enmascarar": 1.5,
   "fk_antes": 37,
   "fk_despues": 37,
   "customer": {
     "clientes": 799,
     "nombre_completo_igual_al_original": 0,
     "correo_igual_al_original": 0,
-    "nombres_completos_distintos": 798,
+    "nombres_completos_distintos": 799,
     "de": 799,
     "correos_con_formato_valido": 799,
     "uuid_no_nulos": 799
@@ -103,7 +103,13 @@
   "payment": {
     "pagos": 41064,
     "monto_negativo": 0,
-    "monto_igual_al_original": 531
+    "monto_igual_al_original": 528
   },
-  "segundos_copia_de_vuelta": 1.5
+  "address_district": {
+    "direcciones": 912,
+    "district_igual_al_original": 912,
+    "districts_distintos_generados": 372,
+    "district_vacio": 3
+  },
+  "segundos_copia_de_vuelta": 5.7
 }

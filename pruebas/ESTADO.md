@@ -15,7 +15,7 @@ Estados: **Hecha** · **Hecha fuera del repo** (hay que rehacerla o documentarla
 | A6 | LLM propone por nombre y Presidio confirma | Detectar | Pendiente | Jero | — |
 | A7 | Tonic Textual | Detectar | En curso: scripts listos y texto libre revisado; falta correr las columnas | Jero | [A7-tonic-textual](A7-tonic-textual/ficha.md) |
 | A8 | Tonic Structural | Detectar | Requiere trial | sin asignar | [A8-tonic-structural](A8-tonic-structural/ficha.md) |
-| B1 | PostgreSQL Anonymizer | Anonimizar | Hecha (2026-12-15), variante «nativas». Falta la variante «consistentes» (función propia para `address.district`) | Paola | [ficha](B1-anon/ficha.md) |
+| B1 | PostgreSQL Anonymizer | Anonimizar | Hecha (2026-12-15), variantes «nativas» y «consistentes» (función propia para `address.district`) | Paola | [ficha](B1-anon/ficha.md) |
 | B2 | Presidio con cifrado reversible | Anonimizar | Hecha (2026-11-03) | Paola | [B2-presidio-cifrado](B2-presidio-cifrado/ficha.md) |
 | B3 | ARX (k-anonimato) | Anonimizar | Hecha (2026-10-14) | Jero | [B3-arx](B3-arx/ficha.md) |
 | B4 | Tonic Structural (incluye el extra fail-closed) | Anonimizar | Requiere trial | sin asignar | [B4-tonic-structural](B4-tonic-structural/ficha.md) |

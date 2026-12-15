@@ -113,16 +113,18 @@ B1, B2 y B3 sobre las 799 personas de `e3_entrenamiento`:
 | Herramienta | Qué queda de cada persona | Restricciones violadas | Riesgo (Anonymeter, máx.) | Calidad (SDMetrics) |
 |---|---|---|---|---|
 | B1 · PostgreSQL Anonymizer (nativas) | `district` sin enmascarar (sin función nativa) | 0 | 0,215 | 0,910 |
+| B1 · PostgreSQL Anonymizer (consistentes) | nada identificable directo | 0 | 0,160 | 0,910 |
 | B3 · ARX, k = 2 | país, año de alta | 0 | 0,000 | — |
 | B3 · ARX, k = 5 | 1 dígito del CP, año de alta | 0 | 0,010 | — |
 | B3 · ARX, k = 5, solo ciudad/país/fecha | mes de alta | 0 | 0,019 | — |
 
-**En una línea:** ninguna de las dos rompe las claves. ARX protege muy bien pero, con una base chica y dispersa,
-borra casi toda la información útil, no genera valores falsos (deja `*`) y trabaja con una sola tabla.
-PostgreSQL Anonymizer genera valores falsos con buen formato y mantiene la base utilizable (calidad 0,910),
-pero sus funciones nativas no cubren todas las columnas marcadas sensibles: la que queda sin cubrir (`district`)
-es justo la que explica casi todo el riesgo residual medido. Detalle en las fichas de
-[B1](../pruebas/B1-anon/ficha.md) y [B3](../pruebas/B3-arx/ficha.md).
+**En una línea:** ninguna rompe las claves. ARX protege muy bien pero, con una base chica y dispersa, borra casi
+toda la información útil, no genera valores falsos (deja `*`) y trabaja con una sola tabla. PostgreSQL Anonymizer
+genera valores falsos con buen formato y mantiene la base utilizable (calidad 0,910), pero sus funciones nativas
+no cubren todas las columnas marcadas sensibles: la variante «nativas» deja `district` sin tapar, y eso explica
+casi todo su riesgo residual; una función propia de 14 líneas (reutilizar los valores reales de la columna como
+diccionario) lo cierra sin costo de calidad. Detalle en las fichas de [B1](../pruebas/B1-anon/ficha.md) y
+[B3](../pruebas/B3-arx/ficha.md).
 
 ---
 

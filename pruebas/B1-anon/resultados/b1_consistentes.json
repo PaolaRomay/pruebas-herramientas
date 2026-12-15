@@ -1,0 +1,117 @@
+{
+  "prueba": "B1",
+  "variante": "consistentes",
+  "origen": "e3_entrenamiento",
+  "destino": "b1_consistentes",
+  "fecha": "2026-12-15T18:29:08",
+  "segundos_copia": 13.0,
+  "columnas_con_regla": [
+    {
+      "columna": "customer.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "customer.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "customer.email",
+      "regla": "FUNCTION anon.fake_email()"
+    },
+    {
+      "columna": "customer.uuid",
+      "regla": "FUNCTION public.uuid_nuevo()"
+    },
+    {
+      "columna": "address.address",
+      "regla": "FUNCTION anon.fake_address()"
+    },
+    {
+      "columna": "address.address2",
+      "regla": "VALUE NULL"
+    },
+    {
+      "columna": "address.district",
+      "regla": "FUNCTION masc.fake_district(district)"
+    },
+    {
+      "columna": "address.postal_code",
+      "regla": "FUNCTION anon.fake_postcode()"
+    },
+    {
+      "columna": "address.phone",
+      "regla": "FUNCTION anon.random_phone()"
+    },
+    {
+      "columna": "city.city",
+      "regla": "FUNCTION anon.fake_city()"
+    },
+    {
+      "columna": "staff.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "staff.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "staff.email",
+      "regla": "FUNCTION anon.fake_email()"
+    },
+    {
+      "columna": "staff.username",
+      "regla": "FUNCTION anon.hash(username)"
+    },
+    {
+      "columna": "staff.password",
+      "regla": "VALUE ''***''"
+    },
+    {
+      "columna": "staff.picture",
+      "regla": "VALUE NULL"
+    },
+    {
+      "columna": "actor.first_name",
+      "regla": "FUNCTION anon.fake_first_name()"
+    },
+    {
+      "columna": "actor.last_name",
+      "regla": "FUNCTION anon.fake_last_name()"
+    },
+    {
+      "columna": "payment.amount",
+      "regla": "FUNCTION anon.noise(amount, 0.2)"
+    }
+  ],
+  "columnas_sin_funcion_nativa": [],
+  "enmascarado": "ok",
+  "segundos_enmascarar": 2.8,
+  "fk_antes": 37,
+  "fk_despues": 37,
+  "customer": {
+    "clientes": 799,
+    "nombre_completo_igual_al_original": 0,
+    "correo_igual_al_original": 0,
+    "nombres_completos_distintos": 798,
+    "de": 799,
+    "correos_con_formato_valido": 799,
+    "uuid_no_nulos": 799
+  },
+  "staff": {
+    "empleados": 1500,
+    "usuario_igual_al_original": 0,
+    "password_igual_al_original": 0
+  },
+  "payment": {
+    "pagos": 41064,
+    "monto_negativo": 0,
+    "monto_igual_al_original": 536
+  },
+  "address_district": {
+    "direcciones": 912,
+    "district_igual_al_original": 2,
+    "districts_distintos_generados": 229,
+    "district_vacio": 0
+  },
+  "segundos_copia_de_vuelta": 2.8
+}

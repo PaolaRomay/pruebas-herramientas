@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
-"""B1: enmascaramiento estático con PostgreSQL Anonymizer sobre Pagila (variante "nativas": solo
-funciones de la extensión, sin funciones propias — lo que haría alguien siguiendo la documentación).
+"""B1: enmascaramiento estático con PostgreSQL Anonymizer sobre Pagila.
+
+Variantes:
+  nativas        solo funciones de la extensión, sin funciones propias — lo que haría alguien
+                 siguiendo la documentación. `address.district` queda sin regla (no hay
+                 `anon.fake_district()`): es el hallazgo central de esta variante.
+  consistentes   agrega una función propia (`masc.sql`) para `address.district`, armada a partir de
+                 los valores reales y distintos que ya tiene la columna.
 
 Corre en el contenedor `pagila-anon` (perfil `anon` del docker-compose.yml), sobre una copia de
 `e3_entrenamiento` (Pagila sin los 200 clientes de control de E3, igual que B2). El original en
-pagila-db no se toca. Al final copia el resultado (`b1_nativas`) de vuelta a pagila-db para poder
-evaluarlo con el evaluador común (E3).
+pagila-db no se toca. Al final copia el resultado de vuelta a pagila-db para poder evaluarlo con el
+evaluador común (E3).
 
 Columnas enmascaradas: las "si" de `data/columnas_sensibles_borrador.csv` que tienen una función
-nativa razonable. Las fechas (quedaron "no" en la lista) no se tocan acá: su riesgo se mide en E.
+disponible. Las fechas (quedaron "no" en la lista) no se tocan acá: su riesgo se mide en E.
 
-Uso:  .venv/bin/python pruebas/B1-anon/b1_anon.py
-Salida: resultados/b1_nativas.json y .md
+Uso:  .venv/bin/python pruebas/B1-anon/b1_anon.py --variante nativas
+      .venv/bin/python pruebas/B1-anon/b1_anon.py --variante consistentes
+Salida: resultados/b1_<variante>.json
 """
+import argparse
 import csv
 import datetime
 import json
@@ -22,10 +30,9 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
-DB = "b1_nativas"
 SAL = "sal-b1-pagila-2026-12-15"
 
-# Regla de enmascaramiento nativo por columna "si" de la lista congelada. None = no hay función nativa razonable.
+# Regla de enmascaramiento por columna "si" de la lista congelada. None = no hay función disponible.
 REGLAS = {
     ("customer", "first_name"): "FUNCTION anon.fake_first_name()",
     ("customer", "last_name"): "FUNCTION anon.fake_last_name()",
@@ -33,7 +40,7 @@ REGLAS = {
     ("customer", "uuid"): "FUNCTION public.uuid_nuevo()",
     ("address", "address"): "FUNCTION anon.fake_address()",
     ("address", "address2"): "VALUE NULL",
-    ("address", "district"): None,   # no hay anon.fake_district(): se documenta como hallazgo
+    ("address", "district"): None,   # nativas: no hay anon.fake_district(); consistentes: la sobrescribe main()
     ("address", "postal_code"): "FUNCTION anon.fake_postcode()",
     ("address", "phone"): "FUNCTION anon.random_phone()",
     ("city", "city"): "FUNCTION anon.fake_city()",
@@ -63,7 +70,14 @@ def uno(cont, db, q):
 
 
 def main():
-    res = {"prueba": "B1", "variante": "nativas", "origen": "e3_entrenamiento", "destino": DB,
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--variante", choices=["nativas", "consistentes"], default="nativas")
+    a = ap.parse_args()
+    reglas = dict(REGLAS)
+    if a.variante == "consistentes":
+        reglas[("address", "district")] = "FUNCTION masc.fake_district(district)"
+    DB = f"b1_{a.variante}"
+    res = {"prueba": "B1", "variante": a.variante, "origen": "e3_entrenamiento", "destino": DB,
            "fecha": datetime.datetime.now().isoformat(timespec="seconds")}
 
     # 1. Copia de e3_entrenamiento (en pagila-db) al contenedor anon.
@@ -97,13 +111,23 @@ def main():
         grant execute on all functions in schema anon to enmascarador;
         grant execute on function public.uuid_nuevo() to enmascarador;""")
 
+    if a.variante == "consistentes":
+        # masc.distritos se arma con los valores reales de district *antes* de enmascarar nada.
+        psql("pagila-anon", DB, (AQUI / "masc.sql").read_text())
+        psql("pagila-anon", DB, """
+            security label for anon on schema masc is 'TRUSTED';
+            grant usage on schema masc to enmascarador;
+            grant select on masc.distritos to enmascarador;
+            grant execute on function masc.fake_district(text, text) to enmascarador;""")
+
     # 3. Línea de base: FK y tabla de verificación (valores originales) antes de enmascarar.
     fks_antes = uno("pagila-anon", DB, "select count(*) from pg_constraint where contype = 'f';")
     psql("pagila-anon", DB, """
         create schema verif;
         create table verif.customer as select customer_id, first_name, last_name, email, uuid from customer;
         create table verif.staff as select staff_id, first_name, last_name, username, password from staff;
-        create table verif.payment as select payment_id, amount from payment;""")
+        create table verif.payment as select payment_id, amount from payment;
+        create table verif.address as select address_id, district from address;""")
 
     # 4. Reglas desde la lista congelada (solo lo marcado "si" con función nativa disponible).
     tipos = {}
@@ -119,7 +143,7 @@ def main():
             k = (row["tabla"], row["columna"])
             if k not in tipos:
                 continue
-            regla = REGLAS.get(k)
+            regla = reglas.get(k)
             if regla is None:
                 sin_funcion.append(f"{k[0]}.{k[1]}")
                 continue
@@ -148,6 +172,7 @@ def main():
         res["customer"] = _medir_customer("pagila-anon", DB)
         res["staff"] = _medir_staff("pagila-anon", DB)
         res["payment"] = _medir_payment("pagila-anon", DB)
+        res["address_district"] = _medir_district("pagila-anon", DB)
 
         # 8. Copiar el resultado de vuelta a pagila-db para evaluarlo con E3. Solo el esquema public
         #    (sin anon ni verif): pagila-db (PG 16) no puede restaurar un dump de pagila-anon (PG 18)
@@ -172,7 +197,7 @@ def main():
 
     salida = AQUI / "resultados"
     salida.mkdir(exist_ok=True)
-    (salida / "b1_nativas.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
+    (salida / f"{DB}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(res, indent=2, ensure_ascii=False))
 
 
@@ -198,6 +223,15 @@ def _medir_staff(cont, db):
         from staff s join verif.staff v using (staff_id);""").split("|")
     return {"empleados": int(n), "usuario_igual_al_original": int(iguales_usuario),
             "password_igual_al_original": int(iguales_pass)}
+
+
+def _medir_district(cont, db):
+    n, iguales, distintos, vacios = uno(cont, db, """
+        select count(*), count(*) filter (where a.district = v.district),
+               count(distinct a.district), count(*) filter (where a.district = '' or a.district is null)
+        from address a join verif.address v using (address_id);""").split("|")
+    return {"direcciones": int(n), "district_igual_al_original": int(iguales),
+            "districts_distintos_generados": int(distintos), "district_vacio": int(vacios)}
 
 
 def _medir_payment(cont, db):
