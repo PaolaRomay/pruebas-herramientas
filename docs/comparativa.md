@@ -4,8 +4,8 @@
 
 Una sección por función del [plan de pruebas](plan-de-pruebas.md). Cada tabla sale de los resultados que ya
 están en el repositorio, medidos con las mismas métricas sobre los mismos datos. Los números de esta página son
-**al 2026-10-11** (A, al 2026-12-08; B, al 2026-12-15; C, al 2026-11-02). Las tablas completas y actualizadas se
-regeneran con un script y están enlazadas en cada sección.
+**al 2026-10-11** (A, al 2026-12-08; B y E, al 2026-12-15; C, al 2026-11-02). Las tablas completas y
+actualizadas se regeneran con un script y están enlazadas en cada sección.
 
 | Función | Pruebas con resultados | Tabla completa |
 |---|---|---|
@@ -13,7 +13,7 @@ regeneran con un script y están enlazadas en cada sección.
 | B — Anonimizar | B1, B2, B3 | [ficha de B1](../pruebas/B1-anon/ficha.md) · [ficha de B2](../pruebas/B2-presidio-cifrado/ficha.md) · [ficha de B3](../pruebas/B3-arx/resultados/b3_resumen.md) |
 | C — Extraer subconjuntos | C1 (Condenser y script propio) | [ficha del script propio](../pruebas/C1-script-propio/ficha.md#resultados-frente-a-condenser-corrida-2) |
 | D — Sintetizar | D2, D5 | [`resultados_comparados/sintesis_resumen.md`](../resultados_comparados/sintesis_resumen.md) |
-| E — Validar privacidad | E3 (evaluador común), E5 (vía E3) | sección Privacidad de la tabla de D |
+| E — Validar privacidad | E1 (SDV), E3 (evaluador común), E5 (vía E3) | [ficha de E1](../pruebas/E1-sdv/ficha.md) y sección Privacidad de la tabla de D |
 | F — Utilidad para testing | — | — |
 | G — Orquestar con un LLM | — | — |
 
@@ -99,7 +99,18 @@ esquema real: genera el Sakila clásico y pierde todos los pagos por la fecha.
   - baja la calidad justo en la columna alterada.
 - **E5** (Anonymeter sobre la salida de Fabricate): son los resultados de privacidad de la columna D5 de la
   tabla anterior. Que E5 quede cubierta así es una propuesta a confirmar.
-- **E1** (SDV + Anonymeter) está en curso.
+- **E1** (SDV + Anonymeter), sobre la misma cadena de 4 tablas de la persona que usa E3 (`country`→`city`→
+  `address`→`customer`, `e3_entrenamiento`):
+
+| | Calidad (SDMetrics) | Riesgo (Anonymeter, máx.) |
+|---|---|---|
+| E1 · SDV (sintetizar) | 0,635 | 0,108 |
+| B1 · PostgreSQL Anonymizer, nativas (anonimizar) | 0,910 | 0,215 |
+| B1 · PostgreSQL Anonymizer, consistentes (anonimizar) | 0,910 | 0,160 |
+
+  Sintetizar de verdad con SDV da menos riesgo que anonimizar, pero a una calidad bastante peor: una columna
+  (`customer.create_date`) quedó constante en las 799 filas sintéticas, sin que el enmascarado lo señale.
+  Detalle en la [ficha de E1](../pruebas/E1-sdv/ficha.md).
 
 ---
 

@@ -35,6 +35,7 @@ Para una lectura rápida alcanza con los pasos 3 y 4. Si un término no se entie
 | D6 | REaLTabFormer (prueba de descarte) | Sintetizar | [ficha](../pruebas/D6-realtabformer/ficha.md) | «En pocas palabras» y los cuatro experimentos |
 | B3 | ARX (k-anonimato) | Anonimizar | [ficha](../pruebas/B3-arx/ficha.md) | «En pocas palabras» y «Cómo queda un cliente» |
 | E3 | Chequeos propios (evaluador común) | Validar | [ficha](../pruebas/E3-chequeos-propios/ficha.md) | «Validación del evaluador» |
+| E1 | SDV + Anonymeter | Validar privacidad | [ficha](../pruebas/E1-sdv/ficha.md) | «En pocas palabras»: menos riesgo que anonimizando, pero mucha menos calidad |
 
 El estado de todas las pruebas, incluidas las pendientes y las que se hicieron fuera del repo, está en el
 [plan](plan-de-pruebas.md#todas-las-pruebas-y-su-estado).

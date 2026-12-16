@@ -108,7 +108,7 @@ Estados: ✅ hecha · 🔄 en curso · 📝 hecha fuera del repo (hay que rehace
 
 | ID | Herramienta / variante | Responsable | Estado |
 |---|---|---|---|
-| E1 | SDV + Anonymeter | Paola (a confirmar) | ⏳ |
+| E1 | SDV + Anonymeter | Paola | ✅ [ficha](../pruebas/E1-sdv/ficha.md): acotada a la cadena de 4 tablas de la persona |
 | E3 | Chequeos propios: carga con restricciones, huérfanas, distancia al registro más cercano | Jero | ✅ [ficha](../pruebas/E3-chequeos-propios/ficha.md). Es el **evaluador común** que se aplica a la salida de las demás pruebas. |
 | E4 | SyntheRela | sin asignar | ⏳ |
 | E5 | Anonymeter sobre la salida de Fabricate | Jero | ✅ **confirmada:** cubierta con E3 sobre la base de D5 ([ficha D5](../pruebas/D5-tonic-fabricate/ficha.md), sección Privacidad) |

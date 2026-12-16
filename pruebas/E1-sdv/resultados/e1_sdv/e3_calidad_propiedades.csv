@@ -1,0 +1,8 @@
+Property,Score,reporte
+Column Shapes,0.7214017521902377,calidad
+Column Pair Trends,0.6024663177604086,calidad
+Cardinality,0.6568756371049949,calidad
+Intertable Trends,0.5585106382978723,calidad
+Data Validity,0.8888888888888888,diagnóstico
+Data Structure,1.0,diagnóstico
+Relationship Validity,1.0,diagnóstico

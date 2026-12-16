@@ -27,7 +27,7 @@ Estados: **Hecha** · **Hecha fuera del repo** (hay que rehacerla o documentarla
 | D4 | Faker (línea base) | Sintetizar | Pendiente | sin asignar | — |
 | D5 | Tonic Fabricate | Sintetizar | Hecha | Jero | [D5-tonic-fabricate](D5-tonic-fabricate/ficha.md) |
 | D6 | REaLTabFormer (prueba de descarte) | Sintetizar | Hecha (2026-10-14): confirma el descarte | Jero | [D6-realtabformer](D6-realtabformer/ficha.md) |
-| E1 | SDV + Anonymeter | Validar privacidad | Pendiente. Usa el split de E3 (decidido 2026-10-11) | Paola, a confirmar | — |
+| E1 | SDV + Anonymeter | Validar privacidad | Hecha (2026-12-15), acotada a la cadena de 4 tablas de la persona (country→city→address→customer). Usa el split de E3 | Paola | [E1-sdv](E1-sdv/ficha.md) |
 | E3 | Chequeos propios (evaluador común) | Validar | Hecha | Jero | [E3-chequeos-propios](E3-chequeos-propios/ficha.md) |
 | E4 | SyntheRela | Validar | Pendiente | sin asignar | — |
 | E5 | Anonymeter sobre Fabricate (vía E3) | Validar privacidad | Hecha (confirmada: cubierta con E3 sobre D5, con el split que adoptó E1) | Jero | [E5-tonic-fabricate](E5-tonic-fabricate/ficha.md) |
