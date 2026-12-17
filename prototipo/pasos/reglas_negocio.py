@@ -28,6 +28,7 @@ import time
 from collections import deque
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from . import comun
@@ -291,6 +292,95 @@ def perfilar(datos, tipos, rels, fuera, trabajo, umbral=0.95):
 
 
 # ------------------------------------------------------------------ 1. proponer: LLM
+
+def _ancestros(rels, t):
+    """Tablas a las que se llega desde t subiendo por las relaciones (sin t)."""
+    out, pila = [], [t]
+    while pila:
+        x = pila.pop()
+        for th, _, tp, _ in rels:
+            if th == x and tp != t and tp not in out:
+                out.append(tp)
+                pila.append(tp)
+    return out
+
+
+def condicionales(datos, tipos, rels, fuera, umbral=0.95, minimo=20, max_valores=500, max_destino=10,
+                  margen=0.2, angosto=0.5):
+    """Buscador propio de reglas condicionales aproximadas (f02d). Para cada tabla, se une con sus ancestros y:
+    - condición: para cada valor `a` de una columna categórica A con ≥ `minimo` filas, si una columna categórica B
+      de pocos valores (≤ `max_destino`) toma un mismo valor `b` en ≥ `umbral` de esas filas, y `b` en toda la vista
+      es al menos `margen` menos frecuente (si no, no dice nada), queda «si A = a entonces B = b». Los valores de A
+      con el mismo (B, b) se juntan en una regla;
+    - rango de años: para cada par de fechas (x ≤ y en ≥ `umbral` de las filas), los años entre x e y por valor `a`
+      de A; si el intervalo central (`umbral` de las filas, redondeado a años) mide como mucho `angosto` del de toda
+      la vista, queda «si A = a, entre min y max años». Los valores con el mismo intervalo se juntan.
+    Devuelve propuestas en el formato común, con origen «condicionales»."""
+    props = []
+    cola = (1 - umbral) / 2
+    # columnas de relación que son códigos (diagnostico.codigo_cie10 → cie10): acá sí sirven; los ids quedan afuera
+    # igual por el mínimo de filas por valor
+    fuera = set(fuera) - {(th, ch) for th, ch, _, _ in rels}
+    for t in datos:
+        anc = _ancestros(rels, t)
+        def cols_de(x, pred):
+            return [f"{x}.{c}" for c in datos[x].columns if (x, c) not in fuera and pred(x, c)]
+        cat = lambda x, c: tipos[x][c] == "texto" and 1 < datos[x][c].nunique() <= max_valores  # noqa: E731
+        fuentes = cols_de(t, cat)
+        if not fuentes:
+            continue
+        destinos = [c for x in [t] + anc for c in cols_de(x, lambda x, c: tipos[x][c] in ("texto", "numero")
+                                                          and 1 < datos[x][c].nunique() <= max_destino)]
+        fechas = [c for x in [t] + anc for c in cols_de(x, lambda x, c: tipos[x][c] == "fecha")]
+        df = unir(datos, rels, fuentes + destinos + fechas)
+        if df is None:
+            continue
+        for a in fuentes:
+            cuenta = df[a].value_counts()
+            todos = [str(v) for v in cuenta.index]
+            # las reglas comparan por prefijo: un valor que es prefijo de otro («Hemoglobina») no se puede expresar
+            apoyados = [v for v in cuenta[cuenta >= minimo].index
+                        if not any(o != str(v) and o.startswith(str(v)) for o in todos)]
+            if not len(apoyados):
+                continue
+            sub = df[df[a].isin(apoyados)]
+            for b in destinos:
+                if b == a:
+                    continue
+                d = df[[a, b]].dropna().astype(str)
+                if len(d) and d.groupby(a)[b].agg(lambda s: s.value_counts().iloc[0]).sum() / len(d) >= umbral:
+                    continue   # A → B vale para todos los valores: es una dependencia (HyFD), no una condición
+                base = df[b].astype(str).value_counts(normalize=True)
+                grupos = {}
+                for va, g in sub.groupby(a):
+                    vc = g[b].dropna().astype(str).value_counts(normalize=True)
+                    if len(vc) and vc.iloc[0] >= umbral and base.get(vc.index[0], 0) <= umbral - margen:
+                        grupos.setdefault(vc.index[0], []).append(str(va))
+                for vb, vas in grupos.items():
+                    props.append({"tipo": "condicion", "si": {"columna": a, "prefijos": sorted(vas)},
+                                  "entonces": {"columna": b, "valores": [vb]}, "origen": "condicionales"})
+            for x in fechas:
+                for y in fechas:
+                    if x == y:
+                        continue
+                    anios = (_dias(df[y]) - _dias(df[x])) / 365.25
+                    ok = anios.dropna()
+                    if len(ok) < minimo or (ok >= 0).mean() < umbral:
+                        continue
+                    ancho_total = ok.quantile(1 - cola) - ok.quantile(cola)
+                    grupos = {}
+                    for va, g in anios[df[a].isin(apoyados)].groupby(df[a]):
+                        g = g.dropna()
+                        if len(g) < minimo:
+                            continue
+                        lo, hi = int(np.floor(g.quantile(cola))), int(np.ceil(g.quantile(1 - cola)))
+                        if ancho_total > 0 and (hi - lo) <= angosto * ancho_total:
+                            grupos.setdefault((lo, hi), []).append(str(va))
+                    for (lo, hi), vas in grupos.items():
+                        props.append({"tipo": "rango_anios", "si": {"columna": a, "prefijos": sorted(vas)},
+                                      "desde": x, "hasta": y, "min": lo, "max": hi, "origen": "condicionales"})
+    return props
+
 
 INSTRUCCION = """Sos analista de datos. Abajo está el esquema de una base de datos (tablas, columnas con su tipo y
 algunos valores de ejemplo, y las relaciones entre tablas). Proponé las REGLAS DE NEGOCIO que todo dato válido de

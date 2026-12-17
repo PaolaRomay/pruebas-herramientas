@@ -64,7 +64,7 @@ cambie solo lo que se quiere comparar.
 | [f02-sintesis](flujos/f02-sintesis/ficha.md) | f01 sintetizando con MOSTLY AI (+ funciones del país) en lugar de anonimizar | Hecho |
 | [f02b-sintesis-corregida](flujos/f02b-sintesis-corregida/ficha.md) | f02 + corrección por las reglas de negocio declaradas | Hecho |
 | [f02c-reglas-descubiertas](flujos/f02c-reglas-descubiertas/ficha.md) | f02 con reglas descubiertas (perfilado + LLM → verificar → aprobar), restricciones de MOSTLY AI y corrector genérico | Hecho |
-| f02d | f02c + buscador de reglas condicionales aproximadas | Pendiente |
+| [f02d-reglas-condicionales](flujos/f02d-reglas-condicionales/ficha.md) | f02c + buscador de reglas condicionales aproximadas (las 7 reglas descubiertas); experimentos f02cx / f02dx sobre la misma síntesis | Hecho |
 | f03 | Solo Presidio en la detección | Pendiente |
 | f04 | Anonimizar antes de extraer | Pendiente |
 | [f05-arx](flujos/f05-arx/ficha.md) | f01 + ARX generaliza los cuasi-identificadores (k = 5) antes de validar | Hecho |

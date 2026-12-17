@@ -1,0 +1,8 @@
+[f02c-reglas-descubiertas · clinica_es] sintetizar
+{"pacientes": 162, "filas_real": {"paciente": 162, "consulta": 750, "diagnostico": 957, "receta": 437}, "filas_sinteticas": {"paciente": 162, "consulta": 672, "diagnostico": 859, "receta": 382}, "posproceso_columnas_por_tabla": {}, "segundos": {"sintetizar": 113.8, "total": 118.2}}
+[f02c-reglas-descubiertas · clinica_es] corregir_reglas
+{"reglas_aplicadas": 9, "pasadas": 1, "total_antes": 711, "total_despues": 0, "segundos": 8.8}
+[f02c-reglas-descubiertas · clinica_es] validar
+{"veredicto": "entregada", "chequeos": {"integridad": true, "reglas": true, "utilidad": true, "privacidad": true}, "riesgos": {"singling_out": 0.037, "linkability": 0.013, "inference": 0.0}, "utilidad": "12 de 15", "reglas": "18 (real 18)", "calidad": 0.639, "fugas_columnas_con_mas_de_5pct": 0}
+[f02c-reglas-descubiertas · clinica_es] veredicto: entregada
+Attack `univariate` could generate only 21 singling out queries out of the requested 150. This can probably lead to an underestimate of the singling out risk.

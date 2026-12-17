@@ -91,6 +91,7 @@ Sufijo **u** = Uruguay, **e** = España, **t** = texto. Resumen y tabla «inglé
 | Prototipo f02 | f01 sintetizando con MOSTLY AI en lugar de anonimizar: privacidad óptima, reglas de negocio rotas | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f02-sintesis/ficha.md) |
 | Prototipo f02b | f02 + corrección por reglas declaradas: 0 violaciones, pero la utilidad no alcanza salvo en clinica_es | Flujo completo | Hecha (2026-12-15) | [ficha](../prototipo/flujos/f02b-sintesis-corregida/ficha.md) |
 | Prototipo f02c | f02 con reglas descubiertas, restricciones de MOSTLY AI y corrector genérico: clinica_uy entregada; clinica_es rechazada solo por la regla condicional sexo–diagnóstico | Flujo completo | Hecha (2026-12-16) | [ficha](../prototipo/flujos/f02c-reglas-descubiertas/ficha.md) |
+| Prototipo f02d | f02c + buscador de reglas condicionales: las 7 reglas descubiertas, 0 violaciones sin costo de utilidad (misma síntesis: las 2 clínicas entregadas; 3 corridas: 5 de 6); MOSTLY AI reproducible con semilla | Flujo completo | Hecha (2026-12-16) | [ficha](../prototipo/flujos/f02d-reglas-condicionales/ficha.md) |
 | Prototipo f05 | f01 + ARX generaliza los cuasi-identificadores (k = 5): las 4 salidas pasan el bloqueo | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f05-arx/ficha.md) |
 
 ## Pendientes de decisión que traban pruebas

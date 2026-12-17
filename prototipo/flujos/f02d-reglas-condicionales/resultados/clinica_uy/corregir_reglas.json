@@ -1,0 +1,89 @@
+{
+  "reglas_aplicadas": 19,
+  "pasadas": 1,
+  "violaciones_antes": {
+    "si public.diagnostico.codigo_cie10 empieza con ['C50.9', 'M81.0', 'O80'] entonces public.paciente.sexo empieza con ['F']": 4,
+    "si public.diagnostico.codigo_cie10 empieza con ['C61'] entonces public.paciente.sexo empieza con ['M']": 0,
+    "si public.receta.dosis empieza con ['2 inhalaciones'] entonces public.receta.frecuencia empieza con ['cada 6 horas si precisa']": 6,
+    "si public.receta.dosis empieza con ['20 UI'] entonces public.receta.frecuencia empieza con ['una vez al día']": 3,
+    "si public.receta.frecuencia empieza con ['cada 12 horas durante 5 días', 'cada 8 horas durante 7 días'] entonces public.receta.dosis empieza con ['1 cápsula']": 4,
+    "si public.receta.frecuencia empieza con ['cada 6 horas si precisa'] entonces public.receta.dosis empieza con ['2 inhalaciones']": 2,
+    "si public.receta.frecuencia empieza con ['cada 8 horas con comida', 'cada 8 horas si dolor', 'por la mañana', 'por la noche'] entonces public.receta.dosis empieza con ['1 comprimido']": 14,
+    "si public.receta.medicamento empieza con ['Tamoxifeno 20 mg'] entonces public.paciente.sexo empieza con ['F']": 0,
+    "public.paciente.codigo_postal -> public.paciente.departamento": 2,
+    "public.paciente.localidad -> public.paciente.departamento": 75,
+    "public.paciente.nombre -> public.paciente.sexo": 1,
+    "public.receta.medicamento -> public.receta.dosis": 36,
+    "public.receta.medicamento -> public.receta.frecuencia": 112,
+    "public.consulta.fecha_hora <= public.receta.fecha_fin": 106,
+    "public.consulta.fecha_hora <= public.receta.fecha_inicio": 160,
+    "public.paciente.fecha_nacimiento <= public.consulta.fecha_hora": 1,
+    "public.receta.fecha_inicio <= public.consulta.fecha_hora": 139,
+    "public.receta.fecha_inicio <= public.receta.fecha_fin": 0,
+    "si public.diagnostico.codigo_cie10 empieza con ['O80']: años de public.paciente.fecha_nacimiento a public.consulta.fecha_hora entre 14 y 43": 0
+  },
+  "violaciones_despues": {
+    "si public.diagnostico.codigo_cie10 empieza con ['C50.9', 'M81.0', 'O80'] entonces public.paciente.sexo empieza con ['F']": 0,
+    "si public.diagnostico.codigo_cie10 empieza con ['C61'] entonces public.paciente.sexo empieza con ['M']": 0,
+    "si public.receta.dosis empieza con ['2 inhalaciones'] entonces public.receta.frecuencia empieza con ['cada 6 horas si precisa']": 0,
+    "si public.receta.dosis empieza con ['20 UI'] entonces public.receta.frecuencia empieza con ['una vez al día']": 0,
+    "si public.receta.frecuencia empieza con ['cada 12 horas durante 5 días', 'cada 8 horas durante 7 días'] entonces public.receta.dosis empieza con ['1 cápsula']": 0,
+    "si public.receta.frecuencia empieza con ['cada 6 horas si precisa'] entonces public.receta.dosis empieza con ['2 inhalaciones']": 0,
+    "si public.receta.frecuencia empieza con ['cada 8 horas con comida', 'cada 8 horas si dolor', 'por la mañana', 'por la noche'] entonces public.receta.dosis empieza con ['1 comprimido']": 0,
+    "si public.receta.medicamento empieza con ['Tamoxifeno 20 mg'] entonces public.paciente.sexo empieza con ['F']": 0,
+    "public.paciente.codigo_postal -> public.paciente.departamento": 0,
+    "public.paciente.localidad -> public.paciente.departamento": 0,
+    "public.paciente.nombre -> public.paciente.sexo": 0,
+    "public.receta.medicamento -> public.receta.dosis": 0,
+    "public.receta.medicamento -> public.receta.frecuencia": 0,
+    "public.consulta.fecha_hora <= public.receta.fecha_fin": 0,
+    "public.consulta.fecha_hora <= public.receta.fecha_inicio": 0,
+    "public.paciente.fecha_nacimiento <= public.consulta.fecha_hora": 0,
+    "public.receta.fecha_inicio <= public.consulta.fecha_hora": 0,
+    "public.receta.fecha_inicio <= public.receta.fecha_fin": 0,
+    "si public.diagnostico.codigo_cie10 empieza con ['O80']: años de public.paciente.fecha_nacimiento a public.consulta.fecha_hora entre 14 y 43": 0
+  },
+  "total_antes": 665,
+  "total_despues": 0,
+  "correcciones": {
+    "paciente.primer_apellido: categoría _RARE_ sorteada entre los reales": 115,
+    "paciente.departamento: categoría _RARE_ sorteada entre los reales": 53,
+    "paciente.localidad: categoría _RARE_ sorteada entre los reales": 97,
+    "paciente.nacionalidad: categoría _RARE_ sorteada entre los reales": 2,
+    "diagnostico.codigo_cie10: categoría _RARE_ sorteada entre los reales": 19,
+    "receta.medicamento: categoría _RARE_ sorteada entre los reales": 42,
+    "dependencia paciente.codigo_postal -> departamento: dependiente fijado": 3,
+    "dependencia paciente.codigo_postal -> departamento: determinante sorteado": 153,
+    "dependencia paciente.localidad -> departamento: determinante sorteado": 89,
+    "dependencia paciente.nombre -> sexo: determinante sorteado": 162,
+    "dependencia receta.medicamento -> dosis: dependiente fijado": 64,
+    "dependencia receta.medicamento -> frecuencia: dependiente fijado": 125,
+    "orden paciente.fecha_nacimiento <= consulta.fecha_hora: llevada al ancestro": 1,
+    "orden consulta.fecha_hora <= receta.fecha_fin: llevada al ancestro": 106,
+    "orden consulta.fecha_hora >= receta.fecha_inicio: llevada al ancestro": 139,
+    "orden consulta.fecha_hora <= receta.fecha_inicio: llevada al ancestro": 160,
+    "condicion si public.diagnostico.codigo_cie10 empieza con ['C50.9', 'M81.0', 'O80'] entonces public.paciente.sexo empieza con ['F']: filas borradas de diagnostico": 4
+  },
+  "tablas_reescritas": [
+    "consulta",
+    "diagnostico",
+    "paciente",
+    "receta"
+  ],
+  "filas_antes": {
+    "paciente": 162,
+    "consulta": 704,
+    "diagnostico": 901,
+    "receta": 301
+  },
+  "filas_despues": {
+    "paciente": 162,
+    "consulta": 704,
+    "diagnostico": 897,
+    "receta": 301
+  },
+  "posproceso_columnas_por_tabla": {
+    "public.paciente": 5
+  },
+  "segundos": 1.9
+}

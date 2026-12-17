@@ -1,0 +1,16 @@
+{
+  "base_destino": "f01_clinica_uy_sub",
+  "pacientes": 162,
+  "control_en_subconjunto": 0,
+  "filas": {
+    "origen": 37686,
+    "subconjunto": 3167,
+    "porcentaje": 8.4
+  },
+  "tablas_copiadas_enteras": [],
+  "tablas_vacias": [],
+  "fk_recreadas": 4,
+  "relaciones_con_huerfanas_nuevas": 0,
+  "segundos": 0.84,
+  "avisos": []
+}

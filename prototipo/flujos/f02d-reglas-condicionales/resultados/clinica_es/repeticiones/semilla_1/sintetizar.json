@@ -1,0 +1,80 @@
+{
+  "base_destino": "f02d_clinica_es_anon",
+  "herramienta": "MOSTLY AI (SDK local)",
+  "alcance": {
+    "paciente": 12,
+    "consulta": 5,
+    "diagnostico": 4,
+    "receta": 7
+  },
+  "pacientes": 162,
+  "filas_real": {
+    "paciente": 162,
+    "consulta": 750,
+    "diagnostico": 957,
+    "receta": 437
+  },
+  "filas_sinteticas": {
+    "paciente": 162,
+    "consulta": 767,
+    "diagnostico": 990,
+    "receta": 453
+  },
+  "claves_renumeradas": [
+    "paciente.id_paciente",
+    "consulta.id_consulta",
+    "diagnostico.id_diagnostico",
+    "receta.id_receta"
+  ],
+  "fechas_como_texto": [
+    "paciente.fecha_nacimiento",
+    "receta.fecha_fin",
+    "receta.fecha_inicio"
+  ],
+  "posproceso_columnas_por_tabla": {},
+  "restricciones": [
+    {
+      "type": "Inequality",
+      "config": {
+        "tableName": "receta",
+        "lowColumn": "fecha_inicio",
+        "highColumn": "fecha_fin"
+      }
+    }
+  ],
+  "reglas_para_el_corrector": 6,
+  "mostly": {
+    "segundos_entrenar": 91.4,
+    "segundos_generar": 13.2,
+    "max_minutos_por_tabla": 5.0,
+    "pacientes": 162,
+    "filas": {
+      "consulta": 767,
+      "paciente": 162,
+      "receta": 453,
+      "diagnostico": 990
+    },
+    "metricas_por_tabla": {
+      "paciente": {
+        "accuracy": 0.812121,
+        "dcr_share": 1.0
+      },
+      "consulta": {
+        "accuracy": 0.6821491,
+        "dcr_share": 0.431
+      },
+      "diagnostico": {
+        "accuracy": 0.9293848,
+        "dcr_share": 0.561
+      },
+      "receta": {
+        "accuracy": 0.8340367,
+        "dcr_share": 0.622
+      }
+    }
+  },
+  "segundos": {
+    "sintetizar": 108.3,
+    "total": 112.6
+  }
+}

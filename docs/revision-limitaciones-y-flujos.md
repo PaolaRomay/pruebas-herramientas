@@ -37,6 +37,7 @@
 ### 1.3 Corrección sobre reproducibilidad
 - **Qué es:** el anexo A dice «misma semilla, mismo resultado».
 - **Sugerencia:** DEJAR. Está comprobado: MOSTLY AI no tiene semilla (D2) y Anonymeter no es determinista ni con semilla (E3).
+- **Actualización (16/12, f02d):** MOSTLY AI **sí** es reproducible con `random_state` en el entrenamiento y en la generación (misma salida, mismo hash, en clinica_uy). La corrección al anexo A vale solo para Anonymeter; lo de MOSTLY AI queda mal en D2.
 - **Decisión:**
 
 ---

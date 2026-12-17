@@ -15,7 +15,8 @@
 - **Las reglas aprobadas quedan en 0 violaciones** (848 → 0 en UY, 928 → 0 en ES), con un corrector que no sabe
   nada de la base: solo los 4 tipos de regla y las relaciones aprobadas.
 - **Límite:** las reglas condicionales entre tablas («C61 solo en hombres») no las encuentran HyFD ni Hydra, y el LLM
-  no las propone de forma estable. Siguiente paso: f02d, con un buscador de reglas condicionales aproximadas.
+  no las propone de forma estable. Resuelto en [f02d](../f02d-reglas-condicionales/ficha.md), que además muestra que la
+  diferencia de utilidad entre corridas de MOSTLY AI (± 2 consultas) es mayor que la de cambiar las reglas.
 
 ## Qué cambia respecto de f02 / f02b
 
@@ -88,8 +89,8 @@ departamento con más pacientes» (UY).
 
 - Aprobación simulada (todas las verificadas); en el sistema la aprueba el usuario.
 - Solo las dos clínicas (MIMIC y Synthea quedan para después de f02d).
-- Una corrida por base: MOSTLY AI tiene variación entre corridas (UY pasó de 8 a 13 de 15 entre la primera y la
-  segunda, aunque cambió también la configuración).
+- Una corrida por base: MOSTLY AI tiene variación entre corridas. Repeticiones con 3 semillas (también en f02d)
+  (`resultados/<base>/repeticiones/`): 12–13 de 15 en UY (3 de 3 entregadas) y 11–12 en ES (2 de 3).
 - El corrector no arregla condiciones sobre tablas que no son hojas.
 
 ## Evidencia

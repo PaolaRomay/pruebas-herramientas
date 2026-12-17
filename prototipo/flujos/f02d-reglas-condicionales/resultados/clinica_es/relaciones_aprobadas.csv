@@ -1,0 +1,11 @@
+tabla,columna,apunta_a,declarada,filas,nulos,distintos,huerfanas,se_cumple,filtro
+public.paciente,cod_prestador,public.prestador.cod_prestador,no,2000,0,7,0,sí,ampliado+espanol
+public.profesional,id_centro,public.centro.id_centro,sí,120,0,30,0,sí,ampliado+espanol
+public.receta,id_consulta,public.consulta.id_consulta,sí,4840,0,4840,0,sí,ampliado+espanol
+public.consulta,centro,public.centro.id_centro,no,8545,0,30,0,sí,espanol
+public.consulta,cod_profesional,public.profesional.id_profesional,no,8545,0,120,0,sí,espanol
+public.consulta,paciente_id,public.paciente.id_paciente,no,8545,0,2000,0,sí,espanol
+public.contacto_emergencia,paciente_id,public.paciente.id_paciente,sí,1426,0,1426,0,sí,espanol
+public.diagnostico,codigo_cie10,public.cie10.codigo,no,11200,0,48,0,sí,espanol
+public.diagnostico,consulta_id,public.consulta.id_consulta,sí,11200,0,8545,0,sí,espanol
+public.resultado_lab,consulta,public.consulta.id_consulta,no,9747,0,3856,0,sí,espanol

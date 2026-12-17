@@ -1,0 +1,13 @@
+{
+  "prueba": "f01-recomendado clinica_es",
+  "origen": "clinica_es",
+  "destino": "f01_clinica_es_sub",
+  "salida": "subconjunto",
+  "ancla": {
+    "tabla": "public.paciente",
+    "filtro": "(hashtext('c1' || id_paciente::text) % 10 = 0) and not (hashtext('control' || id_paciente::text) % 5 = 0)"
+  },
+  "control": "hashtext('control' || id_paciente::text) % 5 = 0",
+  "copiar_enteras": [],
+  "relaciones_csv": "prototipo/flujos/f01-recomendado/resultados/clinica_es/relaciones_aprobadas.csv"
+}

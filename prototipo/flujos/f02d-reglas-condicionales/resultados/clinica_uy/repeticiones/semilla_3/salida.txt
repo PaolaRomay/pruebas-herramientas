@@ -1,0 +1,8 @@
+[f02d-reglas-condicionales · clinica_uy] sintetizar
+{"pacientes": 162, "filas_real": {"paciente": 162, "consulta": 686, "diagnostico": 895, "receta": 379}, "filas_sinteticas": {"paciente": 162, "consulta": 617, "diagnostico": 798, "receta": 382}, "posproceso_columnas_por_tabla": {}, "segundos": {"sintetizar": 100.3, "total": 103.6}}
+[f02d-reglas-condicionales · clinica_uy] corregir_reglas
+{"reglas_aplicadas": 19, "pasadas": 1, "total_antes": 872, "total_despues": 0, "segundos": 1.7}
+[f02d-reglas-condicionales · clinica_uy] validar
+{"veredicto": "entregada", "chequeos": {"integridad": true, "reglas": true, "utilidad": true, "privacidad": true}, "riesgos": {"singling_out": 0.072, "linkability": 0.0, "inference": 0.0}, "utilidad": "13 de 15", "reglas": "0 (real 22)", "calidad": 0.644, "fugas_columnas_con_mas_de_5pct": 0}
+[f02d-reglas-condicionales · clinica_uy] veredicto: entregada
+Attack `univariate` could generate only 26 singling out queries out of the requested 150. This can probably lead to an underestimate of the singling out risk.

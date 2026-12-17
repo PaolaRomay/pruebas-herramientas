@@ -1,0 +1,62 @@
+{
+ "flujo": "f02c-reglas-descubiertas",
+ "base": "clinica_uy",
+ "corridas": [
+  {
+   "semilla": 1,
+   "veredicto": "entregada",
+   "utilidad": 13,
+   "de": 15,
+   "calidad": 0.648,
+   "reglas_violadas": 7,
+   "riesgos": {
+    "singling_out": 0.061,
+    "linkability": 0.0,
+    "inference": 0.021
+   },
+   "no_conservadas": [
+    "Duración media de la receta (días)",
+    "Pacientes por departamento"
+   ]
+  },
+  {
+   "semilla": 2,
+   "veredicto": "entregada",
+   "utilidad": 12,
+   "de": 15,
+   "calidad": 0.637,
+   "reglas_violadas": 9,
+   "riesgos": {
+    "singling_out": 0.007,
+    "linkability": 0.007,
+    "inference": 0.0
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes en el departamento con más pacientes (top 10)",
+    "Recetas por paciente (media)",
+    "Duración media de la receta (días)"
+   ]
+  },
+  {
+   "semilla": 3,
+   "veredicto": "entregada",
+   "utilidad": 13,
+   "de": 15,
+   "calidad": 0.64,
+   "reglas_violadas": 3,
+   "riesgos": {
+    "singling_out": 0.072,
+    "linkability": 0.0,
+    "inference": 0.007
+   },
+   "no_conservadas": [
+    "Duración media de la receta (días)",
+    "Pacientes por departamento"
+   ]
+  }
+ ],
+ "utilidad_media": 12.67,
+ "utilidad_min": 12,
+ "utilidad_max": 13,
+ "entregadas": 3
+}

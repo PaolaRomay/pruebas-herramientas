@@ -1,0 +1,23 @@
+# Experimento: misma salida sintética que f02c (sin volver a entrenar MOSTLY AI), con las reglas de f02c (control: mide el ruido del posproceso y la validación).
+# f02cx vs f02dx aísla el efecto de las reglas condicionales del de la variación entre corridas de la síntesis.
+nombre: f02cx-misma-sintesis
+descripcion: >
+  Reutiliza hasta el paso reglas de f02c-reglas-descubiertas y la salida sintética de f02c-reglas-descubiertas; corrige y valida.
+
+reutiliza:
+  flujo: f02c-reglas-descubiertas
+  pasos: [esquema, relaciones, deteccion, texto_libre, revision, subconjunto, reglas]
+  no_copiar: [manifiesto.json, anonimizar.json, validar.json, sintetizar.json, corregir_reglas.json]
+
+pasos:
+  - paso: sintetizar
+    parametros: {reusar_sintesis: f02c-reglas-descubiertas, reglas_de: f01-recomendado, restricciones: true, posprocesar: false}
+  - paso: corregir_reglas
+    parametros: {activo: true, posprocesar: true, reglas_de: f01-recomendado, pasadas: 3}
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}
+      umbrales:
+        integridad_max: 0
+        utilidad_min: 0.8
+        riesgo_max: 0.5

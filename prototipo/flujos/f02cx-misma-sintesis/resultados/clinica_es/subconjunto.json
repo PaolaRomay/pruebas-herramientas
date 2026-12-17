@@ -1,0 +1,16 @@
+{
+  "base_destino": "f01_clinica_es_sub",
+  "pacientes": 162,
+  "control_en_subconjunto": 0,
+  "filas": {
+    "origen": 37963,
+    "subconjunto": 3499,
+    "porcentaje": 9.22
+  },
+  "tablas_copiadas_enteras": [],
+  "tablas_vacias": [],
+  "fk_recreadas": 4,
+  "relaciones_con_huerfanas_nuevas": 0,
+  "segundos": 1.7,
+  "avisos": []
+}

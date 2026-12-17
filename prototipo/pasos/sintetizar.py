@@ -215,18 +215,29 @@ def ejecutar(ctx, params):
     pacientes = filas_real[ancla]
     entrada = {t: pd.read_parquet(trabajo / "entrada" / f"{t}.parquet") for t in tablas}
     restr, sin_restr = restricciones(ctx, tablas, entrada, params.get("min_filas_por_combinacion", 20)) \
-        if params.get("restricciones") else ([], [])
-    (trabajo / "restricciones.json").write_text(json.dumps(restr))
+        if params.get("restricciones") and not params.get("reusar_sintesis") else ([], [])
+    if not params.get("reusar_sintesis"):
+        (trabajo / "restricciones.json").write_text(json.dumps(restr))
     t1 = time.time()
-    py = comun.RAIZ.parent / ".venv" / "bin" / "python"
-    r = subprocess.run([str(py), str(comun.PROTO / "pasos" / "mostly_sintetizar.py"), str(trabajo),
-                        str(params.get("max_minutos_por_tabla", 5)), str(pacientes)],
-                       capture_output=True, text=True, cwd=comun.RAIZ)
-    if not (trabajo / "mostly.json").exists() or r.returncode != 0:
-        raise RuntimeError("MOSTLY AI: " + (r.stderr or r.stdout)[-1500:])
-    mostly = json.loads((trabajo / "mostly.json").read_text())
+    if params.get("reusar_sintesis"):   # experimento: misma salida sintética que otro flujo, sin volver a entrenar
+        otro = comun.PROTO / "flujos" / params["reusar_sintesis"] / "salidas_grandes" / ctx.base / "sintesis"
+        sint = {t: pd.read_parquet(otro / "sintetico" / f"{t}.parquet") for t in tablas}
+        mostly = dict(json.loads((otro / "mostly.json").read_text()), reusada_de=params["reusar_sintesis"])
+        restr = json.loads((otro / "restricciones.json").read_text()) if (otro / "restricciones.json").exists() else []
+    else:
+        if (trabajo / "mostly.json").exists():
+            (trabajo / "mostly.json").unlink()
+        py = comun.RAIZ.parent / ".venv" / "bin" / "python"
+        semilla = params.get("semilla")
+        r = subprocess.run([str(py), str(comun.PROTO / "pasos" / "mostly_sintetizar.py"), str(trabajo),
+                            str(params.get("max_minutos_por_tabla", 5)), str(pacientes),
+                            "-" if semilla is None else str(semilla)],
+                           capture_output=True, text=True, cwd=comun.RAIZ)
+        if not (trabajo / "mostly.json").exists() or r.returncode != 0:
+            raise RuntimeError("MOSTLY AI: " + (r.stderr or r.stdout)[-1500:])
+        mostly = json.loads((trabajo / "mostly.json").read_text())
+        sint = {t: pd.read_parquet(trabajo / "sintetico" / f"{t}.parquet") for t in tablas}
     t_sint = time.time() - t1
-    sint = {t: pd.read_parquet(trabajo / "sintetico" / f"{t}.parquet") for t in tablas}
     crear_destino(ctx, tablas)
     filas_sint, renumeradas = cargar(ctx, tablas, sint, formatos)
     iniciar(ctx)

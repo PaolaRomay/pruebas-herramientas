@@ -113,3 +113,7 @@ filtro de determinantes casi únicos (antes pasaban «dirección → nacionalida
 - `resultados/r1_<pais>.json`: resumen por alcance (tiempos, cantidades, reglas declaradas encontradas).
 - `resultados/reglas_<pais>_<alcance>.json`: todas las propuestas con origen, cumplimiento y si quedaron verificadas.
 - `resultados/llm_<pais>_<alcance>.json`: respuesta cruda del LLM.
+
+> **Actualización (2026-12-16):** la regla que falta (embarazo 15–45) y la de sexo–diagnóstico completa las encuentra
+> el buscador de reglas condicionales de [f02d](../../../prototipo/flujos/f02d-reglas-condicionales/ficha.md): con él
+> se descubren las 7.

@@ -1,0 +1,244 @@
+[
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.codigo_postal",
+    "dependiente": "public.paciente.comunidad_autonoma",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": false
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.codigo_postal",
+    "dependiente": "public.paciente.provincia",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.localidad",
+    "dependiente": "public.paciente.comunidad_autonoma",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": false
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.localidad",
+    "dependiente": "public.paciente.provincia",
+    "origen": "hyfd+llm",
+    "estricta": false,
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.nacionalidad",
+    "dependiente": "public.paciente.tipo_documento",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": false
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.provincia",
+    "dependiente": "public.paciente.comunidad_autonoma",
+    "origen": "hyfd+llm",
+    "estricta": false,
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": false
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.receta.medicamento",
+    "dependiente": "public.receta.dosis",
+    "origen": "hyfd",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.receta.medicamento",
+    "dependiente": "public.receta.frecuencia",
+    "origen": "hyfd",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.consulta.fecha_hora",
+    "mayor": "public.receta.fecha_fin",
+    "estricta": false,
+    "origen": "hydra+pares",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.consulta.fecha_hora",
+    "mayor": "public.receta.fecha_inicio",
+    "estricta": false,
+    "origen": "hydra+pares",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.paciente.fecha_nacimiento",
+    "mayor": "public.consulta.fecha_hora",
+    "estricta": false,
+    "origen": "llm+pares",
+    "filas_evaluables": 8545,
+    "filas_que_cumplen": 8394,
+    "cumplimiento": 0.9823,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.receta.fecha_inicio",
+    "mayor": "public.consulta.fecha_hora",
+    "estricta": false,
+    "origen": "hydra+pares",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.receta.fecha_inicio",
+    "mayor": "public.receta.fecha_fin",
+    "estricta": false,
+    "origen": "hydra+llm+pares",
+    "filas_evaluables": 4840,
+    "filas_que_cumplen": 4840,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.paciente.sexo",
+      "prefijos": [
+        "F"
+      ]
+    },
+    "entonces": {
+      "columna": "public.paciente.nombre",
+      "valores": [
+        "Piedad",
+        "Angela"
+      ]
+    },
+    "descripcion": "Si el sexo es F, el nombre no puede ser un nombre típicamente masculino (ejemplo de coherencia de género).",
+    "origen": "llm",
+    "filas_evaluables": 1032,
+    "filas_que_cumplen": 9,
+    "cumplimiento": 0.0087,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.paciente.tipo_documento",
+      "prefijos": [
+        "DNI"
+      ]
+    },
+    "entonces": {
+      "columna": "public.paciente.dni_nie",
+      "valores": [
+        "12345678X"
+      ]
+    },
+    "descripcion": "Si el tipo de documento es DNI, el código de identificación debe ser un número.",
+    "origen": "llm",
+    "filas_evaluables": 1789,
+    "filas_que_cumplen": 0,
+    "cumplimiento": 0.0,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": false
+  },
+  {
+    "tipo": "rango_anios",
+    "si": null,
+    "desde": "public.paciente.fecha_nacimiento",
+    "hasta": "public.consulta.fecha_hora",
+    "min": 18,
+    "max": 120,
+    "descripcion": "La edad del paciente al momento de la consulta debe ser coherente con el diagnóstico de diabetes (ejemplo de rango para adultos).",
+    "origen": "llm",
+    "filas_evaluables": 8545,
+    "filas_que_cumplen": 6735,
+    "cumplimiento": 0.7882,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  }
+]

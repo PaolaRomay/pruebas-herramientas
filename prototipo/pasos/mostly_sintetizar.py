@@ -24,6 +24,7 @@ def main():
     import pandas as pd
     from mostlyai.sdk import MostlyAI
     trabajo, max_min, pacientes = Path(sys.argv[1]), float(sys.argv[2]), int(sys.argv[3])
+    semilla = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4] != "-" else None
     tablas = json.loads((trabajo / "tablas.json").read_text())
     local = trabajo / "mostly_local"
     if local.exists():
@@ -49,6 +50,8 @@ def main():
     gconf = {"name": "prototipo-f02", "tables": config}
     if restr.exists() and json.loads(restr.read_text()):
         gconf["constraints"] = json.loads(restr.read_text())   # reglas aprobadas dentro de una tabla (f02c)
+    if semilla is not None:   # repeticiones: misma configuración, distinta semilla (f02c / f02d)
+        gconf["random_state"] = semilla
     g = mostly.train(config=gconf, start=True, wait=True)
     t_ent = time.time() - t0
     metricas = {}
@@ -57,7 +60,8 @@ def main():
         if mm is not None:
             metricas[t.name] = {"accuracy": mm.accuracy.overall, "dcr_share": mm.distances.dcr_share}
     t1 = time.time()
-    sd = mostly.generate(g, size=pacientes, start=True, wait=True)
+    extra = {"config": {"random_state": semilla}} if semilla is not None else {}   # la generación tiene su propia semilla
+    sd = mostly.generate(g, size=pacientes, start=True, wait=True, **extra)
     sint = sd.data()
     t_gen = time.time() - t1
     dest = trabajo / "sintetico"

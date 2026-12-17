@@ -1,0 +1,65 @@
+{
+ "flujo": "f02d-reglas-condicionales",
+ "base": "clinica_es",
+ "corridas": [
+  {
+   "semilla": 1,
+   "veredicto": "rechazada",
+   "utilidad": 11,
+   "de": 15,
+   "calidad": 0.642,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.0,
+    "linkability": 0.0,
+    "inference": 0.063
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes (top 10 CIE-10)",
+    "Diagnósticos más frecuentes en la provincia con más pacientes (top 10)",
+    "Duración media de la receta (días)",
+    "Edad mediana"
+   ]
+  },
+  {
+   "semilla": 2,
+   "veredicto": "entregada",
+   "utilidad": 12,
+   "de": 15,
+   "calidad": 0.645,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.026,
+    "linkability": 0.0,
+    "inference": 0.021
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes (top 10 CIE-10)",
+    "Diagnósticos más frecuentes en la provincia con más pacientes (top 10)",
+    "Duración media de la receta (días)"
+   ]
+  },
+  {
+   "semilla": 3,
+   "veredicto": "entregada",
+   "utilidad": 12,
+   "de": 15,
+   "calidad": 0.642,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.02,
+    "linkability": 0.0,
+    "inference": 0.0
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes (top 10 CIE-10)",
+    "Pacientes por diagnóstico (top 10)",
+    "Duración media de la receta (días)"
+   ]
+  }
+ ],
+ "utilidad_media": 11.67,
+ "utilidad_min": 11,
+ "utilidad_max": 12,
+ "entregadas": 2
+}

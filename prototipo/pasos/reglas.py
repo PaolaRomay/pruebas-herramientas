@@ -8,6 +8,7 @@ Parámetros (en flujo.yaml o al correr con --param reglas.<clave>=<valor>):
   umbral        cumplimiento mínimo en los datos reales para verificar una regla (por defecto 0,95)
   minimo_filas  filas evaluables mínimas (20)
   llm           si se le piden reglas al LLM (true)
+  condicionales si se corre el buscador propio de reglas condicionales aproximadas (false; f02d lo activa)
   aprobar       «verificadas»: la revisión simulada aprueba todas las verificadas (como el paso 4 con el catálogo)
 Salida: reglas_negocio.json (todas, con origen, cumplimiento, verificada, aprobada, en_alcance) y filas en
 sistema.reglas_negocio.
@@ -34,7 +35,10 @@ def ejecutar(ctx, params):
     perf, info_perf = R.perfilar(datos, tipos, rels, fuera, ctx.grandes / "perfilado", umbral=umbral)
     llm, info_llm = ([], {}) if not params.get("llm", True) else R.proponer_llm(
         datos, tipos, rels, fuera, crudo=ctx.ruta("reglas_llm.json"))
-    props = R.juntar(perf + llm)
+    cond = R.condicionales(datos, tipos, rels, fuera, umbral=umbral, minimo=int(params.get("minimo_filas", 20))) \
+        if params.get("condicionales") else []
+    info_perf["condicionales"] = len(cond)
+    props = R.juntar(perf + cond + llm)
     ver = R.verificar(datos, rels, props, umbral=umbral, minimo=int(params.get("minimo_filas", 20)))
     modo = params.get("aprobar", "verificadas")
     for r in ver:

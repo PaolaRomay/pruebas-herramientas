@@ -1,0 +1,447 @@
+[
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "prefijos": [
+        "C50.9",
+        "M81.0",
+        "O80"
+      ]
+    },
+    "entonces": {
+      "columna": "public.paciente.sexo",
+      "valores": [
+        "F"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 299,
+    "filas_que_cumplen": 299,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "prefijos": [
+        "C61"
+      ]
+    },
+    "entonces": {
+      "columna": "public.paciente.sexo",
+      "valores": [
+        "M"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 110,
+    "filas_que_cumplen": 110,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.dosis",
+      "prefijos": [
+        "2 inhalaciones"
+      ]
+    },
+    "entonces": {
+      "columna": "public.receta.frecuencia",
+      "valores": [
+        "cada 6 horas si precisa"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 330,
+    "filas_que_cumplen": 330,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.dosis",
+      "prefijos": [
+        "20 UI"
+      ]
+    },
+    "entonces": {
+      "columna": "public.receta.frecuencia",
+      "valores": [
+        "una vez al día"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 251,
+    "filas_que_cumplen": 251,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.frecuencia",
+      "prefijos": [
+        "cada 12 horas durante 5 días",
+        "cada 8 horas durante 7 días"
+      ]
+    },
+    "entonces": {
+      "columna": "public.receta.dosis",
+      "valores": [
+        "1 cápsula"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 587,
+    "filas_que_cumplen": 587,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.frecuencia",
+      "prefijos": [
+        "cada 6 horas si precisa"
+      ]
+    },
+    "entonces": {
+      "columna": "public.receta.dosis",
+      "valores": [
+        "2 inhalaciones"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 330,
+    "filas_que_cumplen": 330,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.frecuencia",
+      "prefijos": [
+        "cada 8 horas con comida",
+        "cada 8 horas si dolor",
+        "por la mañana",
+        "por la noche"
+      ]
+    },
+    "entonces": {
+      "columna": "public.receta.dosis",
+      "valores": [
+        "1 comprimido"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 1643,
+    "filas_que_cumplen": 1643,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.receta.medicamento",
+      "prefijos": [
+        "Tamoxifeno 20 mg"
+      ]
+    },
+    "entonces": {
+      "columna": "public.paciente.sexo",
+      "valores": [
+        "F"
+      ]
+    },
+    "origen": "condicionales",
+    "filas_evaluables": 89,
+    "filas_que_cumplen": 89,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.codigo_postal",
+    "dependiente": "public.paciente.departamento",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.localidad",
+    "dependiente": "public.paciente.departamento",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.nombre",
+    "dependiente": "public.paciente.sexo",
+    "origen": "hyfd",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 2000,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.receta.medicamento",
+    "dependiente": "public.receta.dosis",
+    "origen": "hyfd",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.receta.medicamento",
+    "dependiente": "public.receta.frecuencia",
+    "origen": "hyfd",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.consulta.fecha_hora",
+    "mayor": "public.receta.fecha_fin",
+    "estricta": false,
+    "origen": "hydra+pares",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.consulta.fecha_hora",
+    "mayor": "public.receta.fecha_inicio",
+    "estricta": false,
+    "origen": "hydra+llm+pares",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.paciente.fecha_nacimiento",
+    "mayor": "public.consulta.fecha_hora",
+    "estricta": false,
+    "origen": "pares",
+    "filas_evaluables": 8481,
+    "filas_que_cumplen": 8246,
+    "cumplimiento": 0.9723,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.receta.fecha_inicio",
+    "mayor": "public.consulta.fecha_hora",
+    "estricta": false,
+    "origen": "hydra+pares",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "orden",
+    "menor": "public.receta.fecha_inicio",
+    "mayor": "public.receta.fecha_fin",
+    "estricta": false,
+    "origen": "hydra+llm+pares",
+    "filas_evaluables": 4993,
+    "filas_que_cumplen": 4993,
+    "cumplimiento": 1.0,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "rango_anios",
+    "si": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "prefijos": [
+        "O80"
+      ]
+    },
+    "desde": "public.paciente.fecha_nacimiento",
+    "hasta": "public.consulta.fecha_hora",
+    "min": 14,
+    "max": 43,
+    "origen": "condicionales",
+    "filas_evaluables": 46,
+    "filas_que_cumplen": 44,
+    "cumplimiento": 0.9565,
+    "verificada": true,
+    "aprobada": true,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.consulta.motivo",
+      "prefijos": [
+        "Chequeo general"
+      ]
+    },
+    "entonces": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "valores": [
+        "Z00.0"
+      ]
+    },
+    "descripcion": "Si el motivo de consulta es 'Chequeo general', el diagnóstico principal debe ser un control de rutina.",
+    "origen": "llm",
+    "filas_evaluables": 576,
+    "filas_que_cumplen": 10,
+    "cumplimiento": 0.0174,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "condicion",
+    "si": {
+      "columna": "public.paciente.sexo",
+      "prefijos": [
+        "M",
+        "F"
+      ]
+    },
+    "entonces": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "valores": [
+        "F32.9"
+      ]
+    },
+    "descripcion": "Los códigos CIE10 de enfermedades mentales (F) deben ser coherentes con el sexo del paciente si fuera necesario (ejemplo de validación de género en diagnósticos específicos).",
+    "origen": "llm",
+    "filas_evaluables": 11056,
+    "filas_que_cumplen": 294,
+    "cumplimiento": 0.0266,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.departamento",
+    "dependiente": "public.paciente.localidad",
+    "descripcion": "La localidad debe pertenecer a un departamento específico.",
+    "origen": "llm",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 758,
+    "cumplimiento": 0.379,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "dependencia",
+    "determinante": "public.paciente.localidad",
+    "dependiente": "public.paciente.codigo_postal",
+    "descripcion": "El código postal debe ser coherente con la localidad.",
+    "origen": "llm",
+    "filas_evaluables": 2000,
+    "filas_que_cumplen": 80,
+    "cumplimiento": 0.04,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  },
+  {
+    "tipo": "rango_anios",
+    "si": {
+      "columna": "public.diagnostico.codigo_cie10",
+      "prefijos": [
+        "P"
+      ]
+    },
+    "desde": "public.paciente.fecha_nacimiento",
+    "hasta": "public.consulta.fecha_hora",
+    "min": 0,
+    "max": 18,
+    "descripcion": "La edad del paciente (calculada desde fecha_nacimiento hasta la fecha_hora de la consulta) debe ser coherente con el diagnóstico de pediatría si el código CIE10 corresponde a menores.",
+    "origen": "llm",
+    "filas_evaluables": 0,
+    "filas_que_cumplen": 0,
+    "cumplimiento": null,
+    "verificada": false,
+    "aprobada": false,
+    "aprobada_por": "revisión simulada (verificadas)",
+    "en_alcance": true
+  }
+]

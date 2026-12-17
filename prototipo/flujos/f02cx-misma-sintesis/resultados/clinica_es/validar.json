@@ -1,0 +1,233 @@
+{
+  "filas_real": {
+    "paciente": 162,
+    "consulta": 750,
+    "diagnostico": 957,
+    "receta": 437
+  },
+  "filas_salida": {
+    "paciente": 162,
+    "consulta": 806,
+    "diagnostico": 1018,
+    "receta": 504
+  },
+  "integridad": {
+    "paciente: PK repetidas": 0,
+    "consulta: PK repetidas": 0,
+    "consulta.paciente_id sin padre": 0,
+    "diagnostico: PK repetidas": 0,
+    "diagnostico.consulta_id sin padre": 0,
+    "receta: PK repetidas": 0,
+    "receta.id_consulta sin padre": 0
+  },
+  "reglas_real": {
+    "receta: fin >= inicio": 0,
+    "consulta después del nacimiento": 18,
+    "receta desde su consulta": 0,
+    "diagnóstico de mujer en hombre o al revés": 0,
+    "embarazo fuera de 15–45 años": 0,
+    "localidad fuera de su provincia": 0,
+    "código postal que no corresponde a la provincia": 0
+  },
+  "reglas_salida": {
+    "receta: fin >= inicio": 0,
+    "consulta después del nacimiento": 0,
+    "receta desde su consulta": 0,
+    "diagnóstico de mujer en hombre o al revés": 23,
+    "embarazo fuera de 15–45 años": 0,
+    "localidad fuera de su provincia": 0,
+    "código postal que no corresponde a la provincia": 0
+  },
+  "calidad": {
+    "puntaje": 0.641,
+    "propiedades": {
+      "Column Shapes": 0.717,
+      "Column Pair Trends": 0.349,
+      "Cardinality": 0.953,
+      "Intertable Trends": 0.545
+    }
+  },
+  "privacidad": {
+    "n_ataques": 150,
+    "filas_original": 162,
+    "filas_candidata": 162,
+    "filas_control": 410,
+    "singling_out": {
+      "riesgo": 0.038,
+      "ic95": [
+        0.0,
+        0.099
+      ],
+      "tasa_ataque": 0.097,
+      "tasa_azar": 0.012,
+      "tasa_control": 0.062,
+      "concluyente": true
+    },
+    "linkability": {
+      "riesgo": 0.0,
+      "ic95": [
+        0.0,
+        0.018
+      ],
+      "tasa_ataque": 0.012,
+      "tasa_azar": 0.012,
+      "tasa_control": 0.012,
+      "concluyente": false
+    },
+    "inference": {
+      "riesgo": 0.05,
+      "ic95": [
+        0.0,
+        0.125
+      ],
+      "tasa_ataque": 0.136,
+      "tasa_azar": 0.103,
+      "tasa_control": 0.09,
+      "concluyente": true
+    },
+    "dcr": {
+      "copias_exactas_pct": 0.0,
+      "mediana_candidata": 0.192,
+      "mediana_control": 0.212,
+      "pct_candidata_mas_cerca_que_p5_control": 6.2
+    }
+  },
+  "riesgo_arx": {
+    "real": {
+      "fraccion_unicos": 0.975,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 0.988,
+      "k2_suprimidos": 8,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 4,
+        "region": 1,
+        "prestador": 0,
+        "nacionalidad": 0,
+        "estado_civil": 1
+      }
+    },
+    "salida": {
+      "fraccion_unicos": 1.0,
+      "riesgo_maximo": 1.0,
+      "riesgo_promedio": 1.0,
+      "k2_suprimidos": 6,
+      "k2_niveles": {
+        "sexo": 0,
+        "edad": 3,
+        "region": 1,
+        "prestador": 1,
+        "nacionalidad": 0,
+        "estado_civil": 0
+      }
+    }
+  },
+  "utilidad": {
+    "por_consulta": {
+      "Diagnósticos más frecuentes (top 10 CIE-10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 5,
+        "se_conserva": true
+      },
+      "Diagnósticos más frecuentes en la provincia con más pacientes (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 6,
+        "se_conserva": true
+      },
+      "Pacientes por diagnóstico (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 7,
+        "se_conserva": true
+      },
+      "Medicamentos más recetados (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 7,
+        "se_conserva": true
+      },
+      "Consultas por centro (top 10)": {
+        "tipo": "ranking",
+        "coinciden_del_top10": 8,
+        "se_conserva": true
+      },
+      "Consultas por paciente (media)": {
+        "tipo": "escalar",
+        "real": 4.63,
+        "candidata": 4.975,
+        "error_relativo": 0.075,
+        "se_conserva": true
+      },
+      "Recetas por paciente (media)": {
+        "tipo": "escalar",
+        "real": 2.698,
+        "candidata": 3.111,
+        "error_relativo": 0.153,
+        "se_conserva": true
+      },
+      "Diagnósticos por consulta (media)": {
+        "tipo": "escalar",
+        "real": 1.276,
+        "candidata": 1.263,
+        "error_relativo": 0.01,
+        "se_conserva": true
+      },
+      "Duración media de la receta (días)": {
+        "tipo": "escalar",
+        "real": 69.588,
+        "candidata": 134.353,
+        "error_relativo": 0.931,
+        "se_conserva": false
+      },
+      "Edad mediana": {
+        "tipo": "escalar",
+        "real": 36.775,
+        "candidata": 37.175,
+        "error_relativo": 0.011,
+        "se_conserva": true
+      },
+      "Pacientes por provincia": {
+        "tipo": "distribucion",
+        "variacion_total": 0.13,
+        "se_conserva": true
+      },
+      "Pacientes por sexo": {
+        "tipo": "distribucion",
+        "variacion_total": 0.031,
+        "se_conserva": true
+      },
+      "Pacientes por prestador": {
+        "tipo": "distribucion",
+        "variacion_total": 0.056,
+        "se_conserva": true
+      },
+      "Motivos de consulta": {
+        "tipo": "distribucion",
+        "variacion_total": 0.082,
+        "se_conserva": true
+      },
+      "Consultas por mes del año": {
+        "tipo": "distribucion",
+        "variacion_total": 0.084,
+        "se_conserva": true
+      }
+    },
+    "se_conservan": 14,
+    "de": 15
+  },
+  "fugas": [
+    {
+      "aviso": "no hay copia de verificación: la salida no viene de enmascarar el subconjunto fila a fila"
+    }
+  ],
+  "limpieza": {
+    "esquemas_auxiliares_que_quedan": "ninguno"
+  },
+  "avisos": [],
+  "chequeos": {
+    "integridad": true,
+    "reglas": false,
+    "utilidad": true,
+    "privacidad": true
+  },
+  "veredicto": "rechazada",
+  "segundos": 8.6
+}

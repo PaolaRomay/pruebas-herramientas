@@ -1,0 +1,26 @@
+tabla,columna,entidad,clase,regla,propagada_desde,distintos
+public.consulta,fecha_hora,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,745
+public.consulta,id_consulta,,sintético (sin posproceso): id,,public.diagnostico.consulta_id,
+public.consulta,motivo,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,20
+public.consulta,paciente_id,ID_PERSONA,sintético (sin posproceso): id,,,162
+public.diagnostico,codigo_cie10,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,48
+public.diagnostico,consulta_id,PHONE_NUMBER,sintético (sin posproceso): id,,,750
+public.paciente,cod_prestador,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,7
+public.paciente,codigo_postal,LOCATION,código postal a 2 dígitos,"masc_es.cp(""codigo_postal"")",,161
+public.paciente,dni_nie,DOCUMENTO_IDENTIDAD,documento,"masc_es.dni_nie(""dni_nie"")",,162
+public.paciente,estado_civil,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,5
+public.paciente,fecha_nacimiento,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,162
+public.paciente,id_paciente,ID_PERSONA,sintético (sin posproceso): id,,,162
+public.paciente,localidad,LOCATION,generalizada a provincia,"masc_es.igual(""provincia"")",,42
+public.paciente,nacionalidad,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,6
+public.paciente,nombre,PERSON,nombre,"masc_es.nombres('es', ""nombre"")",,153
+public.paciente,primer_apellido,PERSON,nombre,"masc_es.nombres('es', ""primer_apellido"")",,154
+public.paciente,provincia,LOCATION,"sintético (sin posproceso): queda (ubicación gruesa: 15 valores, 10 filas por valor)",,,15
+public.paciente,sexo,DEMOGRAFICO,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,2
+public.receta,dosis,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,4
+public.receta,fecha_fin,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,378
+public.receta,fecha_inicio,DATE_TIME,sintético (sin posproceso): fecha por paciente,,,371
+public.receta,frecuencia,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,10
+public.receta,id_consulta,,sintético (sin posproceso): id,,public.diagnostico.consulta_id,
+public.receta,id_receta,PHONE_NUMBER,sintético (sin posproceso): id,,,437
+public.receta,medicamento,SALUD,sintético (sin posproceso): queda (dato que se necesita para la utilidad),,,24

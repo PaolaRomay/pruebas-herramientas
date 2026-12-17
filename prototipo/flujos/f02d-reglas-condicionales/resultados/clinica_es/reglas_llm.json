@@ -1,0 +1,9 @@
+{"reglas": [
+  {"tipo": "orden", "descripcion": "La fecha de inicio de una receta no puede ser posterior a la fecha de fin de la misma.", "menor": "public.receta.fecha_inicio", "mayor": "public.receta.fecha_fin"},
+  {"tipo": "orden", "descripcion": "La fecha de la consulta no puede ser anterior a la fecha de nacimiento del paciente.", "menor": "public.paciente.fecha_nacimiento", "mayor": "public.consulta.fecha_hora"},
+  {"tipo": "dependencia", "descripcion": "La localidad debe pertenecer a la provincia correspondiente.", "determinante": "public.paciente.localidad", "dependiente": "public.paciente.provincia"},
+  {"tipo": "dependencia", "descripcion": "La provincia debe pertenecer a la comunidad autónoma correspondiente.", "determinante": "public.paciente.provincia", "dependiente": "public.paciente.comunidad_autonoma"},
+  {"tipo": "condicion", "descripcion": "Si el tipo de documento es DNI, el código de identificación debe ser un número.", "si_columna": "public.paciente.tipo_documento", "si_prefijos": ["DNI"], "entonces_columna": "public.paciente.dni_nie", "entonces_valores": ["12345678X"]},
+  {"tipo": "condicion", "descripcion": "Si el sexo es F, el nombre no puede ser un nombre típicamente masculino (ejemplo de coherencia de género).", "si_columna": "public.paciente.sexo", "si_prefijos": ["F"], "entonces_columna": "public.paciente.nombre", "entonces_valores": ["Piedad", "Angela"]},
+  {"tipo": "rango_anios", "descripcion": "La edad del paciente al momento de la consulta debe ser coherente con el diagnóstico de diabetes (ejemplo de rango para adultos).", "desde": "public.paciente.fecha_nacimiento", "hasta": "public.consulta.fecha_hora", "min": 18, "max": 120}
+]}

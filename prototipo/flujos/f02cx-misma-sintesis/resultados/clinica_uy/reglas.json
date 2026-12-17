@@ -1,0 +1,34 @@
+{
+  "umbral": 0.95,
+  "propuestas": 15,
+  "verificadas": 10,
+  "aprobadas": 10,
+  "aprobadas_en_alcance": 10,
+  "por_tipo": {
+    "orden": 5,
+    "dependencia": 5,
+    "condicion": 0,
+    "rango_anios": 0
+  },
+  "perfilado": {
+    "segundos": {
+      "hyfd": 2.3,
+      "hydra": 2.6,
+      "pares": 0.0
+    },
+    "resultados_crudos": {
+      "hyfd": 8,
+      "hydra": 55,
+      "pares": 6
+    },
+    "vistas_categoricas": 4,
+    "vistas_ordenables": 4
+  },
+  "llm": {
+    "segundos": 52.9,
+    "propuestas_crudas": 7,
+    "invalidas": 0,
+    "eran_relaciones": 0
+  },
+  "segundos": 58.6
+}

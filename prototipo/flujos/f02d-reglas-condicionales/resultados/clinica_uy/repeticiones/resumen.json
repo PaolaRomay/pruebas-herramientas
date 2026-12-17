@@ -1,0 +1,62 @@
+{
+ "flujo": "f02d-reglas-condicionales",
+ "base": "clinica_uy",
+ "corridas": [
+  {
+   "semilla": 1,
+   "veredicto": "entregada",
+   "utilidad": 12,
+   "de": 15,
+   "calidad": 0.641,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.063,
+    "linkability": 0.0,
+    "inference": 0.0
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes en el departamento con más pacientes (top 10)",
+    "Duración media de la receta (días)",
+    "Pacientes por departamento"
+   ]
+  },
+  {
+   "semilla": 2,
+   "veredicto": "entregada",
+   "utilidad": 13,
+   "de": 15,
+   "calidad": 0.644,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.066,
+    "linkability": 0.0,
+    "inference": 0.0
+   },
+   "no_conservadas": [
+    "Diagnósticos más frecuentes en el departamento con más pacientes (top 10)",
+    "Duración media de la receta (días)"
+   ]
+  },
+  {
+   "semilla": 3,
+   "veredicto": "entregada",
+   "utilidad": 13,
+   "de": 15,
+   "calidad": 0.644,
+   "reglas_violadas": 0,
+   "riesgos": {
+    "singling_out": 0.072,
+    "linkability": 0.0,
+    "inference": 0.0
+   },
+   "no_conservadas": [
+    "Duración media de la receta (días)",
+    "Pacientes por departamento"
+   ]
+  }
+ ],
+ "utilidad_media": 12.67,
+ "utilidad_min": 12,
+ "utilidad_max": 13,
+ "entregadas": 3
+}
