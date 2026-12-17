@@ -1,0 +1,12 @@
+{"reglas": [
+  {"tipo": "dependencia", "descripcion": "La localidad de un centro debe coincidir con la provincia correspondiente.", "determinante": "public.centro.localidad", "dependiente": "public.centro.provincia"},
+  {"tipo": "dependencia", "descripcion": "El tipo de prestador debe ser coherente con su nombre.", "determinante": "public.prestador.nombre", "dependiente": "public.prestador.tipo"},
+  {"tipo": "dependencia", "descripcion": "El código de prestador del paciente debe existir en la tabla de prestadores.", "determinante": "public.paciente.cod_prestador", "dependiente": "public.prestador.cod_prestador"},
+  {"tipo": "orden", "descripcion": "La fecha de inicio de una receta no puede ser posterior a la fecha de fin.", "menor": "public.receta.fecha_inicio", "mayor": "public.receta.fecha_fin"},
+  {"tipo": "orden", "descripcion": "La fecha de la consulta debe ser anterior o igual a la fecha del resultado de laboratorio.", "menor": "public.consulta.fecha_hora", "mayor": "public.resultado_lab.fecha"},
+  {"tipo": "orden", "descripcion": "La fecha de la consulta debe ser anterior o igual a la fecha de inicio de la receta.", "menor": "public.consulta.fecha_hora", "mayor": "public.receta.fecha_inicio"},
+  {"tipo": "rango_anios", "descripcion": "La edad del paciente (calculada desde fecha_nacimiento) debe ser coherente con el diagnóstico de diabetes tipo 1 (generalmente niños/jóvenes).", "desde": "public.paciente.fecha_nacimiento", "hasta": "public.consulta.fecha_hora", "min": 0, "max": 25},
+  {"tipo": "condicion", "descripcion": "Si el sexo del paciente es F, el diagnóstico no puede ser de patologías exclusivamente masculinas (ejemplo hipotético de códigos CIE10).", "si_columna": "public.paciente.sexo", "si_prefijos": ["F"], "entonces_columna": "public.diagnostico.codigo_cie10", "entonces_prohibidos": ["C61"]},
+  {"tipo": "condicion", "descripcion": "Si el tipo de documento es DNI, el código debe tener formato de DNI.", "si_columna": "public.paciente.tipo_documento", "si_prefijos": ["DNI"], "entonces_columna": "public.paciente.dni_nie", "entonces_valores": ["38388792K", "50667685L"]},
+  {"tipo": "condicion", "descripcion": "Si el paciente es de la comunidad de Madrid, su localidad debe ser coherente con las provincias de España.", "si_columna": "public.paciente.comunidad_autonoma", "si_prefijos": ["Madrid"], "entonces_columna": "public.paciente.provincia", "entonces_valores": ["Madrid"]}
+]}

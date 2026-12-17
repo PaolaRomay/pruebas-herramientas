@@ -1,0 +1,29 @@
+# f02c · f02 con reglas de negocio DESCUBIERTAS (no escritas a mano): proponer (perfilado + LLM) → verificar contra
+# los datos reales → aprobar (simulado: las verificadas) → guardarlas en la base «sistema». Las de una tabla van como
+# restricciones de MOSTLY AI; el resto las hace cumplir el corrector genérico, que es un paso fijo y activable.
+# Los umbrales se pueden cambiar al correr: --param reglas.umbral=0.9 · --param validar.umbrales.utilidad_min=...
+nombre: f02c-reglas-descubiertas
+descripcion: >
+  Igual que f01 hasta el subconjunto; reglas de negocio descubiertas y verificadas sobre la base de origen; MOSTLY AI
+  sintetiza con las restricciones de una tabla; el corrector genérico aplica las demás; después el posproceso de
+  identidad (funciones del país) y la validación con bloqueo.
+
+reutiliza:
+  flujo: f01-recomendado
+  pasos: [esquema, relaciones, deteccion, texto_libre, revision, subconjunto]
+  no_copiar: [manifiesto.json, anonimizar.json, reglas.csv, validar.json]
+
+pasos:
+  - paso: reglas
+    parametros: {umbral: 0.95, minimo_filas: 20, llm: true, aprobar: verificadas}
+  - paso: sintetizar
+    parametros: {max_minutos_por_tabla: 5, reglas_de: f01-recomendado, restricciones: true, posprocesar: false}
+  - paso: corregir_reglas
+    parametros: {activo: true, posprocesar: true, reglas_de: f01-recomendado, pasadas: 3}
+  - paso: validar
+    parametros:
+      n_ataques: {clinica: 150, mimic: 200, synthea: 200}
+      umbrales:
+        integridad_max: 0
+        utilidad_min: 0.8
+        riesgo_max: 0.5

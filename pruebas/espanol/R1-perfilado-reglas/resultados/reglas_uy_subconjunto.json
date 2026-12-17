@@ -1,0 +1,225 @@
+[
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.sexo",
+   "prefijos": [
+    "F"
+   ]
+  },
+  "entonces": {
+   "columna": "public.diagnostico.codigo_cie10",
+   "prohibidos": [
+    "R10.4"
+   ]
+  },
+  "descripcion": "Si el sexo del paciente es F, el código CIE10 no puede ser el de tumor maligno de próstata.",
+  "origen": "llm",
+  "filas_evaluables": 627,
+  "filas_que_cumplen": 599,
+  "cumplimiento": 0.9553,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.centro.localidad",
+  "dependiente": "public.centro.departamento",
+  "origen": "hyfd",
+  "filas_evaluables": 27,
+  "filas_que_cumplen": 27,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.localidad",
+  "dependiente": "public.paciente.departamento",
+  "origen": "hyfd",
+  "filas_evaluables": 162,
+  "filas_que_cumplen": 162,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.nombre",
+  "dependiente": "public.paciente.sexo",
+  "origen": "hyfd",
+  "filas_evaluables": 162,
+  "filas_que_cumplen": 162,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.dosis",
+  "origen": "hyfd",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.frecuencia",
+  "origen": "hyfd",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 729,
+  "filas_que_cumplen": 729,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 729,
+  "filas_que_cumplen": 729,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.codigo_prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 729,
+  "filas_que_cumplen": 729,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 729,
+  "filas_que_cumplen": 729,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_inicio",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.resultado_lab.fecha",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 729,
+  "filas_que_cumplen": 729,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.paciente.fecha_nacimiento",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "llm+pares",
+  "filas_evaluables": 686,
+  "filas_que_cumplen": 664,
+  "cumplimiento": 0.9679,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 379,
+  "filas_que_cumplen": 379,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.nacionalidad",
+   "prefijos": [
+    "cubana"
+   ]
+  },
+  "entonces": {
+   "columna": "public.paciente.estado_civil",
+   "prohibidos": [
+    "unión libre"
+   ]
+  },
+  "descripcion": "Si el paciente es de nacionalidad cubana, su estado civil no puede ser 'unión libre' (basado en coherencia de datos de ejemplo).",
+  "origen": "llm",
+  "filas_evaluables": 1,
+  "filas_que_cumplen": 0,
+  "cumplimiento": 0.0,
+  "verificada": false
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.centro.departamento",
+  "dependiente": "public.centro.localidad",
+  "descripcion": "La localidad de un centro debe pertenecer a su departamento correspondiente.",
+  "origen": "llm",
+  "filas_evaluables": 27,
+  "filas_que_cumplen": 23,
+  "cumplimiento": 0.8519,
+  "verificada": false
+ },
+ {
+  "tipo": "rango_anios",
+  "si": null,
+  "desde": "public.paciente.fecha_nacimiento",
+  "hasta": "public.consulta.fecha_hora",
+  "min": 15,
+  "max": 50,
+  "descripcion": "La edad del paciente al momento de la consulta debe ser coherente con el diagnóstico de embarazo (ej. entre 15 y 50 años).",
+  "origen": "llm",
+  "filas_evaluables": 686,
+  "filas_que_cumplen": 276,
+  "cumplimiento": 0.4023,
+  "verificada": false
+ }
+]

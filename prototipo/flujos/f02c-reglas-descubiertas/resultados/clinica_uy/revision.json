@@ -1,0 +1,25 @@
+{
+  "modo": "aceptar_todo",
+  "columnas_aprobadas": 46,
+  "relaciones_aprobadas": 10,
+  "medicion_contra_la_verdad": {
+    "columnas": {
+      "sensibles_en_la_verdad": 42,
+      "evaluables": 67,
+      "aprobadas_evaluables": 46,
+      "verdaderos_positivos": 41,
+      "precision": 0.891,
+      "exhaustividad": 0.976,
+      "f1": 0.932,
+      "sensibles_no_aprobadas": [
+        "public.paciente.cod_prestador"
+      ]
+    },
+    "relaciones": {
+      "no_declaradas_en_la_verdad": 6,
+      "encontradas": 6,
+      "propuestas_fuera_de_la_verdad": 0,
+      "no_encontradas": []
+    }
+  }
+}

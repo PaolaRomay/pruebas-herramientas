@@ -63,6 +63,8 @@ cambie solo lo que se quiere comparar.
 | [f01-recomendado](flujos/f01-recomendado/ficha.md) | Metanome → LLM + Presidio + GLiNER2 → revisión → subconjunto → PostgreSQL Anonymizer → E3 + F1 | Hecho |
 | [f02-sintesis](flujos/f02-sintesis/ficha.md) | f01 sintetizando con MOSTLY AI (+ funciones del país) en lugar de anonimizar | Hecho |
 | [f02b-sintesis-corregida](flujos/f02b-sintesis-corregida/ficha.md) | f02 + corrección por las reglas de negocio declaradas | Hecho |
+| [f02c-reglas-descubiertas](flujos/f02c-reglas-descubiertas/ficha.md) | f02 con reglas descubiertas (perfilado + LLM → verificar → aprobar), restricciones de MOSTLY AI y corrector genérico | Hecho |
+| f02d | f02c + buscador de reglas condicionales aproximadas | Pendiente |
 | f03 | Solo Presidio en la detección | Pendiente |
 | f04 | Anonimizar antes de extraer | Pendiente |
 | [f05-arx](flujos/f05-arx/ficha.md) | f01 + ARX generaliza los cuasi-identificadores (k = 5) antes de validar | Hecho |

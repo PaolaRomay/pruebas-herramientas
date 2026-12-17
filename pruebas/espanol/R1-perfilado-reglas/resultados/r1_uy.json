@@ -1,0 +1,276 @@
+{
+ "completa": {
+  "db": "clinica_uy",
+  "alcance": "completa",
+  "umbral": 0.95,
+  "filas_por_tabla": {
+   "public.centro": 30,
+   "public.cie10": 48,
+   "public.consulta": 8481,
+   "public.contacto_emergencia": 1403,
+   "public.diagnostico": 11056,
+   "public.paciente": 2000,
+   "public.prestador": 10,
+   "public.profesional": 120,
+   "public.receta": 4993,
+   "public.resultado_lab": 9545
+  },
+  "perfilado": {
+   "segundos": {
+    "hyfd": 4.7,
+    "hydra": 3.7,
+    "pares": 0.0
+   },
+   "resultados_crudos": {
+    "hyfd": 37,
+    "hydra": 21,
+    "pares": 7
+   },
+   "vistas_categoricas": 7,
+   "vistas_ordenables": 5
+  },
+  "llm": {
+   "segundos": 67.1,
+   "propuestas_crudas": 10,
+   "invalidas": 0,
+   "eran_relaciones": 1
+  },
+  "verificacion_segundos": 0.2,
+  "propuestas": 22,
+  "verificadas": 17,
+  "verificadas_de_la_verdad": 6,
+  "verificadas_fuera_de_la_verdad": 11,
+  "por_origen": {
+   "hyfd": {
+    "propuestas": 10,
+    "verificadas": 10
+   },
+   "hydra": {
+    "propuestas": 5,
+    "verificadas": 5
+   },
+   "pares": {
+    "propuestas": 6,
+    "verificadas": 6
+   },
+   "llm": {
+    "propuestas": 9,
+    "verificadas": 4
+   }
+  },
+  "reglas_declaradas": [
+   {
+    "regla": "receta: fin >= inicio",
+    "propuesta_por": [
+     "hydra",
+     "llm",
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.receta.fecha_inicio <= public.receta.fecha_fin"
+    ]
+   },
+   {
+    "regla": "consulta después del nacimiento",
+    "propuesta_por": [
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 0.9723,
+    "formas": [
+     "public.paciente.fecha_nacimiento <= public.consulta.fecha_hora"
+    ]
+   },
+   {
+    "regla": "receta desde su consulta",
+    "propuesta_por": [
+     "hydra",
+     "llm",
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.consulta.fecha_hora <= public.receta.fecha_inicio"
+    ]
+   },
+   {
+    "regla": "diagnóstico de mujer en hombre o al revés",
+    "propuesta_por": [
+     "llm"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "si public.paciente.sexo empieza con ['M'] entonces public.diagnostico.codigo_cie10 no empieza con ['Z34']"
+    ]
+   },
+   {
+    "regla": "embarazo entre 15 y 45 años",
+    "propuesta_por": [],
+    "verificada": false,
+    "cumplimiento": null,
+    "formas": []
+   },
+   {
+    "regla": "localidad dentro de su departamento",
+    "propuesta_por": [
+     "hyfd"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.paciente.localidad -> public.paciente.departamento"
+    ]
+   },
+   {
+    "regla": "código postal de su departamento",
+    "propuesta_por": [
+     "hyfd"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.paciente.codigo_postal -> public.paciente.departamento"
+    ]
+   }
+  ]
+ },
+ "subconjunto": {
+  "db": "f01_clinica_uy_sub",
+  "alcance": "subconjunto",
+  "umbral": 0.95,
+  "filas_por_tabla": {
+   "public.centro": 27,
+   "public.cie10": 48,
+   "public.consulta": 686,
+   "public.contacto_emergencia": 111,
+   "public.diagnostico": 895,
+   "public.paciente": 162,
+   "public.prestador": 10,
+   "public.profesional": 120,
+   "public.receta": 379,
+   "public.resultado_lab": 729
+  },
+  "perfilado": {
+   "segundos": {
+    "hyfd": 4.4,
+    "hydra": 3.0,
+    "pares": 0.0
+   },
+   "resultados_crudos": {
+    "hyfd": 65,
+    "hydra": 29,
+    "pares": 7
+   },
+   "vistas_categoricas": 7,
+   "vistas_ordenables": 5
+  },
+  "llm": {
+   "segundos": 53.9,
+   "propuestas_crudas": 8,
+   "invalidas": 0,
+   "eran_relaciones": 1
+  },
+  "verificacion_segundos": 0.1,
+  "propuestas": 19,
+  "verificadas": 16,
+  "verificadas_de_la_verdad": 5,
+  "verificadas_fuera_de_la_verdad": 11,
+  "por_origen": {
+   "hyfd": {
+    "propuestas": 9,
+    "verificadas": 9
+   },
+   "hydra": {
+    "propuestas": 5,
+    "verificadas": 5
+   },
+   "pares": {
+    "propuestas": 6,
+    "verificadas": 6
+   },
+   "llm": {
+    "propuestas": 7,
+    "verificadas": 4
+   }
+  },
+  "reglas_declaradas": [
+   {
+    "regla": "receta: fin >= inicio",
+    "propuesta_por": [
+     "hydra",
+     "llm",
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.receta.fecha_inicio <= public.receta.fecha_fin"
+    ]
+   },
+   {
+    "regla": "consulta después del nacimiento",
+    "propuesta_por": [
+     "llm",
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 0.9679,
+    "formas": [
+     "public.paciente.fecha_nacimiento <= public.consulta.fecha_hora"
+    ]
+   },
+   {
+    "regla": "receta desde su consulta",
+    "propuesta_por": [
+     "hydra",
+     "pares"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.consulta.fecha_hora <= public.receta.fecha_inicio"
+    ]
+   },
+   {
+    "regla": "diagnóstico de mujer en hombre o al revés",
+    "propuesta_por": [
+     "llm"
+    ],
+    "verificada": true,
+    "cumplimiento": 0.9553,
+    "formas": [
+     "si public.paciente.sexo empieza con ['F'] entonces public.diagnostico.codigo_cie10 no empieza con ['R10.4']"
+    ]
+   },
+   {
+    "regla": "embarazo entre 15 y 45 años",
+    "propuesta_por": [],
+    "verificada": false,
+    "cumplimiento": null,
+    "formas": []
+   },
+   {
+    "regla": "localidad dentro de su departamento",
+    "propuesta_por": [
+     "hyfd"
+    ],
+    "verificada": true,
+    "cumplimiento": 1.0,
+    "formas": [
+     "public.paciente.localidad -> public.paciente.departamento"
+    ]
+   },
+   {
+    "regla": "código postal de su departamento",
+    "propuesta_por": [],
+    "verificada": false,
+    "cumplimiento": null,
+    "formas": []
+   }
+  ]
+ }
+}

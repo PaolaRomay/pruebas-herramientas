@@ -1,0 +1,3 @@
+tabla,columna,muestras,con_datos_personales,fraccion,tipos,marcada
+public.cie10,descripcion,48,0,0.0,,False
+public.consulta,observaciones,50,31,0.62,CORREO:8 DIRECCION:2 DOCUMENTO:8 ID:8 PERSONA:26 TELEFONO:8,True

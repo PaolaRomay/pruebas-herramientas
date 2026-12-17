@@ -88,3 +88,41 @@ class Contexto:
 
     def ruta(self, *partes):
         return self.dir.joinpath(*partes)
+
+
+# ------------------------------------------------------------------ base «sistema»: configuración y reglas
+
+SISTEMA = "sistema"
+ESQUEMA_SISTEMA = """
+create table if not exists configuracion (
+    id serial primary key, fecha timestamptz default now(), flujo text, base text, paso text,
+    parametros jsonb, cambiados_al_correr jsonb);
+create table if not exists reglas_negocio (
+    id serial primary key, fecha timestamptz default now(), flujo text, base text, regla jsonb, tipo text,
+    descripcion text, origen text, filas_evaluables int, cumplimiento numeric, umbral numeric, verificada bool,
+    aprobada bool, aprobada_por text, en_alcance bool, activa bool default true);
+"""
+
+
+def sistema():
+    """Conexión a la base «sistema» (pagila-db), que guarda la configuración de cada corrida y las reglas de negocio.
+    Se crea si no existe."""
+    c = conectar("postgres")
+    cur = c.cursor()
+    cur.execute("select 1 from pg_database where datname = %s", (SISTEMA,))
+    if not cur.fetchone():
+        cur.execute(f"create database {SISTEMA}")
+    c.close()
+    con = conectar(SISTEMA)
+    con.cursor().execute(ESQUEMA_SISTEMA)
+    return con
+
+
+def guardar_configuracion(flujo, base, paso, params, cambiados):
+    con = sistema()
+    try:
+        con.cursor().execute("insert into configuracion (flujo, base, paso, parametros, cambiados_al_correr) "
+                             "values (%s, %s, %s, %s, %s)",
+                             (flujo, base, paso, json.dumps(params, default=str), json.dumps(cambiados, default=str)))
+    finally:
+        con.close()

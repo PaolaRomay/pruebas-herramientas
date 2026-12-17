@@ -51,7 +51,15 @@ def main():
     ap.add_argument("--base", required=True)
     ap.add_argument("--desde")
     ap.add_argument("--hasta")
+    ap.add_argument("--param", action="append", default=[], metavar="PASO.CLAVE=VALOR",
+                    help="cambia un parámetro de un paso al correr (se puede repetir); queda en el manifiesto y en "
+                         "la base «sistema»")
     a = ap.parse_args()
+    cambios = {}
+    for x in a.param:
+        k, v = x.split("=", 1)
+        paso, clave = k.split(".", 1)
+        cambios.setdefault(paso, {})[clave] = yaml.safe_load(v)
     texto = (PROTO / "flujos" / a.flujo / "flujo.yaml").read_text(encoding="utf-8")
     flujo = yaml.safe_load(texto)
     perfil = yaml.safe_load((PROTO / "bases.yaml").read_text(encoding="utf-8"))[a.base]
@@ -87,10 +95,14 @@ def main():
     nombres = [p["paso"] for p in flujo["pasos"]]
     if reu:
         man["reutiliza"] = reu
+    if cambios:
+        man["parametros_en_ejecucion"] = cambios
     i0 = nombres.index(a.desde) if a.desde else 0
     i1 = nombres.index(a.hasta) + 1 if a.hasta else len(nombres)
     for p in flujo["pasos"][i0:i1]:
-        nombre, params = p["paso"], p.get("parametros", {}) or {}
+        nombre, params = p["paso"], dict(p.get("parametros", {}) or {})
+        params.update(cambios.get(nombre, {}))
+        comun.guardar_configuracion(a.flujo, a.base, nombre, params, cambios.get(nombre, {}))
         print(f"[{a.flujo} · {a.base}] {nombre}", flush=True)
         t0 = time.time()
         try:

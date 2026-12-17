@@ -149,6 +149,59 @@ def posprocesar(ctx, tablas, reglas_de):
     return {t: len(s) for t, s in aplicar.items()}
 
 
+def restricciones(ctx, tablas, datos=None, min_por_combinacion=20):
+    """Reglas aprobadas (paso «reglas») que MOSTLY AI puede respetar al generar: dentro de una tabla, orden →
+    Inequality, dependencias → FixedCombinations (una por grupo de columnas unidas, solo si cada combinación tiene en
+    promedio `min_por_combinacion` filas: si no, MOSTLY AI las reemplaza todas por _RARE_). Cada columna en una sola
+    restricción (lo exige el SDK); el resto queda para el corrector."""
+    ruta = ctx.ruta("reglas_negocio.json")
+    if not ruta.exists():
+        return [], []
+    nombre = {f"{e}.{t}": t for t, (e, *_r) in tablas.items()}
+    usadas, out, fuera = set(), [], []
+    reglas = [r for r in comun.leer_json(ruta) if r.get("aprobada") and r.get("en_alcance")]
+
+    def partes(c):
+        t, col = c.rsplit(".", 1)
+        return nombre.get(t), col
+    for r in reglas:
+        if r["tipo"] != "orden":
+            continue
+        (ta, a), (tb, b) = partes(r["menor"]), partes(r["mayor"])
+        if ta and ta == tb and not ({(ta, a), (tb, b)} & usadas):
+            out.append({"type": "Inequality", "config": {"tableName": ta, "lowColumn": a, "highColumn": b}})
+            usadas |= {(ta, a), (tb, b)}
+        else:
+            fuera.append(r)
+    grupos = []   # dependencias dentro de una tabla: columnas unidas
+    for r in reglas:
+        if r["tipo"] != "dependencia":
+            continue
+        (ta, a), (tb, b) = partes(r["determinante"]), partes(r["dependiente"])
+        if not ta or ta != tb:
+            fuera.append(r)
+            continue
+        g = {(ta, a), (ta, b)}
+        for x in [x for x in grupos if x & g]:
+            g |= x
+            grupos.remove(x)
+        grupos.append(g)
+    for g in grupos:
+        if g & usadas:
+            continue
+        t = next(iter(g))[0]
+        df = datos.get(t) if datos else None
+        if df is not None:   # combinaciones casi únicas: MOSTLY AI las tapa con _RARE_ (f02c, primera corrida)
+            combos = df[sorted(c for _, c in g)].drop_duplicates().shape[0]
+            if len(df) / max(combos, 1) < min_por_combinacion:
+                fuera.append({"tipo": "FixedCombinations sin apoyo", "columnas": sorted(c for _, c in g),
+                              "filas_por_combinacion": round(len(df) / max(combos, 1), 1)})
+                continue
+        out.append({"type": "FixedCombinations", "config": {"tableName": t, "columns": sorted(c for _, c in g)}})
+        usadas |= g
+    return out, fuera
+
+
 def ejecutar(ctx, params):
     import pandas as pd
     t0 = time.time()
@@ -160,6 +213,10 @@ def ejecutar(ctx, params):
     (trabajo / "tablas.json").write_text(json.dumps(
         [{"nombre": t, "pk": tablas[t][1], "fks": [[c, p] for c, p, _ in tablas[t][2]]} for t in orden]))
     pacientes = filas_real[ancla]
+    entrada = {t: pd.read_parquet(trabajo / "entrada" / f"{t}.parquet") for t in tablas}
+    restr, sin_restr = restricciones(ctx, tablas, entrada, params.get("min_filas_por_combinacion", 20)) \
+        if params.get("restricciones") else ([], [])
+    (trabajo / "restricciones.json").write_text(json.dumps(restr))
     t1 = time.time()
     py = comun.RAIZ.parent / ".venv" / "bin" / "python"
     r = subprocess.run([str(py), str(comun.PROTO / "pasos" / "mostly_sintetizar.py"), str(trabajo),
@@ -173,12 +230,14 @@ def ejecutar(ctx, params):
     crear_destino(ctx, tablas)
     filas_sint, renumeradas = cargar(ctx, tablas, sint, formatos)
     iniciar(ctx)
-    pos = posprocesar(ctx, tablas, params.get("reglas_de", "f01-recomendado"))
+    # f02c corrige antes del posproceso de identidad (que lo hace el paso corregir_reglas al final)
+    pos = posprocesar(ctx, tablas, params.get("reglas_de", "f01-recomendado")) if params.get("posprocesar", True) else {}
     res = {"base_destino": ctx.db_anon, "herramienta": "MOSTLY AI (SDK local)", "alcance": {
                t: len(v[3]) for t, v in tablas.items()}, "pacientes": pacientes,
            "filas_real": filas_real, "filas_sinteticas": filas_sint, "claves_renumeradas": renumeradas,
            "fechas_como_texto": sorted(f"{t}.{c}" for t, c in formatos),
-           "posproceso_columnas_por_tabla": pos, "mostly": mostly,
+           "posproceso_columnas_por_tabla": pos, "restricciones": restr,
+           "reglas_para_el_corrector": len(sin_restr), "mostly": mostly,
            "segundos": {"sintetizar": round(t_sint, 1), "total": round(time.time() - t0, 1)}}
     comun.escribir_json(ctx.ruta("sintetizar.json"), res)
     return {k: res[k] for k in ("pacientes", "filas_real", "filas_sinteticas", "posproceso_columnas_por_tabla")} | {

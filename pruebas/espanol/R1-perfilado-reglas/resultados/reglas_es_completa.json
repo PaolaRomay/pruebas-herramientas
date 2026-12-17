@@ -1,0 +1,288 @@
+[
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.comunidad_autonoma",
+   "prefijos": [
+    "Madrid"
+   ]
+  },
+  "entonces": {
+   "columna": "public.paciente.provincia",
+   "valores": [
+    "Madrid"
+   ]
+  },
+  "descripcion": "Si el paciente es de la comunidad de Madrid, su localidad debe ser coherente con las provincias de España.",
+  "origen": "llm",
+  "filas_evaluables": 407,
+  "filas_que_cumplen": 407,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.sexo",
+   "prefijos": [
+    "F"
+   ]
+  },
+  "entonces": {
+   "columna": "public.diagnostico.codigo_cie10",
+   "prohibidos": [
+    "C61"
+   ]
+  },
+  "descripcion": "Si el sexo del paciente es F, el diagnóstico no puede ser de patologías exclusivamente masculinas (ejemplo hipotético de códigos CIE10).",
+  "origen": "llm",
+  "filas_evaluables": 5865,
+  "filas_que_cumplen": 5865,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.centro.localidad",
+  "dependiente": "public.centro.provincia",
+  "origen": "hyfd+llm",
+  "estricta": false,
+  "filas_evaluables": 30,
+  "filas_que_cumplen": 30,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.codigo_postal",
+  "dependiente": "public.paciente.comunidad_autonoma",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.codigo_postal",
+  "dependiente": "public.paciente.provincia",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.localidad",
+  "dependiente": "public.paciente.comunidad_autonoma",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.localidad",
+  "dependiente": "public.paciente.provincia",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.nacionalidad",
+  "dependiente": "public.paciente.tipo_documento",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.provincia",
+  "dependiente": "public.paciente.comunidad_autonoma",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.dosis",
+  "origen": "hyfd",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.frecuencia",
+  "origen": "hyfd",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 9747,
+  "filas_que_cumplen": 9747,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 9747,
+  "filas_que_cumplen": 9747,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.codigo_prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 9747,
+  "filas_que_cumplen": 9747,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 9747,
+  "filas_que_cumplen": 9747,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_inicio",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.resultado_lab.fecha",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 9747,
+  "filas_que_cumplen": 9747,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.paciente.fecha_nacimiento",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "pares",
+  "filas_evaluables": 8545,
+  "filas_que_cumplen": 8394,
+  "cumplimiento": 0.9823,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 4840,
+  "filas_que_cumplen": 4840,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.tipo_documento",
+   "prefijos": [
+    "DNI"
+   ]
+  },
+  "entonces": {
+   "columna": "public.paciente.dni_nie",
+   "valores": [
+    "38388792K",
+    "50667685L"
+   ]
+  },
+  "descripcion": "Si el tipo de documento es DNI, el código debe tener formato de DNI.",
+  "origen": "llm",
+  "filas_evaluables": 1789,
+  "filas_que_cumplen": 0,
+  "cumplimiento": 0.0,
+  "verificada": false
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.prestador.nombre",
+  "dependiente": "public.prestador.tipo",
+  "descripcion": "El tipo de prestador debe ser coherente con su nombre.",
+  "origen": "llm",
+  "filas_evaluables": 7,
+  "filas_que_cumplen": 7,
+  "cumplimiento": 1.0,
+  "verificada": false
+ },
+ {
+  "tipo": "rango_anios",
+  "si": null,
+  "desde": "public.paciente.fecha_nacimiento",
+  "hasta": "public.consulta.fecha_hora",
+  "min": 0,
+  "max": 25,
+  "descripcion": "La edad del paciente (calculada desde fecha_nacimiento) debe ser coherente con el diagnóstico de diabetes tipo 1 (generalmente niños/jóvenes).",
+  "origen": "llm",
+  "filas_evaluables": 8545,
+  "filas_que_cumplen": 2252,
+  "cumplimiento": 0.2635,
+  "verificada": false
+ }
+]

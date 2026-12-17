@@ -86,9 +86,11 @@ Sufijo **u** = Uruguay, **e** = España, **t** = texto. Resumen y tabla «inglé
 | D2u / D2e, D3u / D3e | MOSTLY AI y SDV (con y sin restricción) entrenados con datos en español | Sintetizar | Hecha (2026-12-07) | [ficha](espanol/D-sintesis/ficha.md) |
 | E3u / E3e, F1u / F1e | Evaluador propio y consultas de negocio sobre las salidas de B1 y D2 / D3 | Validar / Utilidad | Hecha (2026-12-07) | [ficha](espanol/E3-F1-evaluacion/ficha.md) |
 | G1u / G1e | Pedidos en lenguaje natural en español rioplatense y peninsular | Orquestar | Hecha (2026-12-07) | [ficha](espanol/G1-orquestacion/ficha.md) |
+| R1u / R1e | Reglas de negocio descubiertas con HyFD + Hydra + perfilador de pares + LLM: 6 de 7 reglas declaradas en las dos clínicas | Reglas | Hecha (2026-12-16) | [ficha](espanol/R1-perfilado-reglas/ficha.md) |
 | Prototipo f01 | Flujo de punta a punta (Metanome → LLM + Presidio + GLiNER2 → revisión → subconjunto → PostgreSQL Anonymizer → E3 + F1) sobre las 4 bases | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f01-recomendado/ficha.md) |
 | Prototipo f02 | f01 sintetizando con MOSTLY AI en lugar de anonimizar: privacidad óptima, reglas de negocio rotas | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f02-sintesis/ficha.md) |
 | Prototipo f02b | f02 + corrección por reglas declaradas: 0 violaciones, pero la utilidad no alcanza salvo en clinica_es | Flujo completo | Hecha (2026-12-15) | [ficha](../prototipo/flujos/f02b-sintesis-corregida/ficha.md) |
+| Prototipo f02c | f02 con reglas descubiertas, restricciones de MOSTLY AI y corrector genérico: clinica_uy entregada; clinica_es rechazada solo por la regla condicional sexo–diagnóstico | Flujo completo | Hecha (2026-12-16) | [ficha](../prototipo/flujos/f02c-reglas-descubiertas/ficha.md) |
 | Prototipo f05 | f01 + ARX generaliza los cuasi-identificadores (k = 5): las 4 salidas pasan el bloqueo | Flujo completo | Hecha (2026-12-07) | [ficha](../prototipo/flujos/f05-arx/ficha.md) |
 
 ## Pendientes de decisión que traban pruebas

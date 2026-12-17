@@ -1,0 +1,459 @@
+{
+  "tablas": {
+    "public.centro": {
+      "columnas": [
+        {
+          "nombre": "id_centro",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "direccion",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "localidad",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "provincia",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "telefono",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id_centro"
+      ],
+      "filas": 30
+    },
+    "public.cie10": {
+      "columnas": [
+        {
+          "nombre": "codigo",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "descripcion",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "codigo"
+      ],
+      "filas": 48
+    },
+    "public.consulta": {
+      "columnas": [
+        {
+          "nombre": "id_consulta",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "paciente_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "cod_profesional",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "centro",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "fecha_hora",
+          "tipo": "timestamp without time zone",
+          "udt": "timestamp"
+        },
+        {
+          "nombre": "motivo",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "observaciones",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id_consulta"
+      ],
+      "filas": 8545
+    },
+    "public.contacto_emergencia": {
+      "columnas": [
+        {
+          "nombre": "id_contacto",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "paciente_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "nombre_completo",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "parentesco",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "telefono",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "documento",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id_contacto"
+      ],
+      "filas": 1426
+    },
+    "public.diagnostico": {
+      "columnas": [
+        {
+          "nombre": "id_diagnostico",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "consulta_id",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "codigo_cie10",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "principal",
+          "tipo": "boolean",
+          "udt": "bool"
+        }
+      ],
+      "pk": [
+        "id_diagnostico"
+      ],
+      "filas": 11200
+    },
+    "public.paciente": {
+      "columnas": [
+        {
+          "nombre": "id_paciente",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "primer_apellido",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "segundo_apellido",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "dni_nie",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "tipo_documento",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "nss",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "cip",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "fecha_nacimiento",
+          "tipo": "date",
+          "udt": "date"
+        },
+        {
+          "nombre": "sexo",
+          "tipo": "character",
+          "udt": "bpchar"
+        },
+        {
+          "nombre": "telefono",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "correo",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "direccion",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "localidad",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "provincia",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "comunidad_autonoma",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "codigo_postal",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "nacionalidad",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "estado_civil",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "cod_prestador",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "id_paciente"
+      ],
+      "filas": 2000
+    },
+    "public.prestador": {
+      "columnas": [
+        {
+          "nombre": "cod_prestador",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "text",
+          "udt": "text"
+        }
+      ],
+      "pk": [
+        "cod_prestador"
+      ],
+      "filas": 7
+    },
+    "public.profesional": {
+      "columnas": [
+        {
+          "nombre": "id_profesional",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "apellidos",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "nro_colegiado",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "especialidad",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "telefono",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "id_centro",
+          "tipo": "integer",
+          "udt": "int4"
+        }
+      ],
+      "pk": [
+        "id_profesional"
+      ],
+      "filas": 120
+    },
+    "public.receta": {
+      "columnas": [
+        {
+          "nombre": "id_receta",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "id_consulta",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "medicamento",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "dosis",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "frecuencia",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "fecha_inicio",
+          "tipo": "date",
+          "udt": "date"
+        },
+        {
+          "nombre": "fecha_fin",
+          "tipo": "date",
+          "udt": "date"
+        }
+      ],
+      "pk": [
+        "id_receta"
+      ],
+      "filas": 4840
+    },
+    "public.resultado_lab": {
+      "columnas": [
+        {
+          "nombre": "id_resultado",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "consulta",
+          "tipo": "integer",
+          "udt": "int4"
+        },
+        {
+          "nombre": "prueba",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "codigo_prueba",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "valor",
+          "tipo": "numeric",
+          "udt": "numeric"
+        },
+        {
+          "nombre": "unidad",
+          "tipo": "text",
+          "udt": "text"
+        },
+        {
+          "nombre": "fecha",
+          "tipo": "date",
+          "udt": "date"
+        }
+      ],
+      "pk": [
+        "id_resultado"
+      ],
+      "filas": 9747
+    }
+  },
+  "fks_declaradas": [
+    {
+      "hijo": "public.contacto_emergencia",
+      "columna": "paciente_id",
+      "padre": "public.paciente",
+      "referencia": "id_paciente",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "public.diagnostico",
+      "columna": "consulta_id",
+      "padre": "public.consulta",
+      "referencia": "id_consulta",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "public.profesional",
+      "columna": "id_centro",
+      "padre": "public.centro",
+      "referencia": "id_centro",
+      "columnas_en_la_fk": 1
+    },
+    {
+      "hijo": "public.receta",
+      "columna": "id_consulta",
+      "padre": "public.consulta",
+      "referencia": "id_consulta",
+      "columnas_en_la_fk": 1
+    }
+  ]
+}

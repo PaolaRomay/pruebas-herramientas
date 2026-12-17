@@ -1,0 +1,10 @@
+{"reglas": [
+  {"tipo": "dependencia", "descripcion": "La localidad de un centro debe pertenecer a su departamento correspondiente.", "determinante": "public.centro.departamento", "dependiente": "public.centro.localidad"},
+  {"tipo": "orden", "descripcion": "La fecha de inicio de una receta no puede ser posterior a la fecha de fin.", "menor": "public.receta.fecha_inicio", "mayor": "public.receta.fecha_fin"},
+  {"tipo": "orden", "descripcion": "La fecha de la consulta debe ser posterior o igual a la fecha de nacimiento del paciente.", "menor": "public.paciente.fecha_nacimiento", "mayor": "public.consulta.fecha_hora"},
+  {"tipo": "orden", "descripcion": "La fecha del resultado de laboratorio debe ser posterior o igual a la fecha de la consulta asociada.", "menor": "public.consulta.fecha_hora", "mayor": "public.resultado_lab.fecha"},
+  {"tipo": "condicion", "descripcion": "Si el sexo del paciente es F, el código CIE10 no puede ser el de tumor maligno de próstata.", "si_columna": "public.paciente.sexo", "si_prefijos": ["F"], "entonces_columna": "public.diagnostico.codigo_cie10", "entonces_prohibidos": ["R10.4"]},
+  {"tipo": "rango_anios", "descripcion": "La edad del paciente al momento de la consulta debe ser coherente con el diagnóstico de embarazo (ej. entre 15 y 50 años).", "desde": "public.paciente.fecha_nacimiento", "hasta": "public.consulta.fecha_hora", "min": 15, "max": 50},
+  {"tipo": "condicion", "descripcion": "Si el paciente es de nacionalidad cubana, su estado civil no puede ser 'unión libre' (basado en coherencia de datos de ejemplo).", "si_columna": "public.paciente.nacionalidad", "si_prefijos": ["cubana"], "entonces_columna": "public.paciente.estado_civil", "entonces_prohibidos": ["unión libre"]},
+  {"tipo": "dependencia", "descripcion": "El código de prestador en el paciente debe existir en la tabla de prestadores.", "determinante": "public.paciente.cod_prestador", "dependiente": "public.prestador.cod_prestador"}
+]}

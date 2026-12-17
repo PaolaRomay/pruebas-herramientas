@@ -1,0 +1,271 @@
+[
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.sexo",
+   "prefijos": [
+    "M"
+   ]
+  },
+  "entonces": {
+   "columna": "public.diagnostico.codigo_cie10",
+   "prohibidos": [
+    "Z34"
+   ]
+  },
+  "descripcion": "Si el sexo del paciente es Masculino, el diagnóstico no puede ser de embarazo (ejemplo de coherencia clínica).",
+  "origen": "llm",
+  "filas_evaluables": 5344,
+  "filas_que_cumplen": 5344,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.centro.localidad",
+  "dependiente": "public.centro.departamento",
+  "origen": "hyfd",
+  "filas_evaluables": 30,
+  "filas_que_cumplen": 30,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.codigo_postal",
+  "dependiente": "public.paciente.departamento",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.localidad",
+  "dependiente": "public.paciente.departamento",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.paciente.nombre",
+  "dependiente": "public.paciente.sexo",
+  "origen": "hyfd",
+  "filas_evaluables": 2000,
+  "filas_que_cumplen": 2000,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.dosis",
+  "origen": "hyfd",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.receta.medicamento",
+  "dependiente": "public.receta.frecuencia",
+  "origen": "hyfd",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 9545,
+  "filas_que_cumplen": 9545,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.codigo_prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 9545,
+  "filas_que_cumplen": 9545,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.codigo_prueba",
+  "origen": "hyfd",
+  "filas_evaluables": 9545,
+  "filas_que_cumplen": 9545,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.resultado_lab.prueba",
+  "dependiente": "public.resultado_lab.unidad",
+  "origen": "hyfd",
+  "filas_evaluables": 9545,
+  "filas_que_cumplen": 9545,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.receta.fecha_inicio",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.consulta.fecha_hora",
+  "mayor": "public.resultado_lab.fecha",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 9545,
+  "filas_que_cumplen": 9545,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.paciente.fecha_nacimiento",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "pares",
+  "filas_evaluables": 8481,
+  "filas_que_cumplen": 8246,
+  "cumplimiento": 0.9723,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.consulta.fecha_hora",
+  "estricta": false,
+  "origen": "hydra+pares",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "orden",
+  "menor": "public.receta.fecha_inicio",
+  "mayor": "public.receta.fecha_fin",
+  "estricta": false,
+  "origen": "hydra+llm+pares",
+  "filas_evaluables": 4993,
+  "filas_que_cumplen": 4993,
+  "cumplimiento": 1.0,
+  "verificada": true
+ },
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.centro.nombre",
+   "prefijos": [
+    "Hospital de Salto"
+   ]
+  },
+  "entonces": {
+   "columna": "public.centro.localidad",
+   "valores": [
+    "Salto"
+   ]
+  },
+  "descripcion": "Si el centro es el Hospital de Salto, la localidad debe ser Salto.",
+  "origen": "llm",
+  "filas_evaluables": 1,
+  "filas_que_cumplen": 1,
+  "cumplimiento": 1.0,
+  "verificada": false
+ },
+ {
+  "tipo": "condicion",
+  "si": {
+   "columna": "public.paciente.nacionalidad",
+   "prefijos": [
+    "brasileña"
+   ]
+  },
+  "entonces": {
+   "columna": "public.paciente.correo",
+   "valores": [
+    "@gmail.com",
+    "@outlook.com"
+   ]
+  },
+  "descripcion": "Si el paciente es de nacionalidad brasileña, el correo electrónico podría tener dominios específicos (opcional, pero útil para coherencia).",
+  "origen": "llm",
+  "filas_evaluables": 42,
+  "filas_que_cumplen": 0,
+  "cumplimiento": 0.0,
+  "verificada": false
+ },
+ {
+  "tipo": "dependencia",
+  "determinante": "public.centro.departamento",
+  "dependiente": "public.centro.localidad",
+  "descripcion": "La localidad de un centro debe coincidir con su departamento correspondiente.",
+  "origen": "llm",
+  "filas_evaluables": 30,
+  "filas_que_cumplen": 25,
+  "cumplimiento": 0.8333,
+  "verificada": false
+ },
+ {
+  "tipo": "rango_anios",
+  "si": null,
+  "desde": "public.paciente.fecha_nacimiento",
+  "hasta": "public.consulta.fecha_hora",
+  "min": 0,
+  "max": 18,
+  "descripcion": "La edad del paciente (calculada desde fecha_nacimiento hasta la fecha de la consulta) debe ser coherente con el diagnóstico de diabetes tipo 1 (generalmente niños/jóvenes).",
+  "origen": "llm",
+  "filas_evaluables": 8481,
+  "filas_que_cumplen": 1591,
+  "cumplimiento": 0.1876,
+  "verificada": false
+ },
+ {
+  "tipo": "rango_anios",
+  "si": null,
+  "desde": "public.paciente.fecha_nacimiento",
+  "hasta": "public.consulta.fecha_hora",
+  "min": 18,
+  "max": 120,
+  "descripcion": "La edad del paciente para diagnósticos de hipertensión esencial suele ser mayor a 18 años.",
+  "origen": "llm",
+  "filas_evaluables": 8481,
+  "filas_que_cumplen": 6655,
+  "cumplimiento": 0.7847,
+  "verificada": false
+ }
+]

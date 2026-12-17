@@ -88,10 +88,68 @@ En negrita, las que se pierden por la corrección (en MIMIC, a cambio, vuelve «
 
 ## Limitaciones
 
-- Las correcciones están escritas para las reglas de estas bases (como las declararía el usuario); no son un motor
-  de reglas general.
+- **El resultado es optimista.** Las reglas y sus correcciones las escribimos nosotros conociendo cada base
+  (`corregir.py` tiene una función por base), y son las mismas que mide la validación. Es el mismo caso que el filtro
+  `espanol` de Metanome: muestra el techo, no lo que el sistema lograría solo. Cuánto de la mejora sobrevive sin ese
+  conocimiento lo mediría f02c (abajo).
 - Una sola síntesis por base (la de f02), una sola corrida de la validación.
 - Al sortear `_RARE_` se usan los demás valores sintéticos de la columna, no los reales.
+
+## Propuesta para el sistema: reglas de negocio descubiertas, verificadas y aprobadas
+
+Decidido con Jero el 2026-12-16; todavía no implementado.
+
+### Flujo de 3 pasos para obtener las reglas
+
+1. **Proponer:** el LLM propone reglas con sentido a partir del esquema («fecha_fin ≥ fecha_inicio», «diagnóstico de
+   embarazo solo en mujeres»), y el perfilado de datos propone las que se cumplen en los valores.
+2. **Verificar contra los datos reales:** cada regla propuesta se mide sobre la base de origen y quedan las que se
+   cumplen en al menos un porcentaje de filas (el umbral).
+3. **Aprobar:** el usuario revisa la lista verificada, como hace con el catálogo de columnas y las relaciones.
+
+Es el mismo patrón que ya funcionó con las relaciones (Metanome propone, un filtro depura, el usuario aprueba).
+
+**El perfilado es posible con herramientas abiertas** (verificado el 2026-12-16 en el repositorio
+[metanome-algorithms](https://github.com/HPI-Information-Systems/metanome-algorithms), Apache 2.0, el mismo de
+BINDER y SPIDER):
+
+| Tipo de regla | Ejemplo | Algoritmos en el repositorio |
+|---|---|---|
+| Dependencia funcional | localidad → departamento | HyFD, TANE, FDep, DFD, FastFDs, Pyro (aproximadas) |
+| Dependencia funcional condicional | una dependencia que vale solo para un subconjunto de filas | CFDFinder |
+| Restricción de negación | no puede haber una fila con alta < ingreso | [Hydra](https://hpi.de/en/database-group/projects/data-integration-projects/repeatability/data-profiling/metanome-dc-algorithms/) (exactas; con un cambio de una línea para el orden dentro de una fila, ver [R1](../../../pruebas/espanol/R1-perfilado-reglas/ficha.md)). DCFinder (aproximadas) se probó y se descartó |
+| Dependencia de orden | ordenar por una columna ordena la otra | ORDER |
+
+Límites conocidos: devuelven todo lo que se cumple en los datos, incluidas casualidades (por eso el paso 3 y el filtro
+del LLM); las reglas entre tablas (receta dentro de su consulta) piden hacer el cruce antes; y solo se publican
+compilados los jar de BINDER y SPIDER, el resto hay que compilarlo. La prueba propia está hecha
+([R1u / R1e](../../../pruebas/espanol/R1-perfilado-reglas/ficha.md)): HyFD + Hydra + un perfilador de pares + el LLM
+encuentran 6 de las 7 reglas declaradas en las dos clínicas.
+
+### Configurable y guardado en una base
+
+- **Umbrales en tiempo de ejecución:** el porcentaje de filas para aceptar una regla, y también los del bloqueo
+  (consultas que se conservan, riesgo máximo), se eligen al correr, no en el código.
+- **Guardados en una base de datos:** reglas propuestas, verificadas y aprobadas, con su origen (LLM, perfilado o
+  usuario), su porcentaje de cumplimiento, el umbral usado y quién las aprobó. Así una corrida se puede repetir y
+  auditar, y las reglas aprobadas de una base se reutilizan en la siguiente extracción.
+
+### Dónde se aplican las reglas
+
+1. **Al sintetizar, cuando se puede:** SDV y MOSTLY AI (SDK 6.1.4, verificado en el paquete instalado) aceptan
+   `Inequality` y `FixedCombinations`, pero solo **dentro de una tabla**. En D3 la desigualdad fin ≥ inicio dejó 0
+   recetas invertidas.
+2. **Corrección como paso final fijo del sistema, activable:** después de cualquier sintetizador, un corrector
+   genérico aplica las reglas aprobadas que el sintetizador no pudo respetar (las que cruzan tablas). Se implementa
+   por tipo de regla, no por base: orden entre fechas, fecha hija dentro del padre, dependencia funcional,
+   combinación prohibida y cardinalidad. El usuario lo activa o no en cada pedido: corregir arregla la coherencia pero
+   cambia distribuciones (en f02b se perdió «duración media de la receta»).
+
+### f02c, para medirlo
+
+f02 con las reglas obtenidas por los 3 pasos (sin reglas escritas a mano), las de una tabla como restricciones de
+MOSTLY AI y el resto con el corrector genérico. Comparado con f02b, da cuánto de la mejora se debe a conocer las bases.
+Hecho: [f02c](../f02c-reglas-descubiertas/ficha.md).
 
 ## Evidencia
 

@@ -22,7 +22,7 @@ def fila(d):
     rev = leer(d, "revision.json").get("medicion_contra_la_verdad", {})
     sub, an, va = leer(d, "subconjunto.json"), leer(d, "anonimizar.json"), leer(d, "validar.json")
     tl, ge, si = leer(d, "texto_libre.json"), leer(d, "generalizar.json"), leer(d, "sintetizar.json")
-    co = leer(d, "corregir.json")
+    co, rg, cr = leer(d, "corregir.json"), leer(d, "reglas.json"), leer(d, "corregir_reglas.json")
     col, rel = rev.get("columnas", {}), rev.get("relaciones", {})
     pv = va.get("privacidad", {})
     r = lambda k: pv.get(k, {}).get("riesgo", "—")  # noqa: E731
@@ -49,6 +49,11 @@ def fila(d):
         "Corrección por reglas declaradas: filas corregidas / borradas":
             (f"{co['filas_corregidas']} / {sum(co['filas_antes'].values()) - sum(co['filas_despues'].values())}")
             if co else "—",
+        "Reglas descubiertas: propuestas / aprobadas (en alcance)":
+            f"{rg['propuestas']} / {rg['aprobadas']} ({rg['aprobadas_en_alcance']})" if rg else "—",
+        "Corrector genérico: violaciones antes → después / filas borradas":
+            (f"{cr['total_antes']} → {cr['total_despues']} / "
+             f"{sum(cr['filas_antes'].values()) - sum(cr['filas_despues'].values())}") if cr.get("filas_antes") else "—",
         "Integridad (huérfanas + PK repetidas)": sum(va["integridad"].values()) if va.get("integridad") else "—",
         "Reglas de negocio violadas (real)": f"{sum(va.get('reglas_salida', {}).values())} ({sum(va.get('reglas_real', {}).values())})" if va else "—",
         "Utilidad: consultas que se conservan": f"{va['utilidad']['se_conservan']} de {va['utilidad']['de']}" if va.get("utilidad") else "—",

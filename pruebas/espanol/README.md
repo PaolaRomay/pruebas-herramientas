@@ -32,6 +32,7 @@ Detalle, verdad y limitaciones: [`_bases/clinica.md`](_bases/clinica.md).
 | [D2u / D2e, D3u / D3e](D-sintesis/ficha.md) | MOSTLY AI, SDV | Hecha (2026-12-07) |
 | [E3u / E3e, F1u / F1e](E3-F1-evaluacion/ficha.md) | Evaluador propio y utilidad | Hecha (2026-12-07) |
 | [G1u / G1e](G1-orquestacion/ficha.md) | Pedidos en lenguaje natural en español | Hecha (2026-12-07) |
+| [R1u / R1e](R1-perfilado-reglas/ficha.md) | Reglas de negocio: perfilado (HyFD, Hydra) + LLM, verificadas | Hecha (2026-12-16) |
 
 ## Etapa 1 · Detección por columna: inglés contra español
 
@@ -158,3 +159,16 @@ Gemma 4 12B, 5 pedidos × 3 corridas por país. Detalle en la [ficha](G1-orquest
 
 El caso que falla es el subconjunto de pacientes con diabetes: el LLM filtra `LIKE '%diabetes%'` sobre la descripción
 del CIE-10, que dice «Diabetes»; con `ILIKE` daría exactamente los 327. Nunca pide enmascarar el texto libre.
+
+## Etapa 9 · Reglas de negocio sin escribirlas a mano
+
+Perfilado (HyFD, Hydra con un cambio propio, perfilador de pares) + LLM, verificadas sobre los datos con umbral 95 %.
+Detalle en la [ficha](R1-perfilado-reglas/ficha.md).
+
+| Base completa | Reglas declaradas encontradas | Verificadas | Fuera de la lista declarada |
+|---|---|---|---|
+| clinica_uy | 6 de 7 | 17 | 11 (reales) |
+| clinica_es | 6 de 7 | 21 | 15 (reales) |
+
+Falta «embarazo entre 15 y 45 años» (nadie propone un rango de edad condicionado por el diagnóstico); el diagnóstico
+según el sexo lo propone solo el LLM, con un código de cinco. Sobre el subconjunto de 162 pacientes se encuentran 5.
